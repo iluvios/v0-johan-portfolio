@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, ArrowUpRight } from "lucide-react";
 import {
@@ -19,14 +20,23 @@ import { AGENCY_CTA_HREF } from "@/lib/site";
 import { usePortfolioCopy } from "@/lib/portfolio";
 import LanguageToggle from "./language-toggle";
 
-export default function MenuComponent() {
+export default function MenuComponent({ portfolio = false }: { portfolio?: boolean }) {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const { language } = useLanguage();
   const { isAgency, config } = useSite();
   const { copy } = usePortfolioCopy();
 
-  const items = isAgency
+  const items = portfolio
+    ? [
+        { href: "/projects", label: copy.workNav },
+        { href: "/#skills", label: copy.offer },
+        { href: "/#about", label: language === "en" ? "About" : "Sobre mí" },
+        { href: "/notes", label: language === "en" ? "Notes" : "Notas" },
+        { href: "/about", label: "CV" },
+        { href: "/contact", label: copy.talk },
+      ]
+    : isAgency
     ? language === "en"
       ? [
           { href: "/", label: "Home" },
@@ -61,15 +71,17 @@ export default function MenuComponent() {
         ...items,
         {
           href: "/contact",
-          label: language === "en" ? "Free audit" : "Auditoría gratis",
+          label: language === "en" ? "Free audit" : "Diagnóstico gratis",
         },
       ]
-    : items;
+    : portfolio
+      ? [{ href: "/", label: language === "en" ? "Home" : "Inicio" }, ...items]
+      : items;
 
   const ctaLabel = isAgency
     ? language === "en"
       ? "Free audit"
-      : "Auditoría gratis"
+      : "Diagnóstico gratis"
     : copy.talk;
 
   const active = (href: string) =>
@@ -79,13 +91,13 @@ export default function MenuComponent() {
     setOpen(false);
   }, [pathname]);
   useEffect(() => {
-    const query = window.matchMedia("(min-width: 1024px)");
+    const query = window.matchMedia(portfolio ? "(min-width: 840px)" : "(min-width: 1024px)");
     const closeOnDesktop = () => {
       if (query.matches) setOpen(false);
     };
     query.addEventListener("change", closeOnDesktop);
     return () => query.removeEventListener("change", closeOnDesktop);
-  }, []);
+  }, [portfolio]);
 
   return (
     <>
@@ -97,21 +109,25 @@ export default function MenuComponent() {
             aria-current={active(item.href) ? "page" : undefined}
           >
             {item.label}
+            {portfolio && item.href === "/contact" && <ArrowUpRight size={17} aria-hidden="true" />}
           </Link>
         ))}
-        <LanguageToggle />
-        <Link
-          href={isAgency ? AGENCY_CTA_HREF : "/contact"}
-          {...(isAgency && AGENCY_CTA_HREF.startsWith("http")
-            ? { target: "_blank", rel: "noopener noreferrer" }
-            : {})}
-          className="nav-contact"
-          aria-current={active("/contact") ? "page" : undefined}
-        >
-          {ctaLabel}
-          <ArrowUpRight size={16} aria-hidden="true" />
-        </Link>
+        <LanguageToggle compact={portfolio} />
+        {!portfolio && (
+          <Link
+            href={isAgency ? AGENCY_CTA_HREF : "/contact"}
+            {...(isAgency && AGENCY_CTA_HREF.startsWith("http")
+              ? { target: "_blank", rel: "noopener noreferrer" }
+              : {})}
+            className="nav-contact"
+            aria-current={active("/contact") ? "page" : undefined}
+          >
+            {ctaLabel}
+            <ArrowUpRight size={16} aria-hidden="true" />
+          </Link>
+        )}
       </nav>
+      {portfolio && <LanguageToggle compact />}
       <Sheet open={open} onOpenChange={setOpen}>
         <SheetTrigger asChild>
           <button
@@ -125,15 +141,16 @@ export default function MenuComponent() {
         </SheetTrigger>
         <SheetContent
           closeLabel={copy.close}
-          className="flex w-full flex-col overflow-y-auto sm:max-w-md"
+          className={`flex w-full flex-col overflow-y-auto sm:max-w-md${portfolio ? " asj-drawer" : ""}`}
           style={{
-            paddingTop: "max(5rem, env(safe-area-inset-top))",
+            paddingTop: portfolio ? "max(1.45rem, env(safe-area-inset-top))" : "max(5rem, env(safe-area-inset-top))",
             paddingBottom: "max(2rem, env(safe-area-inset-bottom))",
           }}
         >
           <SheetHeader>
-            <SheetTitle>{copy.navigation}</SheetTitle>
-            <SheetDescription>{copy.menuDescription}</SheetDescription>
+            {portfolio && <Image alt="A.S.J." src="/brand/asj/wordmark.svg" unoptimized width={94} height={28} />}
+            <SheetTitle className={portfolio ? "sr-only" : undefined}>{copy.navigation}</SheetTitle>
+            <SheetDescription className={portfolio ? "sr-only" : undefined}>{copy.menuDescription}</SheetDescription>
           </SheetHeader>
           <nav className="mobile-navigation" aria-label={copy.navigation}>
             {mobileItems.map((item) => (
@@ -144,7 +161,7 @@ export default function MenuComponent() {
                 aria-current={active(item.href) ? "page" : undefined}
               >
                 {item.label}
-                <ArrowUpRight size={24} aria-hidden="true" />
+                {(!portfolio || item.href === "/contact") && <ArrowUpRight size={24} aria-hidden="true" />}
               </Link>
             ))}
           </nav>

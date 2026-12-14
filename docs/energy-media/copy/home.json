@@ -1,0 +1,34 @@
+{
+  "defaultStory": "owner",
+  "shared": {
+    "en": {
+      "role": "AI-native marketing agency",
+      "cta": "See the plan & price",
+      "secondary": "See an example",
+      "intro": "We build your website, run your ads and follow up on quotes. AI answers buyers 24/7. You see which ads lead to sales.",
+      "bridge": "Your shop closed at six. They’re ready to buy at nine.",
+      "problem": "A customer clicks your ad and asks for a price. By morning, another shop could have the order.",
+      "week": "Week"
+    },
+    "es": {
+      "role": "Agencia de marketing con IA",
+      "cta": "Ver plan y precio",
+      "secondary": "Ver un ejemplo",
+      "intro": "Creamos tu sitio, manejamos tus anuncios y hacemos seguimiento a las cotizaciones. La IA responde a toda hora. Tú ves qué anuncios generan ventas.",
+      "bridge": "Cerraste a las seis. Te quieren comprar a las nueve.",
+      "problem": "Alguien ve tu anuncio y te pide precio. Si esperas hasta mañana, podría comprar en otro lado.",
+      "week": "Semana"
+    }
+  },
+  "stories": [
+    {
+      "id": "owner",
+      "en": {
+        "title": "You paid for the click. Let’s win the sale."
+      },
+      "es": {
+        "title": "Pagaste por el clic. Vamos por la venta."
+      }
+    }
+  ]
+}

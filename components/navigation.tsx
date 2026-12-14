@@ -12,6 +12,7 @@ export default function Navigation() {
   const { language } = useLanguage();
   const { isAgency, config } = useSite();
   const pathname = usePathname();
+  const portfolio = !isAgency && !pathname.startsWith("/admin");
 
   if (pathname === "/cv") {
     return null;
@@ -22,7 +23,7 @@ export default function Navigation() {
       <a className="skip-link" href="#main-content">
         {language === "en" ? "Skip to content" : "Ir al contenido"}
       </a>
-      <header className="site-header">
+      <header className="site-header" data-brand={portfolio ? "asj" : undefined}>
         <div className="page-shell header-inner">
           <Link
             href="/"
@@ -35,6 +36,10 @@ export default function Navigation() {
           >
             {isAgency ? (
               <AgencyBrandMark />
+            ) : portfolio ? (
+              <span className="johan-mark">
+                <Image unoptimized src="/brand/asj/wordmark.svg" width={222} height={66} alt="A.S.J." />
+              </span>
             ) : (
               <Image
                 src="/images/logo.png"
@@ -46,7 +51,7 @@ export default function Navigation() {
               />
             )}
           </Link>
-          <MenuComponent />
+          <MenuComponent portfolio={portfolio} />
         </div>
       </header>
     </>

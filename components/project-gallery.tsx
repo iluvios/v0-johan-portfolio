@@ -18,7 +18,9 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { usePortfolioCopy } from "@/lib/portfolio";
+import { useSite } from "@/contexts/site-context";
 import { galleryLabel, galleryView, isVideoUrl } from "@/lib/media";
+import { ReportViewer } from "@/components/asjohan/original";
 
 /**
  * Height / width above which an image scrolls instead of fitting. Social ad formats (4:5, 9:16 = 1.78)
@@ -28,6 +30,7 @@ const TALL_RATIO = 2;
 const AUTO_SCROLL_DELAY_MS = 1500;
 const AUTO_SCROLL_PX_PER_SECOND = 60;
 
+
 export default function ProjectGallery({
   images,
   title,
@@ -36,6 +39,7 @@ export default function ProjectGallery({
   title: string;
 }) {
   const { copy } = usePortfolioCopy();
+  const { isAgency } = useSite();
   const reduce = useReducedMotion();
   const [index, setIndex] = useState(0);
   const [open, setOpen] = useState(false);
@@ -50,7 +54,7 @@ export default function ProjectGallery({
     const view = galleryView(src);
     return view === "auto" ? (ratios[src] ?? 0) > TALL_RATIO : view === "scroll";
   };
-  const isTall = scrolls(currentImage);
+  const isTall = Boolean(currentImage) && scrolls(currentImage);
   const currentLabel = currentImage ? galleryLabel(currentImage) : "";
   // Portrait media that fits whole gets a taller frame on phones, so it isn't shown tiny
   const portraitClass = !isTall && (ratios[currentImage] ?? 0) > 1 ? " gallery-main--portrait" : "";
@@ -193,7 +197,7 @@ export default function ProjectGallery({
             >
               <img
                 src={currentImage}
-                alt={`${title}, ${copy.image} ${current + 1}`}
+                alt={currentLabel || `${title}, ${copy.image} ${current + 1}`}
                 decoding="async"
                 onLoad={(e) => measure(currentImage, e.currentTarget.naturalWidth, e.currentTarget.naturalHeight)}
               />
@@ -213,7 +217,7 @@ export default function ProjectGallery({
             >
               <img
                 src={images[current]}
-                alt={`${title}, ${copy.image} ${current + 1}`}
+                alt={currentLabel || `${title}, ${copy.image} ${current + 1}`}
                 width={1600}
                 height={1000}
                 decoding="async"
@@ -252,10 +256,16 @@ export default function ProjectGallery({
               preload="metadata"
               className="max-h-[70dvh] w-full"
             />
+          ) : !isAgency ? (
+            <ReportViewer
+              key={currentImage}
+              src={currentImage}
+              alt={currentLabel || `${title}, ${copy.image} ${current + 1}`}
+            />
           ) : (
             <img
               src={images[current]}
-              alt={`${title}, ${copy.image} ${current + 1}`}
+              alt={currentLabel || `${title}, ${copy.image} ${current + 1}`}
               className={isTall ? "w-full" : "max-h-[70dvh] w-full object-contain"}
             />
           )}

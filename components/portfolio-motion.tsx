@@ -1,13 +1,12 @@
 "use client";
 
-import { useRef, type ReactNode } from "react";
+import type { ReactNode } from "react";
 import {
   LazyMotion,
   domAnimation,
   MotionConfig,
   useReducedMotion,
   useScroll,
-  useTransform,
 } from "motion/react";
 import * as m from "motion/react-m";
 
@@ -47,61 +46,6 @@ export function Reveal({
   );
 }
 
-export function ScrollArtwork({
-  children,
-  className,
-}: {
-  children: ReactNode;
-  className?: string;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start start", "end start"],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, 100]);
-  const rotate = useTransform(scrollYProgress, [0, 1], [0, 12]);
-  return (
-    <div ref={ref} className={className}>
-      <m.div
-        className="artwork-motion"
-        style={reduce ? undefined : { y, rotate }}
-      >
-        {children}
-      </m.div>
-    </div>
-  );
-}
-
-export function ScrollWorkItem({
-  children,
-  onEnter,
-}: {
-  children: ReactNode;
-  onEnter: () => void;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  const reduce = useReducedMotion();
-  const { scrollYProgress } = useScroll({
-    target: ref,
-    offset: ["start end", "center center"],
-  });
-  const scale = useTransform(scrollYProgress, [0, 1], [0.96, 1]);
-  const y = useTransform(scrollYProgress, [0, 1], [32, 0]);
-  return (
-    <div ref={ref} className="relative">
-      <m.div
-        className="work-motion"
-        style={reduce ? undefined : { scale, y }}
-        onViewportEnter={onEnter}
-        viewport={{ amount: 0.55 }}
-      >
-        {children}
-      </m.div>
-    </div>
-  );
-}
 
 export function ReadingProgress() {
   const { scrollYProgress } = useScroll();

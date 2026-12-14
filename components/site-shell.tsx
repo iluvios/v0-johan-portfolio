@@ -4,27 +4,35 @@ import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
-import { AgencyBackdrop, AgencyWhatsApp } from "@/components/agency/hero";
+import { AgencyFrame } from "@/components/agency/frame";
+import { AgencyProvider } from "@/components/agency/context";
+import type { AgencyContent } from "@/lib/agency/content";
+import { useLanguage } from "@/contexts/language-context";
 import { useSite } from "@/contexts/site-context";
 
-export default function SiteShell({ children }: { children: ReactNode }) {
+export default function SiteShell({ children,agency }: { children: ReactNode;agency?:AgencyContent }) {
   const pathname = usePathname();
   const { isAgency } = useSite();
+  const {language,setLanguage}=useLanguage();
 
-  // /cv is the standalone, chrome-free CV for sharing and printing. /about shows the same CV inside the site.
-  if (pathname === "/cv") {
+  // /cv and /proposals/* are standalone, chrome-free pages for sharing and printing.
+  if (pathname === "/cv" || pathname?.startsWith("/proposals")) {
     return <>{children}</>;
+  }
+
+  if (isAgency && agency && !pathname.startsWith("/admin")) {
+    return <AgencyProvider data={agency} language={language} setLanguage={setLanguage} pathname={pathname}>
+      {pathname === "/v2" ? children : <AgencyFrame>{children}</AgencyFrame>}
+    </AgencyProvider>;
   }
 
   return (
     <>
-      {isAgency && <AgencyBackdrop />}
       <Navigation />
       <main id="main-content" tabIndex={-1} className="site-main">
         {children}
       </main>
       <Footer />
-      {isAgency && <AgencyWhatsApp />}
     </>
   );
 }

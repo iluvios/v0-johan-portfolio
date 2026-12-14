@@ -1,0 +1,248 @@
+.asj-method {
+  color: var(--paper);
+  background: var(--cobalt);
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+.asj-method::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(circle, rgb(253 243 223 / 33%) .8px, transparent 1px) 0 0 / 15px 15px;
+  mask-image: radial-gradient(ellipse 37% 65% at 22% 50%, black 15%, transparent 100%);
+}
+.asj-method-page {
+  display: grid;
+  grid-template-columns: minmax(0, 40fr) minmax(0, 60fr);
+  grid-template-rows: auto 1fr auto;
+  column-gap: 6%;
+  padding-block: clamp(3.1rem, 5.6vw, 5.5rem);
+  align-items: center;
+}
+.asj-method .asj-heading { margin-top: 0; }
+.asj-method .asj-heading em { color: inherit; }
+.asj-stages {
+  grid-column: 2;
+  grid-row: 1 / 4;
+}
+.asj-stages li {
+  display: grid;
+  grid-template-columns: 2.2em 1fr;
+  gap: 1.3%;
+  position: relative;
+  padding-block: clamp(1rem, 1.75vw, 1.65rem);
+  border-top: 1px solid rgb(253 243 223 / 45%);
+}
+.asj-stages li:last-child { border-bottom: 1px solid rgb(253 243 223 / 45%); }
+.asj-step-no {
+  font: 700 clamp(.8rem, 1vw, .94rem)/1.3 var(--mono);
+  align-self: start;
+  padding-top: .38em;
+}
+.asj-stages h3 {
+  font-size: clamp(1.45rem, 2.1vw, 2rem);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+  padding-right: 1em;
+  text-wrap: balance;
+}
+.asj-stages a::after { content: ""; position: absolute; inset: 0; }
+.asj-stages svg {
+  position: absolute;
+  top: clamp(1.08rem, 1.95vw, 1.9rem);
+  right: .12em;
+  width: .86em;
+  height: .86em;
+  transition: transform var(--quick) var(--ease-print);
+}
+.asj-stages a:is(:hover, :focus-visible) { text-decoration: underline; text-underline-offset: .15em; }
+.asj-stages a:is(:hover, :focus-visible) svg { transform: translate(3px, -3px); }
+.asj-stages p {
+  margin-top: .49em;
+  max-width: 34em;
+  margin-right: 1.4rem;
+  font-size: clamp(1rem, 1.26vw, 1.21rem);
+  line-height: 1.43;
+  letter-spacing: -.015em;
+  text-wrap: pretty;
+}
+.asj-tool-trigger {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: clamp(1rem, 1.2vw, 1.14rem);
+  font-weight: 680;
+  letter-spacing: -.018em;
+  color: var(--paper);
+  padding-inline: 1.25em;
+  min-height: max(3em, var(--tap));
+  border: 1.5px solid currentColor;
+  transition: color var(--quick), background-color var(--quick);
+}
+.asj-tool-trigger:hover { color: var(--ink); background: var(--paper); border-color: var(--paper); }
+.asj-tool-trigger svg { transition: transform var(--turn) var(--ease-print); }
+.asj-tool-trigger:hover svg { transform: rotate(90deg); }
+body:has([data-brand="asj"]) .asj-tool-trigger:focus-visible { outline-color: var(--paper); }
+.asj-toolkit {
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  box-shadow: 6px 7px 0 var(--cobalt);
+  border-radius: 0;
+  color: var(--ink);
+  width: min(calc(100% - 2.4rem), 46rem);
+  max-width: none;
+  max-height: 89dvh;
+  grid-template-rows: auto minmax(0, 1fr);
+  overflow: hidden;
+  gap: 1.1rem;
+  padding: clamp(1.2rem, 4vw, 2.5rem);
+}
+.asj-toolkit h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); line-height: 1.02; letter-spacing: -.054em; padding-right: 1em; }
+.asj-toolkit dl { overflow-y: auto; overscroll-behavior: contain; }
+.asj-toolkit dl:focus-visible { outline: 2px solid var(--cobalt); outline-offset: 4px; }
+.asj-toolkit dl > div { display: grid; grid-template-columns: 29% 1fr; gap: 4%; border-top: 1px solid var(--rule); padding-block: 1rem; }
+.asj-toolkit dl > div:last-child { padding-bottom: 0; }
+.asj-toolkit dt { font-weight: 690; font-size: 1.15rem; line-height: 1.24; letter-spacing: -.035em; }
+.asj-toolkit dd { font-size: 1rem; line-height: 1.45; }
+.asj-tool-names {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: .58em;
+  margin-top: .45em;
+  font: bold .92rem/1.4 var(--mono);
+  color: var(--cobalt);
+}
+.asj-tool-names li:not(:last-child)::after { content: ","; }
+.asj-toolkit > button { border-radius: 0; color: var(--ink); opacity: 1; }
+.asj-toolkit > button svg { width: 1.45rem; height: 1.45rem; }
+
+/* The face facing the viewer follows the stage under the pointer or keyboard. */
+.asj-model {
+  --side: clamp(9.5rem, 16.2vw, 15.5rem);
+  --depth: calc(var(--side) / 2);
+  --turns: 0;
+  position: relative;
+  width: min(100%, calc(var(--side) * 1.86));
+  height: calc(var(--side) * 1.74);
+  grid-row: 2;
+  grid-column: 1;
+  display: grid;
+  place-items: center;
+  perspective: calc(var(--side) * 6);
+  pointer-events: none;
+  user-select: none;
+}
+.asj-model-tilt, .asj-block {
+  position: relative;
+  width: var(--side);
+  height: var(--side);
+  transform-style: preserve-3d;
+}
+.asj-model-tilt { transform: translateY(-5%) rotateZ(-6deg) rotateX(-21deg); }
+.asj-block {
+  transform: rotateY(calc(-28deg - var(--turns) * 90deg));
+  transition: transform .78s var(--ease-print);
+}
+.asj-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  border: clamp(1.5px, .17vw, 3px) solid var(--ink);
+  outline: 1px solid var(--ink);
+  backface-visibility: hidden;
+}
+.asj-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(var(--ink) .65px, transparent .9px) 0 0 / 3px 3px;
+  opacity: .18;
+  mask-image: linear-gradient(33deg, black, transparent 65%);
+}
+.asj-face svg { width: 89%; height: 89%; }
+.asj-eye { transform: translateZ(var(--depth)); }
+.asj-connections { transform: rotateY(90deg) translateZ(var(--depth)); background: var(--cobalt); }
+.asj-campaign { transform: rotateY(180deg) translateZ(var(--depth)); background: var(--poppy); }
+.asj-test { transform: rotateY(270deg) translateZ(var(--depth)); background: var(--ink); }
+.asj-top { transform: rotateX(90deg) translateZ(var(--depth)); background: var(--poppy); color: var(--ink); }
+.asj-top svg { width: 76%; height: 76%; }
+.asj-bottom { transform: rotateX(-90deg) translateZ(var(--depth)); background: var(--ink); }
+.asj-model-base {
+  position: absolute;
+  bottom: -5%;
+  width: calc(var(--side) * 1.43);
+  height: calc(var(--side) * .81);
+  transform: rotateX(66deg) rotateZ(-8deg);
+  border: 2px solid rgb(253 243 223 / 65%);
+  border-radius: 50%;
+}
+.asj-model-base::before, .asj-model-base::after { content: ""; position: absolute; border-radius: inherit; }
+.asj-model-base::before { inset: -20% -16%; border: 1.5px dashed rgb(253 243 223 / 45%); }
+.asj-model-base::after { inset: 13% 14%; background: var(--ink); opacity: .64; }
+.asj-method-page:has(.asj-stages li:nth-child(2) a:is(:hover,:focus-visible)) .asj-model { --turns: 1; }
+.asj-method-page:has(.asj-stages li:nth-child(3) a:is(:hover,:focus-visible)) .asj-model { --turns: 2; }
+.asj-method-page:has(.asj-stages li:nth-child(4) a:is(:hover,:focus-visible)) .asj-model { --turns: 3; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .asj-method { view-timeline-name: --method-track; }
+    .asj-model-tilt, .asj-model-base {
+      animation: asj-hover linear both;
+      animation-timeline: --method-track;
+      animation-range: entry 3% exit 90%;
+    }
+    .asj-model-base { animation-name: asj-shadow; }
+    /* On touch screens the block turns as the section enters. All four
+       descriptions stay visible regardless of the device or scroll position. */
+    @media (hover: none), (max-width: 760px) {
+      .asj-block {
+        animation: asj-roll linear both;
+        animation-timeline: --method-track;
+        animation-range: entry 5% entry 94%;
+      }
+    }
+  }
+}
+@keyframes asj-roll {
+  from { transform: rotateY(50deg); }
+  to { transform: rotateY(-32deg); }
+}
+@keyframes asj-hover {
+  from { transform: translateY(-13%) rotateZ(-11deg) rotateX(-31deg) rotateY(16deg); }
+  to { transform: translateY(0) rotateZ(5deg) rotateX(-15deg) rotateY(-18deg); }
+}
+@keyframes asj-shadow { from { opacity: .55; } to { opacity: 1; } }
+
+@media (min-width: 761px) and (max-width: 1040px) {
+  .asj-method-page { column-gap: 4%; }
+  .asj-method .asj-heading { font-size: 4.98vw; }
+  .asj-method .asj-heading:lang(es) { font-size: 4.6vw; }
+  .asj-stages p { margin-right: 0; }
+  .asj-model { --side: 17.4vw; }
+}
+@media (max-width: 760px) {
+  .asj-method-page {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto auto;
+    gap: var(--s-4) var(--s-1);
+    padding-block: 2rem 2.6rem;
+  }
+  .asj-method::before { mask-image: radial-gradient(ellipse 55% 34% at 84% 10%, black, transparent); }
+  .asj-method .asj-heading { max-width: 6.2em; font-size: clamp(2.05rem, 9.6vw, 3.8rem); }
+  .asj-method .asj-heading:lang(es) { max-width: 5.35em; }
+  .asj-model { grid-area: 1 / 2; --side: clamp(3.7rem, 18vw, 6rem); width: calc(var(--side) * 1.8); }
+  .asj-stages { grid-area: 2 / 1 / 3 / 3; }
+  .asj-stages li { grid-template-columns: 1.7rem 1fr; }
+  .asj-stages p { margin-right: 0; font-size: clamp(.96rem, 3.95vw, 1.05rem); }
+  .asj-stages h3 { font-size: clamp(1.18rem, 5.3vw, 1.55rem); }
+  .asj-tool-trigger { grid-area: 3 / 1 / 4 / 3; margin-top: .5rem; }
+  .asj-toolkit dl > div { display: block; padding-right: .5rem; }
+  .asj-toolkit dt { margin-bottom: .38rem; }
+  .asj-tool-names { font-size: .85rem; }
+}

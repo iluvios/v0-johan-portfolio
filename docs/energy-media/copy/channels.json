@@ -1,0 +1,54 @@
+{
+  "en": {
+    "metaTitle": "Energy Media | Turn more ad clicks into sales",
+    "metaDescription": "One AI-native marketing team for your ads, website and follow-up. Reply to inquiries 24/7 and see which campaigns lead to sales.",
+    "faq": [
+      [
+        "What can the AI assistant answer?",
+        "On the channels we connect, it uses answers you approve and collects details 24/7. It sends exceptions to your team for pricing, availability or a personal reply."
+      ],
+      [
+        "What can you track?",
+        "We record the source, first reply, booking or order and sale when the data is available. We flag anything we can’t match."
+      ],
+      [
+        "What do I provide?",
+        "Approve offers and budgets, send photos or footage, and tell us which inquiries became sales."
+      ],
+      [
+        "Can I ask for something else midmonth?",
+        "Yes. We’ll agree on what to move or quote the extra work before we start."
+      ],
+      [
+        "Will you guarantee sales?",
+        "We can commit to the agreed work and show you what we can measure. Demand, availability and how your team follows up also affect sales."
+      ]
+    ]
+  },
+  "es": {
+    "metaTitle": "Energy Media | Convierte más clics en ventas",
+    "metaDescription": "Un equipo para tus anuncios, tu sitio web y el seguimiento. Responde con IA las 24 horas y descubre qué campañas generan ventas.",
+    "faq": [
+      [
+        "¿Qué puede responder la IA?",
+        "En los canales que conectemos, usa respuestas que tú apruebas y pide datos las 24 horas. Tu equipo resuelve los casos especiales y confirma precios y disponibilidad."
+      ],
+      [
+        "¿Qué pueden medir?",
+        "Registramos el origen de la consulta, la primera respuesta, la cita o el pedido y la venta cuando tenemos los datos. Te avisamos si algo no se pudo verificar."
+      ],
+      [
+        "¿Qué necesitan de mí?",
+        "Que apruebes ofertas y presupuestos, compartas fotos o videos y nos cuentes qué consultas terminaron en ventas."
+      ],
+      [
+        "¿Puedo pedir un cambio a mitad de mes?",
+        "Claro. Acordamos qué tarea movemos o te cotizamos el trabajo adicional antes de empezar."
+      ],
+      [
+        "¿Me garantizan ventas?",
+        "Nos comprometemos a hacer el trabajo acordado y mostrarte lo que podemos medir. Las ventas también dependen de la demanda, la disponibilidad y el seguimiento de tu equipo."
+      ]
+    ]
+  }
+}

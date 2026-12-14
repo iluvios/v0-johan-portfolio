@@ -5,11 +5,20 @@ import Link from "next/link"
 import { ArrowLeft, Check, Download, Edit3, Linkedin, Mail, MapPin, Phone, Share2 } from "lucide-react"
 import { GlowButton } from "@/components/ui/glow-button"
 import { useLanguage } from "@/contexts/language-context"
+import { cvForDisplay } from "@/lib/asjohan/cv-copy"
 import { getCVData, DEFAULT_CV_DATA, type CVProfile } from "@/lib/profile-data"
 
 const toolbarCopy = {
-  en: { back: "Back to portfolio", edit: "Edit in admin", share: "Share", copied: "Link copied", print: "Download PDF" },
-  es: { back: "Volver al portafolio", edit: "Editar en admin", share: "Compartir", copied: "Enlace copiado", print: "Descargar PDF" },
+  en: {
+    back: "Back to portfolio", edit: "Edit in admin", share: "Share", copied: "Link copied",
+    print: "Print / Save PDF", controls: "CV controls", experience: "Experience", tools: "Tools",
+    skills: "Skills", education: "Education", languages: "Languages",
+  },
+  es: {
+    back: "Volver al portafolio", edit: "Editar", share: "Compartir", copied: "Enlace copiado",
+    print: "Imprimir / Guardar PDF", controls: "Opciones de la hoja de vida", experience: "Experiencia",
+    tools: "Herramientas", skills: "Habilidades", education: "Formación", languages: "Idiomas",
+  },
 }
 
 function SectionTitle({ children }: { children: string }) {
@@ -25,7 +34,8 @@ function SectionTitle({ children }: { children: string }) {
 export default function CVDocument({ embedded = false }: { embedded?: boolean }) {
   const { language } = useLanguage()
   const t = toolbarCopy[language]
-  const [cv, setCv] = useState<CVProfile>(DEFAULT_CV_DATA)
+  const [profile, setCv] = useState<CVProfile>(DEFAULT_CV_DATA)
+  const cv = cvForDisplay(profile, language)
   const [copied, setCopied] = useState(false)
   const [isAdmin, setIsAdmin] = useState(false)
 
@@ -68,9 +78,9 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
   const Main = embedded ? "div" : "main"
 
   return (
-    <div className="min-h-screen bg-background text-foreground print:bg-white print:text-slate-900">
+    <div data-brand="asj" className="johan-cv min-h-screen bg-background text-foreground print:bg-white print:text-slate-900">
       <nav
-        aria-label="CV controls"
+        aria-label={t.controls}
         className={
           embedded
             ? "no-print border-b border-foreground/10"
@@ -86,7 +96,7 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
               {t.back}
             </Link>
           )}
-          <div className="flex items-center gap-2">
+          <div className="cv-actions flex items-center gap-2">
             {isAdmin && (
               <GlowButton variant="ghost" size="sm" asChild className="hidden sm:inline-flex">
                 <Link href="/admin">
@@ -107,17 +117,20 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
         </div>
       </nav>
 
-      <Main className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12 print:max-w-none print:p-0" lang="en">
+      <Main className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12 print:max-w-none print:p-0" lang={language}>
         <article className="cv-document">
           <header className="cv-header rounded-xl border border-border bg-card p-6 sm:p-8 print:rounded-none print:border-0 print:border-b print:border-slate-300 print:bg-white print:px-0 print:pb-4 print:pt-0">
             <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-              <img
-                src="/images/johan-avatar.webp"
-                alt={cv.name}
-                width={112}
-                height={112}
-                className="h-24 w-24 shrink-0 rounded-full border border-border object-cover sm:h-28 sm:w-28 print:h-20 print:w-20"
-              />
+              <picture className="asj-cv-photo w-32 shrink-0 sm:w-40 print:w-20">
+                <source media="print" srcSet="/images/johan-avatar.webp" />
+                <img
+                  src="/images/johan/portrait.webp"
+                  alt={cv.name}
+                  width={160}
+                  height={160}
+                  className="h-auto w-full print:rounded-full"
+                />
+              </picture>
               <div className="min-w-0 flex-1">
                 <h1 className="font-display text-4xl font-medium sm:text-5xl print:text-3xl">{cv.name}</h1>
                 <p className="mt-2 text-lg text-accent print:mt-1 print:text-base print:text-blue-700">{cv.title}</p>
@@ -153,8 +166,8 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
             )}
           </header>
 
-          <section aria-label="Experience" className="mt-12 print:mt-5">
-            <SectionTitle>Experience</SectionTitle>
+          <section aria-label={t.experience} className="mt-12 print:mt-5">
+            <SectionTitle>{t.experience}</SectionTitle>
             <div className="flex flex-col">
               {cv.experiences.map((exp, i) => (
                 <article
@@ -183,7 +196,7 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
                     </ul>
                   )}
                   {exp.tools?.length > 0 && (
-                    <ul aria-label="Tools" className="mt-3 flex flex-wrap gap-1.5 print:mt-1.5 print:gap-1">
+                    <ul aria-label={t.tools} className="mt-3 flex flex-wrap gap-1.5 print:mt-1.5 print:gap-1">
                       {exp.tools.map((tool) => (
                         <li
                           key={tool}
@@ -200,8 +213,8 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
           </section>
 
           <div className="cv-bottom-section mt-12 grid grid-cols-1 gap-12 md:grid-cols-2 print:mt-5 print:grid-cols-2 print:gap-6">
-            <section aria-label="Skills">
-              <SectionTitle>Skills</SectionTitle>
+            <section aria-label={t.skills}>
+              <SectionTitle>{t.skills}</SectionTitle>
               <div className="space-y-5 print:space-y-2">
                 {cv.skillCategories.map((category) => (
                   <div key={category.category}>
@@ -217,8 +230,8 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
             </section>
 
             <div className="space-y-12 print:space-y-4">
-              <section aria-label="Education">
-                <SectionTitle>Education</SectionTitle>
+              <section aria-label={t.education}>
+                <SectionTitle>{t.education}</SectionTitle>
                 <div className="space-y-5 print:space-y-2">
                   {cv.education.map((edu) => (
                     <div key={`${edu.degree}-${edu.period}`}>
@@ -242,8 +255,8 @@ export default function CVDocument({ embedded = false }: { embedded?: boolean })
               </section>
 
               {cv.languages.length > 0 && (
-                <section aria-label="Languages">
-                  <SectionTitle>Languages</SectionTitle>
+                <section aria-label={t.languages}>
+                  <SectionTitle>{t.languages}</SectionTitle>
                   <ul className="space-y-1 text-sm text-muted-foreground print:text-[9pt] print:text-slate-700">
                     {cv.languages.map((item) => (
                       <li key={item}>{item}</li>

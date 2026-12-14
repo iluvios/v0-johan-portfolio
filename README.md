@@ -1,30 +1,36 @@
-# Johan Portfolio
+# A.S. Johan and Energy Media
 
-*Automatically synced with your [v0.dev](https://v0.dev) deployments*
+One Next.js application serves [A.S. Johan](https://asjohan.com/) and [Energy Media](https://energymedia.com.co/). Each domain has its own navigation, project selection, search metadata, sharing images and sitemap. The language switch saves the visitor’s English or Spanish preference.
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?style=for-the-badge&logo=vercel)](https://vercel.com/iluvios-projects/v0-johan-portfolio)
-[![Built with v0](https://img.shields.io/badge/Built%20with-v0.dev-black?style=for-the-badge)](https://v0.dev/chat/projects/KhMoaGGrbLf)
+## Local development
 
-## Overview
+Use Node 22 and the pinned pnpm version. The public pages run without credentials using the published portfolio snapshot.
 
-This repository will stay in sync with your deployed chats on [v0.dev](https://v0.dev).
-Any changes you make to your deployed app will be automatically pushed to this repository from [v0.dev](https://v0.dev).
+```sh
+corepack pnpm install --frozen-lockfile
+corepack pnpm run dev
+```
 
-## Deployment
+- [A.S. Johan](http://localhost:3000/?site=asjohan) includes the ranked project catalog, project details, notes, CV and contact.
+- [Energy Media](http://localhost:3000/?site=energymedia) opens the full homepage with its monthly plan. The footer links to the [interactive 3D tour](http://localhost:3000/v2?site=energymedia).
+- The site switch works on localhost and Vercel preview URLs and persists in a cookie. Public domains select the brand by hostname.
 
-Your project is live at:
+## Updating the sites
 
-**[https://vercel.com/iluvios-projects/v0-johan-portfolio](https://vercel.com/iluvios-projects/v0-johan-portfolio)**
+Portfolio copy lives in `lib/asjohan/`, `lib/portfolio.ts` and `lib/i18n.ts`. Use the original images for projects. [The catalog reader](lib/asjohan/public-projects.ts) respects project visibility.
 
-## Build your app
+Energy Media’s public English and Spanish copy lives in [docs/energy-media/copy](docs/energy-media/copy). The [offer](docs/energy-media/copy/offer.json) controls the monthly fee and the website commitment. [The tour](docs/energy-media/copy/cinema.json) provides the headlines and interaction labels.
 
-Continue building your app on:
+[Three.js](components/agency/cinema/) renders the [C++ models](scripts/energy-3d/). The compiled WebAssembly module and phone, tablet and landscape stills are in [public/brand/energy/cinema](public/brand/energy/cinema). Running the site needs no C++ compiler. When changing the meshes, set `ZIG` to Zig 0.14.1 or `CXX` to Clang++ with a WebAssembly linker, then run `pnpm run build:energy-3d`. Generate stills with `pnpm run stills:energy-3d` after setting `ENERGY_GL` to an isolated installation of `node-gles-webgl2@0.5.2`.
 
-**[https://v0.dev/chat/projects/KhMoaGGrbLf](https://v0.dev/chat/projects/KhMoaGGrbLf)**
+Run `corepack pnpm run build:energy-share` after changing the home, tour or industry photos. Include the [prepared JPEGs](docs/energy-media/assets/share) with the release so the server can render localized social cards without native image processing.
 
-## How It Works
+## Release checks
 
-1. Create and modify your project using [v0.dev](https://v0.dev)
-2. Deploy your chats from the v0 interface
-3. Changes are automatically pushed to this repository
-4. Vercel deploys the latest version from this repository
+```sh
+corepack pnpm run check:energy-3d
+corepack pnpm run typecheck
+corepack pnpm run build
+```
+
+Production follows `main` in the [shared Vercel project](https://vercel.com/energymedia/johan-portfolio). Verify both homepages, both sitemaps, their social cards, the portfolio catalog and the agency plan on desktop and mobile. Keep secrets, unpublished pricing scenarios, private project materials and local data out of release commits.

@@ -1,6 +1,6 @@
 import { type NextRequest, NextResponse } from "next/server"
 import { neon } from "@neondatabase/serverless"
-import { DEFAULT_PROJECTS } from "@/lib/projects"
+import { fallbackProjects } from "@/lib/project-fallback"
 import { requireAdmin } from "@/lib/admin-auth"
 
 function getDatabaseUrl(): string | undefined {
@@ -27,8 +27,9 @@ export async function POST(request: NextRequest) {
     const dbUrl = getDatabaseUrl()
 
     if (!dbUrl) {
-      // In-memory fallback: rearrange DEFAULT_PROJECTS to match order of projectIds
-      const projectMap = new Map(DEFAULT_PROJECTS.map((p) => [p.id, p]))
+      // The admin editor is hosted on the personal site.
+      const projects = fallbackProjects()
+      const projectMap = new Map(projects.map((p) => [p.id, p]))
       const reordered = []
 
       for (let i = 0; i < projectIds.length; i++) {
@@ -45,8 +46,8 @@ export async function POST(request: NextRequest) {
         reordered.push(remaining)
       }
 
-      DEFAULT_PROJECTS.length = 0
-      DEFAULT_PROJECTS.push(...reordered)
+      projects.length = 0
+      projects.push(...reordered)
 
       return NextResponse.json({ success: true, count: projectIds.length })
     }

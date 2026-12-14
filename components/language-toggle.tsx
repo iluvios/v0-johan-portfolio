@@ -2,8 +2,22 @@
 
 import { useLanguage } from "@/contexts/language-context";
 
-export default function LanguageToggle() {
+export default function LanguageToggle({ compact = false }: { compact?: boolean }) {
   const { language, setLanguage } = useLanguage();
+  if (compact) {
+    const next = language === "en" ? "es" : "en";
+    return (
+      <button
+        className="johan-language"
+        lang={next}
+        type="button"
+        aria-label={next === "es" ? "Cambiar a español" : "Switch to English"}
+        onClick={() => setLanguage(next)}
+      >
+        {next.toUpperCase()}
+      </button>
+    );
+  }
   return (
     <button
       type="button"

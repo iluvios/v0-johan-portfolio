@@ -20,6 +20,8 @@ import {
   InputGroupButton,
 } from "@/components/ui/input-group";
 import { Reveal } from "@/components/portfolio-motion";
+import { useSite } from "@/contexts/site-context";
+import { Invitation } from "@/components/asjohan/contact";
 import { usePortfolioCopy, formatDate, readTimeLabel } from "@/lib/portfolio";
 import type { Project } from "@/lib/projects";
 import type { BlogPost } from "@/lib/blog";
@@ -38,16 +40,21 @@ export function PageIntro({
   title,
   description,
   compact = false,
+  accentWords = 0,
 }: {
   eyebrow: string;
   title: string;
   description: string;
   compact?: boolean;
+  accentWords?: number;
 }) {
+  const words = title.split(" ");
   return (
     <header className={compact ? "page-intro page-intro--compact" : "page-intro"}>
       <Eyebrow>{eyebrow}</Eyebrow>
-      <h1 className="page-title">{title}</h1>
+      <h1 className="page-title">
+        {accentWords ? <>{words.slice(0, -accentWords).join(" ")} <em className="asj-italic">{words.slice(-accentWords).join(" ")}</em></> : title}
+      </h1>
       <p className="page-description">{description}</p>
     </header>
   );
@@ -56,7 +63,7 @@ export function PageIntro({
 // Numbers in a result line ("+132%", "$59.8K", "16.5 → 6.5") stand out so the result reads at a glance.
 const NUMBER = /([+−-]?[$~]?\d[\d.,]*\s?(?:%|×|x\b|K\b|M\b)?(?:\s?→\s?[$~]?\d[\d.,]*\s?(?:%|×|K\b|M\b)?)?)/;
 
-function Result({ text }: { text: string }) {
+export function Result({ text }: { text: string }) {
   return (
     <>
       {text.split(NUMBER).map((part, i) =>
@@ -114,9 +121,9 @@ export function ProjectCard({
       </Link>
       <div className="project-caption">
         <div>
-          <h3>
+          <h2>
             <Link href={`/projects/${project.id}`}>{project.title}</Link>
-          </h3>
+          </h2>
           {(project.impact || project.client) && (
             <p>
               <Result text={project.impact || project.client || ""} />
@@ -263,6 +270,8 @@ export function MissingContent({ kind }: { kind: "project" | "article" }) {
 
 export function ContactInvitation() {
   const { copy } = usePortfolioCopy();
+  const { isAgency } = useSite();
+  if (!isAgency) return <Invitation />;
   return (
     <Reveal>
       <section className="contact-invitation">

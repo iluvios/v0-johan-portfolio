@@ -1,0 +1,401 @@
+{
+  "version": "EM-W3",
+  "en": {
+    "nav": {
+      "home": "Home",
+      "how": "How it works",
+      "tour": "Explore in 3D",
+      "work": "Our work",
+      "about": "About us",
+      "plan": "Pricing",
+      "contact": "Let’s talk",
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "pause": "Pause motion",
+      "play": "Resume motion",
+      "region": "Medellín, Colombia · US & Latin America",
+      "back": "Back to top",
+      "lang": "Cambiar a español",
+      "area": "Industries",
+      "see": "Explore industries",
+      "industryTitle": "What business are you in?",
+      "industryIntro": "Find your business and see how your marketing team would turn a message into a tour, an estimate or a booking.",
+      "all": "All industries",
+      "method": "How it works",
+      "fromAd": "What we measure",
+      "exampleTag": "Example inquiry",
+      "openReply": "See an AI reply",
+      "closeReply": "Show the question",
+      "fit": "How would this work for you?",
+      "choose": "Choose your industry"
+    },
+    "scene": {
+      "notice": "From a Google ad",
+      "time": "9:07 PM",
+      "message": "Can I get 12 centerpieces by Friday?",
+      "label": "One order · Florist example",
+      "link": "See the reply",
+      "steps": [
+        {
+          "label": "AI replies 24/7",
+          "heading": "Reply while the buyer is still looking.",
+          "text": "The AI assistant collects the missing details and passes them to your team.",
+          "from": "AI assistant",
+          "line": "Where should we deliver? I’ll send the details to our florist for a quote.",
+          "time": "9:07 PM",
+          "reply": "Miami, 33130. We need them by 4.",
+          "by": "Customer"
+        },
+        {
+          "label": "You quote",
+          "heading": "Send the quote without starting over.",
+          "text": "Your team has the date, delivery area and quantity in one place.",
+          "from": "Florist",
+          "line": "We can deliver all 12 by 4 on Friday. Your quote is in your inbox.",
+          "time": "8:30 AM",
+          "reply": "Great, I’ll check with my partner.",
+          "by": "Customer"
+        },
+        {
+          "label": "We follow up",
+          "heading": "Give an open quote a second chance.",
+          "text": "A reminder goes out automatically if the buyer hasn’t replied.",
+          "from": "Automatic follow-up",
+          "line": "Still need the flowers for Friday? We can adjust the order.",
+          "time": "Next day",
+          "reply": "Yes, let’s go ahead. How do I pay?",
+          "by": "Customer"
+        },
+        {
+          "label": "Track sales",
+          "heading": "See which ad earned the order.",
+          "text": "Once you record the payment, we match it to the inquiry. If the link is missing, we flag it.",
+          "from": "Payment recorded"
+        }
+      ],
+      "next": "Next step",
+      "again": "Back to the first reply",
+      "run": "Play the example",
+      "stop": "Pause the example",
+      "frame": "Step",
+      "via": "Google Ads",
+      "order": "12 centerpieces",
+      "result": "Paid",
+      "tracker": "Follow the order",
+      "prev": "Previous step"
+    },
+    "benefits": {
+      "kicker": "What we do",
+      "title": "Make your next ad dollar work harder.",
+      "features": [
+        [
+          "Get found by the right buyers.",
+          "We build ads around the questions your best customers ask before they buy."
+        ],
+        [
+          "Show why you’re worth hiring.",
+          "We build a site that shows your work, explains pricing and makes it easy to get a quote."
+        ],
+        [
+          "Earn reviews and repeat sales.",
+          "After the sale, we ask for a review. When it’s time to reorder, we send a reminder."
+        ],
+        [
+          "Know where to invest next.",
+          "We check what sold each week and bring you a new ad, offer or page to test."
+        ]
+      ]
+    },
+    "proof": {
+      "kicker": "Client work",
+      "title": "{{count}} WhatsApp chats from Google Ads.",
+      "line": "A factory sells nets. A cat owner wants a safer balcony. We built a page for that search and added a WhatsApp button.",
+      "context": "All Redepesca Google Ads campaigns in 2021. The report measures chat starts.",
+      "link": "See the campaign",
+      "all": "More projects",
+      "page": "Three projects with the original reports.",
+      "open": "View project",
+      "original": "Original website",
+      "report": "Campaign report",
+      "analytics": "Analytics report",
+      "keywords": "Keyword report",
+      "limit": "What the report measures",
+      "more": "All projects",
+      "verified": "Client feedback"
+    },
+    "price": {
+      "short": "The monthly plan",
+      "month": "See a sample month",
+      "who": "Who does what",
+      "faq": "Questions owners ask",
+      "choose": "Choose a business type"
+    },
+    "contact": {
+      "kicker": "Free introductory call",
+      "intro": "Tell us what you sell and how customers reach you. We’ll use a recent inquiry to plan the first steps.",
+      "topic": "Where could you use a hand?",
+      "options": [
+        "Sell more from my ads",
+        "Get more inquiries",
+        "Follow up faster"
+      ],
+      "draft": "Can we schedule a free call about your {{fee}} monthly marketing plan?",
+      "subject": "A call about my business",
+      "email": "Open email draft",
+      "copy": "Copy message",
+      "copied": "Message copied",
+      "copyHelp": "Select and copy the message below.",
+      "hint": "You can edit the draft before you send it.",
+      "whatsapp": "Start a WhatsApp chat",
+      "book": "Schedule a free call",
+      "review": "Review the price and terms",
+      "reason": "My first priority is to",
+      "note": "Tell us what you sell and where customers reach you. Please leave out private customer details."
+    },
+    "team": {
+      "kicker": "About Energy Media",
+      "heading": "Meet your marketing team.",
+      "intro": "We’re a bilingual team based in Medellín. We work directly with service businesses and stores across the US and Latin America.",
+      "sub": "We start with your last quote request.",
+      "body": "What did the customer search for? Who replied? Did they buy? That’s how we decide what to improve first.",
+      "link": "Johan’s portfolio",
+      "who": "Good ideas, tested quickly.",
+      "more": "Our team writes the ads and reviews the replies. We use AI to test variations, answer routine questions and flag requests that need you.",
+      "people": "Meet the team",
+      "members": [
+        {
+          "role": "Co-founder · Marketing technology",
+          "body": "Connects your website, customer records and AI assistant so your team can follow up."
+        },
+        {
+          "role": "Paid media expert",
+          "body": "Chooses audiences, sets budgets and tests new ads on Google and Meta."
+        },
+        {
+          "role": "Digital design lead",
+          "body": "Designs your website, brand, videos and campaign creative."
+        },
+        {
+          "role": "Junior paid media specialist",
+          "body": "Launches ad tests, checks spend and prepares your weekly numbers."
+        }
+      ]
+    },
+    "meta": {
+      "services": "Marketing team and pricing",
+      "work": "Client work",
+      "about": "About the team",
+      "contact": "Contact Energy Media",
+      "industries": "Marketing by industry"
+    }
+  },
+  "es": {
+    "nav": {
+      "home": "Inicio",
+      "how": "Cómo funciona",
+      "tour": "Recorrido en 3D",
+      "work": "Proyectos",
+      "about": "Nosotros",
+      "plan": "Precio",
+      "contact": "Hablemos",
+      "menu": "Menú",
+      "close": "Cerrar",
+      "skip": "Ir al contenido",
+      "pause": "Pausar animaciones",
+      "play": "Activar animaciones",
+      "region": "Medellín, Colombia · EE. UU. y Latinoamérica",
+      "back": "Volver arriba",
+      "lang": "Switch to English",
+      "area": "Sectores",
+      "see": "Ver sectores",
+      "industryTitle": "¿A qué te dedicas?",
+      "industryIntro": "Elige tu sector y mira cómo la primera consulta puede convertirse en una visita, una cotización o una reserva.",
+      "all": "Todos los sectores",
+      "method": "Cómo funciona",
+      "fromAd": "Qué medimos",
+      "exampleTag": "Ejemplo de una consulta",
+      "openReply": "Ver respuesta de la IA",
+      "closeReply": "Ver la pregunta",
+      "fit": "¿Cómo sería para tu negocio?",
+      "choose": "Elige tu sector"
+    },
+    "scene": {
+      "notice": "Desde Google Ads",
+      "time": "9:07 p. m.",
+      "message": "¿Me cotizan 12 centros de mesa para el viernes?",
+      "label": "Un pedido · Ejemplo de una floristería",
+      "link": "Ver la respuesta",
+      "steps": [
+        {
+          "label": "IA 24/7",
+          "heading": "Responde mientras aún están buscando.",
+          "text": "El asistente pide los datos que faltan y se los pasa a tu equipo.",
+          "from": "Asistente de IA",
+          "line": "¿En qué barrio sería la entrega? Así te preparamos la cotización.",
+          "time": "9:07 p. m.",
+          "reply": "En Laureles. Los necesito a las cuatro.",
+          "by": "Cliente"
+        },
+        {
+          "label": "Tú cotizas",
+          "heading": "Cotiza sin volver a pedir los datos.",
+          "text": "Tu equipo ya tiene la fecha, la zona de entrega y la cantidad en un solo lugar.",
+          "from": "Floristería",
+          "line": "Podemos entregar los 12 el viernes a las cuatro. Te envié la cotización al correo.",
+          "time": "8:30 a. m.",
+          "reply": "¡Gracias! Ya lo reviso con mi pareja.",
+          "by": "Cliente"
+        },
+        {
+          "label": "Seguimiento",
+          "heading": "Retoma la cotización pendiente.",
+          "text": "Si el cliente deja de responder, el sistema envía un recordatorio.",
+          "from": "Mensaje automático",
+          "line": "¿Aún necesitas las flores para el viernes? Podemos ajustar el pedido.",
+          "time": "Día siguiente",
+          "reply": "Sí, confirmemos el pedido. ¿Cómo pago?",
+          "by": "Cliente"
+        },
+        {
+          "label": "Venta",
+          "heading": "Descubre qué anuncio generó el pedido.",
+          "text": "Cuando registras el pago, lo vinculamos con la consulta inicial. Si faltan datos, te avisamos.",
+          "from": "Pago registrado"
+        }
+      ],
+      "next": "Siguiente paso",
+      "again": "Volver a la primera respuesta",
+      "run": "Reproducir el ejemplo",
+      "stop": "Pausar el ejemplo",
+      "frame": "Paso",
+      "via": "Google Ads",
+      "order": "12 centros de mesa",
+      "result": "Pagado",
+      "tracker": "Sigue el pedido",
+      "prev": "Paso anterior"
+    },
+    "benefits": {
+      "kicker": "Qué hacemos",
+      "title": "Sácale más provecho a lo que inviertes en publicidad.",
+      "features": [
+        [
+          "Atrae al cliente que buscas.",
+          "Creamos anuncios a partir de lo que tus mejores clientes preguntan antes de comprar."
+        ],
+        [
+          "Muestra por qué elegirte.",
+          "Creamos una web que muestra tu trabajo, explica los precios y facilita pedir una cotización."
+        ],
+        [
+          "Consigue reseñas y nuevas compras.",
+          "Después de la venta, pedimos una reseña. Cuando sea hora de volver a comprar, enviamos un recordatorio."
+        ],
+        [
+          "Decide dónde invertir.",
+          "Cada semana revisamos qué se vendió y te proponemos un anuncio, una oferta o una página para probar."
+        ]
+      ]
+    },
+    "proof": {
+      "kicker": "Proyectos",
+      "title": "{{count}} conversaciones por WhatsApp desde Google Ads.",
+      "line": "Una fábrica vende mallas. Quien tiene un gato quiere proteger el balcón. Creamos una página para esa búsqueda y le pusimos un botón de WhatsApp.",
+      "context": "Total de chats iniciados en todas las campañas de Google Ads de Redepesca en 2021.",
+      "link": "Ver la campaña",
+      "all": "Más proyectos",
+      "page": "Tres proyectos con sus informes originales.",
+      "open": "Ver proyecto",
+      "original": "Sitio original",
+      "report": "Informe de la campaña",
+      "analytics": "Informe de Analytics",
+      "keywords": "Informe de palabras clave",
+      "limit": "Qué mide el informe",
+      "more": "Todos los proyectos",
+      "verified": "Opiniones de clientes"
+    },
+    "price": {
+      "short": "Plan mensual",
+      "month": "Ver un mes de ejemplo",
+      "who": "Quién hace qué",
+      "faq": "Preguntas frecuentes",
+      "choose": "Elige el tipo de negocio"
+    },
+    "contact": {
+      "kicker": "Primera llamada gratis",
+      "intro": "Cuéntanos qué vendes y por dónde te escriben. Con una consulta reciente podemos definir por dónde empezar.",
+      "topic": "¿En qué te ayudamos?",
+      "options": [
+        "Vender más con mis anuncios",
+        "Recibir más consultas",
+        "Responder más rápido"
+      ],
+      "draft": "¿Podemos agendar una llamada gratis para hablar del plan de marketing de {{fee}} al mes?",
+      "subject": "Una llamada para hablar de mi negocio",
+      "email": "Abrir borrador de correo",
+      "copy": "Copiar mensaje",
+      "copied": "Mensaje copiado",
+      "copyHelp": "Selecciona y copia el mensaje de abajo.",
+      "hint": "Puedes editar el correo antes de enviarlo.",
+      "whatsapp": "Escribir por WhatsApp",
+      "book": "Agendar una llamada gratis",
+      "review": "Ver precio y condiciones",
+      "reason": "Mi prioridad es",
+      "note": "Cuéntanos qué vendes y por dónde te escriben. No incluyas datos personales de tus clientes."
+    },
+    "team": {
+      "kicker": "Sobre Energy Media",
+      "heading": "Conoce a tu equipo de marketing.",
+      "intro": "Trabajamos desde Medellín en inglés y español. Acompañamos a tiendas y negocios de servicios en Estados Unidos y Latinoamérica.",
+      "sub": "Empezamos por la última cotización que te pidieron.",
+      "body": "¿Qué buscó el cliente? ¿Quién le respondió? ¿Compró? Así decidimos qué mejorar primero.",
+      "link": "Portafolio de Johan",
+      "who": "Buenas ideas que probamos rápido.",
+      "more": "Nuestro equipo escribe los anuncios y revisa las respuestas. Usamos IA para probar versiones, resolver dudas frecuentes y avisarte cuando el cliente te necesita.",
+      "people": "Conoce al equipo",
+      "members": [
+        {
+          "role": "Cofundador · Tecnología de marketing",
+          "body": "Conecta tu sitio web, tu registro de clientes y el asistente de IA para facilitar el seguimiento."
+        },
+        {
+          "role": "Experto en pauta digital",
+          "body": "Define los públicos, maneja el presupuesto y prueba anuncios en Google y Meta."
+        },
+        {
+          "role": "Líder de diseño digital",
+          "body": "Diseña tu identidad visual, sitio web, videos y piezas para las campañas."
+        },
+        {
+          "role": "Especialista júnior en pauta digital",
+          "body": "Activa los anuncios, revisa el gasto y prepara los resultados de la semana."
+        }
+      ]
+    },
+    "meta": {
+      "services": "Equipo de marketing y precio",
+      "work": "Proyectos",
+      "about": "Nuestro equipo",
+      "contact": "Habla con Energy Media",
+      "industries": "Marketing por sector"
+    }
+  },
+  "people": [
+    {
+      "name": "Johan Alvarez",
+      "photo": "/images/johan-portrait.webp"
+    },
+    {
+      "name": "Sebastian",
+      "photo": "/media/team/sebastian.webp"
+    },
+    {
+      "name": "Santiago",
+      "photo": "/media/team/santiago.webp"
+    },
+    {
+      "name": "Nidward Pernía",
+      "photo": "/media/team/nidward.webp"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[
+  { "name": "tall", "width": 780, "height": 1460, "media": "(max-aspect-ratio: 2/3)" },
+  { "name": "square", "width": 1120, "height": 1080, "media": "(max-aspect-ratio: 11/10)" },
+  { "name": "wide", "width": 2250, "height": 900, "media": "" }
+]

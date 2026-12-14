@@ -7,6 +7,7 @@ import {
   useEffect,
   type ReactNode,
 } from "react";
+import { useRouter } from "next/navigation";
 import { type Language, getBrowserLanguage } from "@/lib/i18n";
 
 interface LanguageContextType {
@@ -29,6 +30,7 @@ export function LanguageProvider({
   children: ReactNode;
 }) {
   const [language, setLanguageState] = useState<Language>(initialLanguage);
+  const router = useRouter();
 
   useEffect(() => {
     // Respect an explicit user choice first; otherwise keep the server's
@@ -59,6 +61,9 @@ export function LanguageProvider({
       localStorage.setItem(MANUAL_STORAGE_KEY, lang);
       localStorage.setItem(LEGACY_STORAGE_KEY, lang);
     } catch {}
+    // Lets the server render titles, descriptions and pages in the chosen language on the next request.
+    document.cookie = `lang=${lang}; path=/; max-age=31536000; samesite=lax`;
+    router.refresh();
   };
 
   return (

@@ -1,0 +1,9 @@
+/* The order is intentional. A.S.J. opts in at the public header or standalone CV. */
+@import "../styles/asjohan/tokens.css";
+@import "../styles/asjohan/foundation.css";
+@import "../styles/asjohan/cover.css";
+@import "../styles/asjohan/pages.css";
+@import "../styles/asjohan/approach.css";
+@import "../styles/asjohan/workflow.css";
+@import "../styles/asjohan/people.css";
+@import "../styles/asjohan/notes.css";

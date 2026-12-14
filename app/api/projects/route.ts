@@ -1,6 +1,7 @@
 import { type NextRequest, NextResponse } from "next/server"
 import { neon } from "@neondatabase/serverless"
-import { DEFAULT_PROJECTS, cleanCaseStudy, normalizeCaseStudy, normalizeProject, type Project } from "@/lib/projects"
+import { fallbackProjects } from "@/lib/project-fallback"
+import { cleanCaseStudy, normalizeCaseStudy, normalizeProject, type Project } from "@/lib/projects"
 import { isAdmin, requireAdmin } from "@/lib/admin-auth"
 import { SITE_HEADER, isSiteId, resolveSiteFromHost, type SiteId } from "@/lib/tenant"
 
@@ -54,7 +55,7 @@ export async function GET(request: NextRequest) {
 
   if (!dbUrl) {
     return NextResponse.json(
-      filterFallbackProjects(DEFAULT_PROJECTS, { category, featured, site, includeAll }),
+      filterFallbackProjects(fallbackProjects(site), { category, featured, site, includeAll }),
     )
   }
 
@@ -124,12 +125,12 @@ export async function GET(request: NextRequest) {
     }
 
     if (!projects || projects.length === 0) {
-      // Only fall back to DEFAULT_PROJECTS when the table itself has zero rows.
+      // Only use the offline catalog when the table itself has zero rows.
       // If the table has rows and none match this site's filter, return an empty list honestly.
       const [anyRow] = await sql`SELECT 1 FROM projects LIMIT 1`
       if (!anyRow) {
         return NextResponse.json(
-          filterFallbackProjects(DEFAULT_PROJECTS, { category, featured, site, includeAll }),
+          filterFallbackProjects(fallbackProjects(site), { category, featured, site, includeAll }),
         )
       }
       return NextResponse.json([])
@@ -139,7 +140,7 @@ export async function GET(request: NextRequest) {
   } catch (error) {
     console.warn("Database query error, returning fallback projects:", error)
     return NextResponse.json(
-      filterFallbackProjects(DEFAULT_PROJECTS, { category, featured, site, includeAll }),
+      filterFallbackProjects(fallbackProjects(site), { category, featured, site, includeAll }),
     )
   }
 }
@@ -159,7 +160,7 @@ export async function POST(request: NextRequest) {
         created_at: new Date().toISOString(),
         updated_at: new Date().toISOString(),
       })
-      DEFAULT_PROJECTS.unshift(newProject)
+      fallbackProjects(resolveRequestSite(request)).unshift(newProject)
       return NextResponse.json(newProject)
     }
 

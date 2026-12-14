@@ -1,0 +1,35 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="em-art">
+  <title id="em-art">Receipt</title>
+  <defs>
+    <path id="shape" fill-rule="evenodd" d="M79 74Q79 47 106 47H214Q241 47 241 74V257Q241 278 225 268L200 251L168 272Q160 277 152 272L120 251L95 268Q79 278 79 257Z M122 104A9 9 0 0 0 122 122H198A9 9 0 0 0 198 104Z M122 153A9 9 0 0 0 122 171H171A9 9 0 0 0 171 153Z"/>
+    <clipPath id="face"><path clip-rule="evenodd" d="M79 74Q79 47 106 47H214Q241 47 241 74V257Q241 278 225 268L200 251L168 272Q160 277 152 272L120 251L95 268Q79 278 79 257Z M122 104A9 9 0 0 0 122 122H198A9 9 0 0 0 198 104Z M122 153A9 9 0 0 0 122 171H171A9 9 0 0 0 171 153Z"/></clipPath>
+    <linearGradient id="light" x1=".15" y1="0" x2=".71" y2="1" gradientTransform="rotate(-9 .5 .5)">
+      <stop stop-color="#63E4F8"/>
+      <stop offset=".37" stop-color="#0086EA"/>
+      <stop offset=".74" stop-color="#3379FA"/>
+      <stop offset=".94" stop-color="#000638" stop-opacity=".67"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx=".24" cy="0" r=".95">
+      <stop stop-color="#FFFFFF" stop-opacity=".44"/>
+      <stop offset=".43" stop-color="#00FAFE" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#3379FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1=".38" y1=".06" x2=".55" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".56" stop-color="#63E4F8"/>
+      <stop offset="1" stop-color="#3379FA"/>
+    </linearGradient>
+    <filter id="frost" color-interpolation-filters="sRGB" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <g transform="rotate(9 160 160)" stroke-linejoin="round">
+    <use xlink:href="#shape" fill="#3379FA"/>
+    <use xlink:href="#shape" fill="url(#light)"/>
+    <use xlink:href="#shape" fill="url(#bloom)"/>
+    <g clip-path="url(#face)">
+      <use xlink:href="#shape" fill="none" stroke="url(#rim)" stroke-width="12" filter="url(#frost)"/>
+    </g>
+    <use xlink:href="#shape" fill="none" stroke="url(#rim)" stroke-width="1.6"/>
+  </g>
+</svg>

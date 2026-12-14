@@ -3,8 +3,9 @@
 import useSWR from "swr";
 import { useLanguage } from "@/contexts/language-context";
 import { useSite } from "@/contexts/site-context";
-import { getProjects, getFeaturedProjects, getProject } from "@/lib/projects";
+import { getProjects, getFeaturedProjects, getProject, type Project } from "@/lib/projects";
 import { getBlogPosts, getBlogPost } from "@/lib/blog";
+import { rankProjects } from "@/lib/asjohan/project-relevance";
 import {
   portfolioCopy,
   agencyPortfolioOverrides,
@@ -34,16 +35,20 @@ export function usePortfolioCopy() {
         },
       }
     : base;
-  const categoryName = (value: string) =>
-    language === "es" ? (CATEGORY_ES[value] ?? value) : value;
+  const categoryName = (value: string) => {
+    if (language !== "es") return value;
+    if (!isAgency && value === "Growth marketing") return "Marketing de crecimiento";
+    return CATEGORY_ES[value] ?? value;
+  };
   return { copy, language, categoryName };
 }
 
-export function useProjects() {
+export function useProjects(initial?: Project[]) {
   const { site } = useSite();
-  return useSWR(["portfolio-projects", site], () =>
-    getProjects(undefined, { site }),
-  );
+  return useSWR(initial ? null : ["portfolio-projects", site], async () => {
+    const projects = await getProjects(undefined, { site });
+    return site === "asjohan" ? rankProjects(projects) : projects;
+  }, { fallbackData: initial });
 }
 
 export function useFeaturedProjects() {
@@ -53,12 +58,13 @@ export function useFeaturedProjects() {
   );
 }
 
-export function useProject(id: number) {
+export function useProject(id: number, initial?: Project) {
   const { site } = useSite();
-  return useSWR(["portfolio-project", site, id], () =>
+  return useSWR(initial ? null : ["portfolio-project", site, id], () =>
     Number.isSafeInteger(id) && id > 0
       ? getProject(id, site)
       : Promise.resolve(null),
+    { fallbackData: initial },
   );
 }
 

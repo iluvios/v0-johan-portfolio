@@ -2,6 +2,10 @@ import type { ReactNode } from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import "./johan.css";
+import "@/docs/energy-media/assets/energy.css";
+import "./energy.css";
+import {agencyContent, agencyMetadata} from "@/lib/agency/content";
 import SiteShell from "@/components/site-shell";
 import { SiteProvider } from "@/contexts/site-context";
 import { LanguageProvider } from "@/contexts/language-context";
@@ -24,44 +28,52 @@ export async function generateMetadata(): Promise<Metadata> {
   const site = await getServerSite();
 
   if (site === "energymedia") {
+    const lang = await getServerLanguage();
+    const {title,description}=agencyMetadata(lang);
     return {
+      alternates:{canonical:"https://energymedia.com.co/"},
       metadataBase: new URL("https://energymedia.com.co"),
       title: {
-        default: "Energy Media | Marketing for Small Businesses",
+        default: title,
         template: "%s | Energy Media",
       },
-      description:
-        "An experienced marketing team for businesses with fewer than 20 people: ads, website, social media, email and follow up run as one connected system, with plans from $1,000 a month.",
+      description,
       openGraph: {
-        title: "Energy Media | Marketing for Small Businesses",
-        description:
-          "Ads, social media, email, websites, landing pages, tracking and CRM, built and run by one team that answers for new customers.",
+        title,
+        description,
         url: "https://energymedia.com.co",
+        locale:lang==="es"?"es_CO":"en_US",
         siteName: "Energy Media",
         type: "website",
       },
       twitter: { card: "summary_large_image" },
-      icons: { icon: "/media/brand/energy-media-icon.png", apple: "/media/brand/energy-media-icon.png" },
+      icons: { icon: "/brand/energy/symbol-night.svg", apple: "/brand/energy/symbol-night.png" },
     };
   }
 
+  const es = (await getServerLanguage()) === "es";
+  const title = es
+    ? "Johan Alvarez | Estrategia y tecnología de marketing"
+    : "Johan Alvarez | Senior Growth Marketer";
+  const description = es
+    ? "Lidero equipos de marketing, pruebo campañas y configuro el CRM, la medición y el seguimiento para saber qué genera ventas. Conoce mis proyectos y mi trayectoria."
+    : "I lead growth marketing teams and set up the tracking, CRM and automation behind their campaigns. See my work, results and CV.";
   return {
     metadataBase: new URL("https://asjohan.com"),
-    title: {
-      default: "Johan Alvarez | Senior Growth Marketer",
-      template: "%s | Johan Alvarez",
-    },
-    description:
-      "Johan Alvarez is a growth team of one: he runs paid media, landing pages, lifecycle email and SEO, and builds the attribution, CRM and automation behind them. Open to growth marketing roles, remote on US hours.",
+    title: { default: title, template: "%s | Johan Alvarez" },
+    description,
     openGraph: {
-      title: "Johan Alvarez | Senior Growth Marketer",
-      description:
-        "Senior growth marketer: campaigns, landing pages, CRM and lifecycle automation, and attribution, with the case studies to show for it.",
+      title,
+      description,
       url: "https://asjohan.com",
-      siteName: "Johan Alvarez",
+      siteName: "A.S. Johan",
       type: "website",
     },
     twitter: { card: "summary_large_image" },
+    icons: {
+      icon: { url: "/brand/asj/icon.svg", type: "image/svg+xml" },
+      apple: "/brand/asj/apple-touch-icon.png",
+    },
   };
 }
 
@@ -71,7 +83,7 @@ const personJsonLd = {
   name: "Johan Alvarez",
   jobTitle: "Senior Growth Marketer",
   url: "https://asjohan.com",
-  image: "https://asjohan.com/images/johan-portrait.webp",
+  image: "https://asjohan.com/images/johan/share.jpg",
   email: `mailto:${CONTACT_EMAIL}`,
   sameAs: [LINKEDIN_URL],
   address: {
@@ -96,8 +108,7 @@ const agencyJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "Energy Media",
-  description:
-    "Full funnel marketing for small businesses: ads, website, social media, email, chat and CRM built as one connected system and run by one team, for businesses in the US, Colombia and Latin America.",
+  description: agencyMetadata("en").description,
   url: "https://energymedia.com.co",
   email: `mailto:${AGENCY_EMAIL}`,
   founder: {
@@ -114,11 +125,13 @@ const agencyJsonLd = {
   availableLanguage: ["es", "en"],
 };
 
-export const viewport: Viewport = {
-  themeColor: "#080e1c",
-  width: "device-width",
-  initialScale: 1,
-};
+export async function generateViewport(): Promise<Viewport> {
+  return {
+    themeColor: (await getServerSite()) === "asjohan" ? "#fdf3df" : "#080e1c",
+    width: "device-width",
+    initialScale: 1,
+  };
+}
 
 export default async function RootLayout({
   children,
@@ -129,12 +142,13 @@ export default async function RootLayout({
     getServerSite(),
     getServerLanguage(),
   ]);
-  const jsonLd = site === "energymedia" ? agencyJsonLd : personJsonLd;
+  const jsonLd = site === "energymedia" ? {...agencyJsonLd,description:agencyMetadata(initialLanguage).description} : personJsonLd;
 
   return (
     <html
       lang={initialLanguage}
       data-site={site}
+      data-scroll-behavior="smooth"
       className={`dark bg-background ${inter.variable} ${space.variable}`}
     >
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
@@ -145,7 +159,7 @@ export default async function RootLayout({
         <SiteProvider site={site}>
           <LanguageProvider initialLanguage={initialLanguage}>
             <PortfolioMotion>
-              <SiteShell>{children}</SiteShell>
+              <SiteShell agency={site === "energymedia"?agencyContent():undefined}>{children}</SiteShell>
             </PortfolioMotion>
           </LanguageProvider>
         </SiteProvider>

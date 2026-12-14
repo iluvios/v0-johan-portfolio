@@ -1,0 +1,48 @@
+/* Derived from tokens.json by source/build.mjs. Opt in on the agency surface only. */
+[data-em] {
+  --em-brand: "Energy Media";
+  --em-navy: #080E1C;
+  --em-panel: #0E1525;
+  --em-slate: #1B2337;
+  --em-line: #2B3446;
+  --em-muted: #99A4B8;
+  --em-body: #B4BECF;
+  --em-ice: #EEF2F6;
+  --em-blue: #3379FA;
+  --em-cyan: #63E4F8;
+  --em-aqua: #00FAFE;
+  --em-azure: #0086EA;
+  --em-ink: #000638;
+  --em-white: #FFFFFF;
+  --em-studio: radial-gradient(ellipse 48% 83% at 80% 60%, rgb(0 134 234 / 22%), transparent 86%), var(--em-navy);
+  --em-glass: linear-gradient(117deg, rgb(99 228 248 / 12%), rgb(51 121 250 / 6%) 44%, rgb(8 14 28 / 52%) 80%), var(--em-panel);
+  --em-refraction: linear-gradient(105deg, transparent 22%, rgb(51 121 250 / 12%) 34%, rgb(99 228 248 / 32%) 38%, transparent 38.5%, transparent 41%, rgb(51 121 250 / 18%) 41.3%, transparent 57%);
+  --em-edge: linear-gradient(115deg, var(--em-aqua), var(--em-azure) 75%, var(--em-blue));
+  --em-frost: repeating-linear-gradient(95.4deg, transparent 0 7px, rgb(99 228 248 / 5%) 8px, rgb(51 121 250 / 3%) 10px, transparent 13px);
+  --em-button: linear-gradient(105deg, var(--em-cyan), var(--em-aqua));
+  --em-day: linear-gradient(120deg, var(--em-white), var(--em-ice));
+  --em-ease: cubic-bezier(.2,.75,.2,1);
+  --em-response: 170ms;
+  --em-light-time: 9000ms;
+  --em-settle: 560ms;
+  --em-settle-px: 10px;
+  --em-tilt: 3deg;
+  --em-reduced: 0ms;
+  --em-display: "Bricolage Grotesque", Arial, sans-serif;
+  --em-display-weight: 800;
+  --em-display-opsz: 78;
+  --em-display-width: 100;
+  --em-display-spacing: -0.013em;
+  --em-display-leading: 1.025;
+  --em-text: "DM Sans", Arial, sans-serif;
+  --em-text-weight: 450;
+  --em-text-opsz: 14;
+  --em-text-strong: 735;
+  --em-text-spacing: -0.008em;
+  --em-text-leading: 1.48;
+  --em-email: Arial, Helvetica, sans-serif;
+  --em-max-width: 1280px;
+  --em-phone-gutter: 20px;
+  --em-tap: 48px;
+  --em-email-width: 600px;
+}

@@ -1,0 +1,416 @@
+/* Shared controls on the portfolio, project pages, CV, and contact form. */
+body:has([data-brand="asj"]) :is(.text-link, .glow-button, .font-display, .footer-links a) {
+  font-family: var(--headline);
+  font-weight: 700;
+}
+
+body:has([data-brand="asj"]) .glow-button {
+  border-radius: 0;
+  font-size: 1rem;
+}
+
+body:has([data-brand="asj"]) .glow-button--default {
+  background: var(--cobalt);
+  color: white;
+}
+
+body:has([data-brand="asj"]) .glow-button--default:hover {
+  box-shadow: none;
+  background: var(--ink);
+}
+
+body:has([data-brand="asj"]) .text-link {
+  font-size: 1rem;
+  color: var(--cobalt);
+}
+
+body:has([data-brand="asj"]) :is(.text-link, .footer-links a):hover {
+  text-decoration: underline;
+  text-underline-offset: .23em;
+}
+
+body:has(.site-header[data-brand="asj"]) :is(.eyebrow-dot, .project-card .project-open, .project-image-meta) {
+  display: none;
+}
+
+body:has(.site-header[data-brand="asj"]) .eyebrow {
+  font-weight: 700;
+  color: var(--cobalt);
+  letter-spacing: .02em;
+}
+
+body:has(.site-header[data-brand="asj"]) .page-intro {
+  gap: 1.15rem;
+  padding-block: clamp(2.3rem, 5.3vw, 5rem) clamp(2.3rem, 4.8vw, 4.5rem);
+}
+
+body:has(.site-header[data-brand="asj"]) :is(.page-title, .detail-title) {
+  font-size: clamp(2.75rem, 6.1vw, 5.7rem);
+  line-height: 1.05;
+  letter-spacing: -.06em;
+  max-width: 18em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+body:has(.site-header[data-brand="asj"]) .page-description {
+  color: var(--ink);
+  font-size: clamp(1.125rem, 1.65vw, 1.5rem);
+  max-width: 33em;
+  line-height: 1.43;
+}
+
+body:has(.site-header[data-brand="asj"]) :is(.project-image-link, .back-top, .contact-form, .case-metric, .gallery-main, .gallery-thumbnail, .filter-scroll button, [data-slot="input-group"]) {
+  border-radius: 0;
+}
+
+/* Keep each supplied cover and thumbnail visible edge to edge. */
+body:has(.site-header[data-brand="asj"]) .project-image-link {
+  aspect-ratio: 2 / 1;
+  background: white;
+}
+
+body:has(.site-header[data-brand="asj"]) .project-image-link .project-image,
+body:has(.site-header[data-brand="asj"]) .gallery-thumbnail :is(img, video) {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+}
+
+body:has(.site-header[data-brand="asj"]) .project-image-link:hover::after {
+  border: 2px solid var(--cobalt);
+}
+
+/* Give the original work the first screen, even with all filters visible. */
+.johan-catalog {
+  margin-block: clamp(1.75rem, 4vw, 3.75rem) 1.25rem;
+}
+
+body:has(.site-header[data-brand="asj"]) .johan-catalog .page-intro {
+  padding: 0;
+  gap: .85rem;
+}
+
+body:has(.site-header[data-brand="asj"]) .johan-catalog .page-title {
+  font-size: clamp(2.4rem, 4.75vw, 4.4rem);
+}
+
+body:has(.site-header[data-brand="asj"]) .johan-catalog .page-description {
+  font-size: clamp(1.04rem, 1.42vw, 1.22rem);
+}
+
+.johan-catalog .listing-toolbar {
+  gap: var(--s-4);
+  margin-bottom: 0;
+}
+
+.johan-catalog [data-slot="input-group"] {
+  flex: 1 1 12rem;
+  max-width: none;
+}
+
+.asj-category { display: none; }
+body:has([data-brand="asj"]) .johan-catalog [data-slot="input-group"] input:focus-visible { outline: none; }
+.johan-catalog [data-slot="input-group"]:has(input:focus-visible) {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.johan-catalog .filter-scroll {
+  overflow: visible;
+  padding: 0;
+  margin: 0;
+}
+
+.johan-catalog .filter-scroll > div {
+  width: auto;
+  flex-wrap: wrap;
+  gap: .15rem;
+}
+
+.johan-catalog .filter-scroll button {
+  padding-inline: clamp(.5rem, 2vw - 1rem, .84rem);
+}
+
+@media (min-width: 1120px) {
+  .johan-catalog {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(36rem, 52%);
+    column-gap: 4%;
+    align-items: center;
+  }
+}
+
+@media (max-width: 1119px) {
+  .johan-catalog .listing-toolbar {
+    margin-top: 1.4rem;
+  }
+}
+
+.johan-catalog-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-4);
+}
+
+.asj-result-count {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3rem;
+  margin-bottom: 1.05rem;
+  border-block: 1px solid var(--rule);
+}
+.asj-result-count button { font-size: .95rem; gap: .3rem; }
+.johan-catalog select {
+  color: var(--cobalt);
+  background: transparent;
+  border-bottom: 1px solid currentColor;
+  min-height: 2.75rem;
+  padding: .4rem var(--s-1);
+  font-size: .94rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.johan-catalog select:focus-visible {
+  outline: 2px solid var(--cobalt);
+  outline-offset: 3px;
+}
+
+body:has(.site-header[data-brand="asj"]) .project-caption :is(h2, strong) {
+  font-family: var(--headline);
+  font-weight: bold;
+  letter-spacing: -.03em;
+}
+
+body:has(.site-header[data-brand="asj"]) .project-caption :is(strong, a:hover) {
+  color: var(--cobalt);
+}
+
+body:has(.site-header[data-brand="asj"]) .case-metric {
+  background: transparent;
+  border: none;
+  border-top: 2px solid var(--cobalt);
+  padding: var(--s-4) 0;
+}
+
+body:has(.site-header[data-brand="asj"]) .case-metric-value {
+  font: 700 clamp(2rem, 4vw, 3.25rem)/1.08 var(--headline);
+  letter-spacing: -.05em;
+  color: var(--cobalt);
+}
+
+.asj-invitation {
+  position: relative;
+  color: var(--paper);
+  background: var(--cobalt);
+  padding: clamp(1.5rem, 5.3vw, 5rem);
+}
+.asj-invitation .asj-star {
+  position: absolute;
+  top: 12%;
+  right: 5.5%;
+  width: clamp(2.15rem, 6.6vw, 6.4rem);
+  height: auto;
+  transform: rotate(13deg);
+}
+.asj-invitation .asj-heading { max-width: 12.3em; margin-top: .48em; text-wrap: balance; }
+.asj-invitation .asj-text { margin-top: 1.2em; max-width: 31em; }
+.asj-invitation .asj-label { max-width: 86%; }
+.asj-invitation :is(.asj-label, .asj-link) { color: inherit; }
+.asj-invitation .asj-button { background: var(--paper); color: var(--cobalt); }
+.asj-invitation .asj-button:hover { background: var(--ink); color: var(--paper); }
+.asj-invitation .asj-button:hover svg { transform: translate(2px, -2px); }
+body:has([data-brand="asj"]) .asj-invitation .asj-button:focus-visible { outline-color: var(--paper); }
+.asj-email {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  font-size: clamp(1rem, 1.56vw, 1.38rem);
+  font-weight: 680;
+  letter-spacing: -.04em;
+  min-height: var(--tap);
+}
+.asj-email a { user-select: all; overflow-wrap: anywhere; }
+.asj-email a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.asj-email button { min-width: var(--tap); min-height: var(--tap); display: grid; place-items: center; }
+.asj-email span { position: absolute; left: 0; top: 100%; width: max-content; max-width: 100%; font: 600 .85rem/1.1 var(--headline); letter-spacing: -.01em; }
+.contact-direct .asj-email { color: var(--cobalt); }
+
+body:has(.site-header[data-brand="asj"]) .contact-form {
+  background: transparent;
+  border: none;
+  border-top: 1.5px solid var(--ink);
+  padding: 1.75rem 0 0;
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-form :is(input, textarea) {
+  border: 1px solid var(--pencil);
+  border-radius: 0;
+  font-size: 1rem;
+  background: transparent;
+  box-shadow: none;
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-form :is(input, textarea):focus-visible {
+  border-color: var(--cobalt);
+  outline: 1px solid var(--cobalt);
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-form [aria-invalid="true"] {
+  border-color: hsl(var(--destructive));
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-form label {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-direct .text-link {
+  font-size: clamp(1rem, 1.7vw, 1.45rem);
+}
+
+@media screen {
+  .johan-cv .cv-header {
+    background: transparent;
+    padding-inline: 0;
+    border: 0;
+    border-block: 1px solid var(--ink);
+    border-radius: 0;
+  }
+
+  .johan-cv .cv-header h1 { letter-spacing: -.054em; }
+  .johan-cv .cv-header h1 + p { color: var(--cobalt); font-weight: 650; }
+  .johan-cv h2 {
+    font: bold .9rem/1.35 var(--mono);
+    letter-spacing: .04em;
+    color: var(--cobalt);
+  }
+}
+
+.johan-viewer {
+  min-width: 0;
+}
+
+.johan-viewer > div {
+  overflow: auto;
+  max-height: 60dvh;
+  overscroll-behavior: contain;
+}
+
+.johan-viewer [data-full-size="true"] img {
+  width: auto;
+  max-width: none;
+}
+
+.johan-viewer [data-full-size="false"] img {
+  width: 100%;
+  max-height: 60dvh;
+  object-fit: contain;
+}
+
+/* On a case page the headline and outcome sit above the original artwork. */
+.asj-case-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-block: var(--s-2);
+}
+
+.asj-case-lead {
+  display: grid;
+  align-items: end;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: var(--s-4) 6%;
+  padding-block: clamp(.7rem, 1.7vw, 1.65rem) clamp(1.5rem, 3.5vw, 3.2rem);
+  overflow-wrap: anywhere;
+}
+
+.asj-case-lead .asj-heading {
+  margin-top: .2em;
+  text-wrap: balance;
+}
+.asj-case-result {
+  font-size: clamp(1.25rem, 1.95vw, 1.9rem);
+  letter-spacing: -.037em;
+  line-height: 1.25;
+  text-wrap: pretty;
+}
+.asj-case-result strong { color: var(--cobalt); }
+.asj-case-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-3);
+  font-weight: 550;
+  overflow-wrap: anywhere;
+}
+.asj-case-tools li {
+  padding-left: var(--s-3);
+  border-left: 2px solid var(--cobalt);
+}
+.asj-case-note {
+  border-top: 1px solid var(--rule);
+  padding-block: var(--s-6);
+}
+.asj-case-note .asj-link {
+  margin-top: var(--s-2);
+  font-size: clamp(1.3rem, 2.4vw, 2rem);
+  letter-spacing: -.043em;
+}
+.asj-case-note svg { flex-shrink: 0; }
+
+@media (max-width: 760px) {
+  .asj-case-lead { grid-template-columns: minmax(0, 1fr); padding-top: var(--s-1); }
+  .asj-case-links .asj-link { font-size: .92rem; gap: .34em; }
+  .asj-case-result { font-size: var(--lead-size); }
+  .asj-case + #project-media { scroll-margin-top: var(--s-4); }
+}
+
+body:has(.site-header[data-brand="asj"]) .gallery-main:not(.gallery-main--portrait) {
+  aspect-ratio: 2 / 1;
+}
+
+body:has(.site-header[data-brand="asj"]) :is(.detail-content, .case-study) {
+  overflow-wrap: anywhere;
+}
+body:has(.site-header[data-brand="asj"]) .detail-content dt {
+  color: var(--cobalt);
+  font: 700 .86rem/1.35 var(--mono);
+  text-transform: uppercase;
+}
+
+body:has(.site-header[data-brand="asj"]) .contact-direct {
+  top: calc(var(--masthead) + 2rem);
+}
+
+@media (max-width: 760px) {
+  .johan-cv .cv-actions { flex-wrap: wrap; }
+  .johan-cv .cv-actions .glow-button { padding-inline: .7rem; font-size: .9rem; gap: .4rem; }
+  /* Let translated labels set the minimum width. If the two controls
+     cannot share a line, each takes a full row. */
+  .johan-catalog [data-slot="input-group"] { flex-basis: 100%; }
+  .johan-catalog .asj-filter { flex: 2 0 auto; }
+  .johan-catalog .johan-catalog-controls { flex: 1 0 auto; max-width: 100%; }
+  .johan-catalog .johan-catalog-controls select { width: 100%; }
+  .johan-catalog select { padding-inline: 0; font-size: clamp(.875rem, 3.55vw, .94rem); max-width: 100%; }
+  .asj-result-count { gap: .65rem; }
+  .johan-catalog .filter-scroll { display: none; }
+  .johan-catalog .asj-category { display: block; width: 100%; }
+  .johan-catalog .listing-toolbar { gap: .12rem; }
+  .johan-catalog { margin-block: 1.55rem var(--s-3); }
+  .johan-catalog [data-slot="input-group"] input { font-size: 1rem; }
+  .johan-catalog .listing-toolbar > div { gap: .16rem .5rem; }
+  .asj-invitation .asj-heading { font-size: clamp(1.94rem, 8.2vw, 3rem); }
+  .asj-invitation .asj-star { top: 1.4rem; right: 1rem; }
+  .asj-invitation .asj-actions { gap: 1.15rem; }
+  .asj-invitation .asj-label { max-width: 82%; }
+  .asj-invitation .asj-email { order: 3; }
+  .asj-invitation { padding-bottom: 2.5rem; }
+}
+@media (max-width: 374px) { .johan-cv .cv-actions .glow-button svg { display: none; } }

@@ -55,7 +55,9 @@ export function proxy(request: NextRequest) {
     return NextResponse.redirect(target, 308);
   }
 
-  const detectedLang = detectPreferredLanguage({
+  // A language the visitor picked with the header toggle wins over detection.
+  const chosenLang = request.cookies.get("lang")?.value;
+  const detectedLang = chosenLang === "en" || chosenLang === "es" ? chosenLang : detectPreferredLanguage({
     acceptLanguage: request.headers.get("accept-language"),
     country:
       request.headers.get("x-vercel-ip-country") ||

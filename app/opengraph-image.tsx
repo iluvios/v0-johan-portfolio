@@ -1,9 +1,12 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
-import { getServerSite } from "@/lib/tenant-server";
+import { getServerLanguage, getServerSite } from "@/lib/tenant-server";
+import {agencyShare} from "@/lib/agency/share";
+import { portfolioCopy } from "@/lib/i18n";
+import { PencilLine } from "@/components/asjohan/print";
 
-// Share card for LinkedIn, Slack, and email previews. Colors mirror the tokens in globals.css.
+// Keep each tenant’s share card independent of browser CSS.
 export const alt = "Portfolio & Agency";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -11,161 +14,53 @@ export const dynamic = "force-dynamic";
 
 export default async function OpengraphImage() {
   const site = await getServerSite();
-  const line = { fontSize: 76, fontWeight: 600, letterSpacing: -3 };
-
-  if (site === "energymedia") {
-    return new ImageResponse(
-      (
-        <div
-          style={{
-            width: "100%",
-            height: "100%",
-            display: "flex",
-            position: "relative",
-            background: "linear-gradient(135deg, #080e1c 50%, #0f254f 100%)",
-            color: "#eef1f6",
-            fontFamily: "sans-serif",
-          }}
-        >
-          <div
-            style={{
-              position: "absolute",
-              right: -120,
-              top: -120,
-              width: 560,
-              height: 560,
-              borderRadius: 560,
-              background:
-                "radial-gradient(circle, rgba(103,227,249,0.22) 0%, rgba(56,120,255,0.08) 45%, rgba(8,14,28,0) 70%)",
-              display: "flex",
-            }}
-          />
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              justifyContent: "space-between",
-              padding: "72px 80px",
-              width: "100%",
-              height: "100%",
-            }}
-          >
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                gap: 16,
-                fontSize: 26,
-                letterSpacing: 4,
-                textTransform: "uppercase",
-                color: "#9ea6b6",
-              }}
-            >
-              <div
-                style={{
-                  width: 12,
-                  height: 12,
-                  borderRadius: 12,
-                  background: "#67e3f9",
-                }}
-              />
-              Growth & Digital Systems Agency
-            </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-              <div style={line}>We build</div>
-              <div style={line}>growth engines</div>
-              <div style={{ ...line, color: "#67e3f9" }}>that convert.</div>
-            </div>
-            <div style={{ display: "flex", gap: 24, fontSize: 28, color: "#9ea6b6" }}>
-              <span style={{ color: "#eef1f6" }}>Energy Media</span>
-              <span>energymedia.com.co</span>
-            </div>
-          </div>
-        </div>
-      ),
-      size,
-    );
-  }
-
-  const photo = await readFile(join(process.cwd(), "public/images/hero/johan-og.jpg"));
+  const language = await getServerLanguage();
+  if (site === "energymedia")return agencyShare(language);
+  const { role, hero } = portfolioCopy[language];
+  const [photo, logo, inter, fraunces] = await Promise.all([
+    readFile(join(process.cwd(), "public/images/johan/share.jpg")),
+    readFile(join(process.cwd(), "public/brand/asj/wordmark.svg")),
+    readFile(join(process.cwd(), "public/brand/asj/inter-share.ttf")),
+    readFile(join(process.cwd(), "public/brand/asj/fraunces-share.ttf")),
+  ]);
+  const logoSrc = `data:image/svg+xml;base64,${logo.toString("base64")}`;
   const photoSrc = `data:image/jpeg;base64,${photo.toString("base64")}`;
+  const cobalt = "#153ec6";
+  const es = language === "es";
+  const [start, ...end] = hero[1].split(" ");
 
   return new ImageResponse(
     (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          display: "flex",
-          position: "relative",
-          background: "linear-gradient(135deg, #080e1c 55%, #10224a)",
-          color: "#eef1f6",
-          fontFamily: "sans-serif",
-        }}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={photoSrc}
-          width={504}
-          height={630}
-          alt=""
-          style={{ position: "absolute", right: 0, top: 0 }}
-        />
-        <div
-          style={{
-            position: "absolute",
-            right: 0,
-            top: 0,
-            width: 504,
-            height: 630,
-            display: "flex",
-            background:
-              "linear-gradient(90deg, #0a1226 0%, rgba(8,14,28,0.6) 22%, rgba(8,14,28,0) 50%)",
-          }}
-        />
-        <div
-          style={{
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "space-between",
-            padding: "72px 80px",
-            width: "100%",
-            height: "100%",
-          }}
-        >
-          <div
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 16,
-              fontSize: 26,
-              letterSpacing: 4,
-              textTransform: "uppercase",
-              color: "#9ea6b6",
-            }}
-          >
-            <div
-              style={{
-                width: 12,
-                height: 12,
-                borderRadius: 12,
-                background: "#67e3f9",
-              }}
-            />
-            Senior Growth Marketer
+      <div style={{
+        display: "flex", alignItems: "center", width: "100%", height: "100%",
+        background: "#fdf3df", color: "#141923", fontFamily: "Inter", padding: "57px 49px 57px 62px",
+      }}>
+        <div style={{ display: "flex", width: 588, height: "100%", flexDirection: "column", justifyContent: "space-between" }}>
+          <img src={logoSrc} width={155} height={46} alt="A.S.J." />
+          <div style={{ display: "flex", flexDirection: "column", fontSize: es ? 72 : 82, lineHeight: 1.02, letterSpacing: "-.054em" }}>
+            <div>{hero[0]}</div>
+            <div style={{ display: "flex", alignItems: "baseline" }}>
+              <span>{start}</span>
+              <div style={{ display: "flex", flexDirection: "column", marginLeft: 17, color: cobalt, fontFamily: "Fraunces", fontSize: es ? 77 : 87 }}>
+                <span>{end.join(" ")}</span>
+                <PencilLine width={es ? 265 : 327} height={22} fill="#ed5423" />
+              </div>
+            </div>
           </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 4 }}>
-            <div style={line}>The campaigns.</div>
-            <div style={line}>The systems.</div>
-            <div style={{ ...line, color: "#67e3f9" }}>The results.</div>
-          </div>
-          <div style={{ display: "flex", gap: 24, fontSize: 28, color: "#9ea6b6" }}>
-            <span style={{ color: "#eef1f6" }}>Johan Alvarez</span>
-            <span>asjohan.com</span>
+          <div style={{ display: "flex", flexDirection: "column", fontSize: 26, letterSpacing: "-.035em", lineHeight: 1.35 }}>
+            <span>Johan Alvarez</span>
+            <span style={{ color: cobalt }}>{role}</span>
           </div>
         </div>
+        <img src={photoSrc} width={501} height={501} alt="" />
       </div>
     ),
-    size,
+    {
+      ...size,
+      fonts: [
+        { name: "Inter", data: inter, style: "normal", weight: 700 },
+        { name: "Fraunces", data: fraunces, style: "normal", weight: 500 },
+      ],
+    },
   );
 }

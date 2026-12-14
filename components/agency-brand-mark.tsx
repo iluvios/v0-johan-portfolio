@@ -1,15 +1,18 @@
-import Image from "next/image";
-
-// Energy Media logo (bars mark with a white wordmark for the dark site).
-// Source files, trimmed and on transparent backgrounds, live in public/media/brand.
-export default function AgencyBrandMark({ className = "agency-logo" }: { className?: string }) {
+"use client";
+import { AgencyImage } from "@/components/agency/image";
+export default function AgencyBrandMark({
+  className = "em-logo",
+  still = false,
+}: {
+  className?: string;
+  still?: boolean;
+}) {
   return (
-    <Image
-      src="/media/brand/energy-media-logo-white.png"
+    <AgencyImage
+      src={still ? "/brand/energy/signature-night.svg" : "/brand/energy/signature-motion.svg"}
       alt="Energy Media"
-      width={900}
-      height={225}
-      priority
+      width="944"
+      height="248"
       className={className}
     />
   );

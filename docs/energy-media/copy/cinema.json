@@ -1,0 +1,164 @@
+{
+  "en": {
+    "title": "From click to customer",
+    "sound": "Sound",
+    "muted": "Sound off",
+    "playing": "Sound on",
+    "scroll": "Scroll",
+    "next": "Next",
+    "restart": "Start over",
+    "overview": "Explore services",
+    "pricing": "See plan & price",
+    "details": "Full plan details",
+    "original": "Main website",
+    "interact": "Drag to rotate · Tap to play",
+    "gesture": "Drag or use the left and right arrow keys to rotate. Tap or press Enter to animate.",
+    "chapters": [
+      {
+        "label": "Start",
+        "headline": [
+          "From click",
+          "to customer."
+        ],
+        "line": "We run your ads, build your website and follow up with leads.",
+        "action": "Click the cursor"
+      },
+      {
+        "label": "Advertising",
+        "headline": [
+          "Someone’s",
+          "looking."
+        ],
+        "line": "We put your offer in front of buyers on Google, Instagram and Facebook.",
+        "action": "Activate the megaphone"
+      },
+      {
+        "label": "Websites",
+        "headline": [
+          "They check",
+          "your work."
+        ],
+        "line": "We build a site that shows your work and makes it easy to get a quote.",
+        "action": "Open the shop door"
+      },
+      {
+        "label": "AI replies",
+        "headline": [
+          "They text",
+          "at 9:07 p.m."
+        ],
+        "line": "Our AI answers common questions 24/7 and hands leads to your team.",
+        "action": "Send a reply"
+      },
+      {
+        "label": "Follow-up",
+        "headline": [
+          "Quote sent.",
+          "Then silence."
+        ],
+        "line": "We follow up automatically, then ask for a review after the sale.",
+        "action": "Fly the paper plane"
+      },
+      {
+        "label": "Sales tracking",
+        "headline": [
+          "Which ad",
+          "led to a sale?"
+        ],
+        "line": "We match sales to campaigns so you know where to spend next.",
+        "action": "Print the receipt"
+      },
+      {
+        "label": "Your team",
+        "headline": [
+          "We’re your",
+          "marketing team."
+        ],
+        "line": "",
+        "action": "Play the Energy Media mark"
+      }
+    ],
+    "shortGesture": "Tap or drag"
+  },
+  "es": {
+    "title": "Del clic a la venta",
+    "sound": "Sonido",
+    "muted": "Sin sonido",
+    "playing": "Con sonido",
+    "scroll": "Desliza",
+    "next": "Siguiente",
+    "restart": "Volver al inicio",
+    "overview": "Explora los servicios",
+    "pricing": "Ver plan y precio",
+    "details": "Ver el plan completo",
+    "original": "Sitio principal",
+    "interact": "Arrastra para girar · Toca para animar",
+    "gesture": "Arrastra o usa las flechas izquierda y derecha para girar. Toca o presiona Enter para animar.",
+    "chapters": [
+      {
+        "label": "Inicio",
+        "headline": [
+          "Del clic",
+          "a la venta."
+        ],
+        "line": "Creamos tus anuncios y tu sitio web. Damos seguimiento a cada consulta.",
+        "action": "Activa el cursor"
+      },
+      {
+        "label": "Publicidad",
+        "headline": [
+          "Alguien busca",
+          "lo que vendes."
+        ],
+        "line": "Anunciamos tu negocio en Google, Instagram y Facebook.",
+        "action": "Activa el megáfono"
+      },
+      {
+        "label": "Sitios web",
+        "headline": [
+          "Quiere ver",
+          "tu trabajo."
+        ],
+        "line": "Creamos un sitio donde pueden ver tus proyectos y pedir una cotización.",
+        "action": "Abre la puerta del negocio"
+      },
+      {
+        "label": "Respuestas con IA",
+        "headline": [
+          "Te escribe a",
+          "las 9:07 p. m."
+        ],
+        "line": "Nuestra IA responde a toda hora y le pasa los datos a tu equipo.",
+        "action": "Envía una respuesta"
+      },
+      {
+        "label": "Seguimiento",
+        "headline": [
+          "Cotizaste.",
+          "¿Y ahora?"
+        ],
+        "line": "Damos seguimiento a la cotización y, después de la venta, pedimos una reseña.",
+        "action": "Haz volar el avión de papel"
+      },
+      {
+        "label": "Medición",
+        "headline": [
+          "¿Qué anuncio",
+          "trajo la venta?"
+        ],
+        "line": "Cruzamos tus ventas con tus campañas para que sepas dónde invertir.",
+        "action": "Imprime el recibo"
+      },
+      {
+        "label": "Tu equipo",
+        "headline": [
+          "Somos tu equipo",
+          "de marketing."
+        ],
+        "line": "",
+        "action": "Anima el símbolo de Energy Media"
+      }
+    ],
+    "shortGesture": "Toca o arrastra"
+  }
+}

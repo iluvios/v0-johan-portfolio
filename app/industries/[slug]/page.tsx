@@ -1,3 +1,4 @@
+import { agencyMeta } from "@/lib/agency/metadata";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import AgencyIndustry from "@/components/agency-industry";
@@ -14,20 +15,12 @@ export async function generateMetadata({
   const site = await getServerSite();
   const industry = getIndustry(slug);
   if (site !== "energymedia" || !industry) return {};
-  const copy = industry.copy[await getServerLanguage()];
-  return {
-    title: copy.metaTitle,
-    description: copy.metaDescription,
-    alternates: { canonical: `/industries/${slug}` },
-    openGraph: { title: `${copy.metaTitle} | Energy Media`, description: copy.metaDescription },
-  };
+  const lang = await getServerLanguage();
+  const copy = industry[lang];
+  return agencyMeta(lang, "/industries/" + slug, copy.metaTitle, copy.body);
 }
 
-export default async function IndustryPage({
-  params,
-}: {
-  params: Promise<{ slug: string }>;
-}) {
+export default async function IndustryPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const site = await getServerSite();
   const industry = getIndustry(slug);

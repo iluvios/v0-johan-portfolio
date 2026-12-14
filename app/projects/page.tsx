@@ -1,23 +1,26 @@
+import { agencySectionMeta } from "@/lib/agency/metadata";
+import { AgencyProjects } from "@/components/agency/work";
 import type { Metadata } from "next";
+import { portfolioMetadata } from "@/lib/asjohan/metadata";
 import ProjectBrowser from "@/components/project-browser";
-import { getServerSite } from "@/lib/tenant-server";
+import { readPortfolio } from "@/lib/asjohan/public-projects";
+import { getServerLanguage, getServerSite } from "@/lib/tenant-server";
 
 export async function generateMetadata(): Promise<Metadata> {
   const site = await getServerSite();
-  if (site === "energymedia") {
-    return {
-      title: "Work & Case Studies",
-      description:
-        "Campaigns, websites, ecommerce stores, and growth systems shipped by Energy Media for companies across Colombia, Latin America, and the US.",
-    };
-  }
-  return {
-    title: "Work",
-    description:
-      "Campaigns, websites, funnels, and MVPs Johan Alvarez has built for companies in Latin America and the US.",
-  };
+  if (site === "energymedia") return agencySectionMeta("work");
+  const es = (await getServerLanguage()) === "es";
+  return portfolioMetadata({
+    path: "/projects",
+    title: es ? "Proyectos y resultados" : "Projects and results",
+    description: es
+      ? "Cómo Johan Alvarez prueba anuncios y páginas, automatiza el seguimiento y mide qué campañas generan ventas."
+      : "How Johan Alvarez tests ads and landing pages, automates follow-up and measures which campaigns bring in customers.",
+  });
 }
 
-export default function ProjectsPage() {
-  return <ProjectBrowser />;
+export default async function ProjectsPage() {
+  if ((await getServerSite()) === "energymedia") return <AgencyProjects />;
+  const initial = await readPortfolio();
+  return <ProjectBrowser initial={initial} />;
 }

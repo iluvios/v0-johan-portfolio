@@ -1,0 +1,138 @@
+.asj-text {
+  font-size: var(--lead-size);
+  letter-spacing: -.022em;
+  line-height: 1.53;
+  max-width: 33em;
+}
+
+/* Original work sits on the paper. All motion is applied outside the media. */
+.asj-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding-block: clamp(3rem, 6vw, 6rem);
+  align-items: end;
+  gap: clamp(2.5rem, 4vw, 4.5rem) var(--s-6);
+}
+.asj-showcase .asj-heading { margin-top: 0; }
+.asj-showcase .asj-see-all { grid-area: 1 / 2; }
+.asj-prints {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(27%, 22rem), 1fr));
+  gap: 3.5%;
+}
+.asj-prints li { min-width: 0; max-width: 32rem; }
+.asj-project { display: block; perspective: 60rem; }
+.asj-proof {
+  position: relative;
+  background: white;
+  padding: 2%;
+  outline: 1px solid rgb(20 25 35 / 21%);
+  box-shadow: 0 3px 0 white, 0 4px 0 rgb(20 25 35 / 25%), 0 12px 16px -10px rgb(20 25 35 / 28%);
+  transform: rotate(var(--angle, -1.6deg));
+  transition: transform .41s var(--ease-print), box-shadow .41s var(--ease-print);
+}
+.asj-proof::before {
+  content: "";
+  width: 25%;
+  height: 9%;
+  background: var(--tape);
+  position: absolute;
+  top: -5%;
+  left: 36%;
+  clip-path: polygon(0 0, 99% 0, 100% 25%, 99% 62%, 100% 100%, 1% 100%, 0 70%, 1% 30%);
+  transform: rotate(-3deg);
+}
+.asj-prints li:nth-child(2) { --angle: 1.8deg; }
+.asj-prints li:nth-child(2) .asj-proof::before { transform: rotate(5deg); }
+.asj-prints li:nth-child(3) { --angle: -.8deg; }
+.asj-proof img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: contain; }
+.asj-project h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .52em;
+  margin-block: clamp(1.5rem, 2.3vw, 2rem) .38em;
+  font-size: clamp(1.3rem, 1.88vw, 1.9rem);
+  line-height: 1.11;
+  letter-spacing: -.045em;
+  transition: color var(--quick);
+}
+.asj-project h3 svg { color: var(--cobalt); width: .88em; height: .88em; flex: none; }
+.asj-project p { font-size: clamp(1rem, 1.25vw, 1.175rem); letter-spacing: -.014em; line-height: 1.48; text-wrap: pretty; }
+.asj-project:is(:focus-visible, :hover) h3 { color: var(--cobalt); }
+@media (prefers-reduced-motion: no-preference) {
+  .asj-project:is(:focus-visible, :hover) .asj-proof {
+    transform: translateY(-.35rem) rotateX(5deg) translateZ(1rem);
+    box-shadow: 0 3px 0 white, 0 4px 0 rgb(20 25 35 / 25%), 0 18px 25px -9px rgb(20 25 35 / 30%);
+  }
+}
+
+/* The shop is an illustration from the personal story, separate from client work. */
+.asj-story {
+  overflow: clip;
+  background-color: var(--draft-paper);
+  border-block: 1px solid var(--rule);
+  position: relative;
+  isolation: isolate;
+}
+.asj-story::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: repeating-radial-gradient(ellipse at 25% 65%, transparent 0 18px, rgb(21 62 198 / 16%) 18.5px 19px);
+  mask-image: radial-gradient(ellipse 43% 78% at 23% 46%, black 12%, transparent);
+}
+.asj-story-page {
+  display: grid;
+  grid-template-columns: 40% minmax(0, 1fr);
+  column-gap: 7%;
+  align-items: center;
+  padding-block: clamp(2.85rem, 5vw, 5rem);
+}
+.asj-shop { margin-inline: auto; max-width: 28rem; }
+.asj-story h2 { margin-top: 0; font-size: clamp(2.45rem, 4.55vw, 4.55rem); text-wrap: balance; margin-bottom: .45em; }
+.asj-story h2:lang(es) { font-size: clamp(2.2rem, 4.15vw, 4.25rem); }
+.asj-story .asj-text + .asj-text { margin-top: .85em; }
+.asj-story .asj-button:hover svg { transform: translate(2px, -2px); }
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .asj-shop {
+      animation: asj-shop-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 66%;
+    }
+  }
+}
+@keyframes asj-shop-rise { from { transform: translateY(12%) rotate(-5deg); } to { transform: none; } }
+
+@media (min-width: 761px) and (max-width: 959px) {
+  .asj-prints { gap: 2.8%; }
+  .asj-project h3 { font-size: 1.12rem; }
+  .asj-project p { font-size: .95rem; }
+  .asj-showcase h2:lang(es) { font-size: 4.95vw; }
+}
+@media (max-width: 760px) {
+  .asj-showcase { grid-template-columns: minmax(0, 1fr); gap: 1.45rem; }
+  .asj-showcase .asj-see-all { grid-area: auto; justify-self: start; }
+  .asj-showcase .asj-heading { font-size: clamp(2.18rem, 9vw, 3.4rem); }
+  .asj-showcase .asj-heading:lang(es) { font-size: clamp(1.8rem, 7.95vw, 3.4rem); }
+  .asj-prints { grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--ink); }
+  .asj-prints li { max-width: none; border-bottom: 1px solid var(--rule); }
+  .asj-project { padding-block: 1.4rem; display: grid; grid-template-columns: 29% 1fr; gap: .45rem 5%; align-items: center; }
+  .asj-proof { grid-area: 1 / 1 / 3 / 2; }
+  .asj-project h3 { margin: 0; font-size: clamp(1.14rem, 4.95vw, 1.55rem); }
+  .asj-project p { font-size: clamp(.94rem, 3.96vw, 1.06rem); }
+  .asj-story-page { grid-template-columns: 1fr; gap: 1.35rem; padding-block: 2rem 3rem; }
+  .asj-shop { width: min(58%, 13rem); }
+  .asj-story::before { mask-image: radial-gradient(ellipse 72% 38% at 48% 14%, black, transparent); }
+  .asj-story h2, .asj-story h2:lang(es) { font-size: clamp(2.1rem, 9.15vw, 3.6rem); }
+  .asj-story h2:lang(es) { font-size: clamp(1.95rem, 8.3vw, 3rem); }
+}
+@media (max-width: 480px) {
+  .asj-project { grid-template-columns: 27% 1fr; }
+  .asj-proof { grid-area: 1 / 1; }
+  .asj-project p { grid-column: 1 / -1; margin-top: .45rem; }
+}

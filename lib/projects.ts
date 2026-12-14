@@ -163,103 +163,19 @@ export function normalizeProject(raw: any): Project {
   }
 }
 
-// Fallback shown only when the database is unavailable (e.g. local development).
-// A subset of the real projects stored in Neon.
-export const DEFAULT_PROJECTS: Project[] = [
-  {
-    id: 45,
-    title: "Refio.so",
-    client: "Pvragon",
-    impact: "Built end to end with AI, from idea to active users in under 2 months",
-    description:
-      "Reference checking platform for hiring teams. I built the whole platform with AI coding tools on Next.js and Supabase, with Twilio for messaging, and took it from idea to a working product with active users in under two months.",
-    image_url: "/media/blog-images/1788994715822-refio.so-home.png",
-    category: "Apps & platforms",
-    tags: ["Next.js", "Supabase", "Twilio", "Figma", "Framer"],
-    gallery: [],
-    website_url: "https://refio.so/",
-    featured: true,
-    case_study: null,
-    order_index: 0,
-    created_at: "2026-01-15T00:00:00.000Z",
-    updated_at: "2026-01-15T00:00:00.000Z",
-  },
-  {
-    id: 46,
-    title: "Milo Track",
-    client: "Pvragon",
-    impact: "Mileage logging and reporting for nonprofit health providers",
-    description:
-      "Mileage tracking app for nonprofit health service providers. It makes it easy to log transportation miles and produce accurate, fast reports for insurance companies and government agencies.",
-    image_url: "/media/blog-images/1788994834852-Milotrack.png",
-    category: "Apps & platforms",
-    tags: ["Next.js", "Supabase", "Mailchimp", "v0"],
-    gallery: [],
-    website_url: "https://getmilotrack.com/",
-    featured: true,
-    case_study: null,
-    order_index: 1,
-    created_at: "2026-01-10T00:00:00.000Z",
-    updated_at: "2026-01-10T00:00:00.000Z",
-  },
-  {
-    id: 44,
-    title: "Agentic Software",
-    client: "Agus",
-    impact: "Complete brand and website revamp",
-    description: null,
-    image_url: "/media/blog-images/1788994150369-agentic-software.png",
-    category: "Websites",
-    tags: ["Lovable", "AI content generation"],
-    gallery: [],
-    website_url: "https://agenticsoftwareinc.com/",
-    featured: true,
-    case_study: null,
-    order_index: 2,
-    created_at: "2026-01-05T00:00:00.000Z",
-    updated_at: "2026-01-05T00:00:00.000Z",
-  },
-  {
-    id: 43,
-    title: "International Nurses",
-    client: "International Nurses",
-    impact: "Professional services platform",
-    description:
-      "Consulting platform for Latin American nurses seeking to work in the United States.",
-    image_url: "/media/portfolio-images/international-nurses.png",
-    category: "Growth marketing",
-    tags: ["Healthcare", "Professional Services", "Consulting"],
-    gallery: [],
-    website_url: "https://international-nurses.com/",
-    featured: false,
-    case_study: null,
-    order_index: 3,
-    created_at: "2024-02-01T00:00:00.000Z",
-    updated_at: "2024-02-01T00:00:00.000Z",
-  },
-  {
-    id: 28,
-    title: "Savant International",
-    client: "Savant International",
-    impact: "Business process outsourcing website",
-    description:
-      "Corporate website for an international BPO offering RPA, automation services, and business process optimization.",
-    image_url: "/media/portfolio-images/savant-international.png",
-    category: "Websites",
-    tags: ["BPO", "Automation", "Corporate Website"],
-    gallery: [],
-    website_url: "https://www.savant-international.com/",
-    featured: false,
-    case_study: null,
-    order_index: 4,
-    created_at: "2024-01-02T00:00:00.000Z",
-    updated_at: "2024-01-02T00:00:00.000Z",
-  },
-]
-
 export interface ProjectQueryOptions {
   site?: "asjohan" | "energymedia"
   includeAll?: boolean
+}
+
+// Avoid loading the offline catalog into every browser's initial bundle.
+async function fallbackFor(site?: ProjectQueryOptions["site"], includeAll = false) {
+  const { fallbackProjects } = await import("./project-fallback")
+  return fallbackProjects(site).map(normalizeProject).filter((project) =>
+    includeAll || (!project.hidden && (site === "energymedia"
+      ? project.show_on_energymedia !== false
+      : project.show_on_asjohan !== false)),
+  )
 }
 
 export async function getProjects(category?: string, options?: ProjectQueryOptions): Promise<Project[]> {
@@ -288,13 +204,7 @@ export async function getProjects(category?: string, options?: ProjectQueryOptio
   }
 
   // Fallback
-  const fallback = DEFAULT_PROJECTS.map(normalizeProject).filter((p) => {
-    if (options?.includeAll) return true
-    if (p.hidden) return false
-    if (options?.site === "energymedia") return p.show_on_energymedia !== false
-    if (options?.site === "asjohan") return p.show_on_asjohan !== false
-    return true
-  })
+  const fallback = await fallbackFor(options?.site, options?.includeAll)
   if (category && category !== "All") {
     return fallback.filter((p) => p.category === category)
   }
@@ -321,12 +231,7 @@ export async function getFeaturedProjects(site?: "asjohan" | "energymedia"): Pro
     console.warn("Could not fetch featured projects from API, using fallback:", error)
   }
 
-  const visible = DEFAULT_PROJECTS.map(normalizeProject).filter((p) => {
-    if (p.hidden) return false
-    if (site === "energymedia") return p.show_on_energymedia !== false
-    if (site === "asjohan") return p.show_on_asjohan !== false
-    return true
-  })
+  const visible = await fallbackFor(site)
   const featured = visible.filter((p) => p.featured)
   return featured.length > 0 ? featured : visible.slice(0, 3)
 }
@@ -347,8 +252,7 @@ export async function getProject(id: number, site?: "asjohan" | "energymedia"): 
     console.warn(`Could not fetch project ${id} from API, using fallback:`, error)
   }
 
-  const found = DEFAULT_PROJECTS.find((p) => p.id === id)
-  return found ? normalizeProject(found) : null
+  return (await fallbackFor(site)).find((project) => project.id === id) ?? null
 }
 
 export async function createProject(project: Omit<Project, "id" | "created_at" | "updated_at">): Promise<Project> {

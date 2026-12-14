@@ -1,0 +1,85 @@
+/* A.S.J. · Shared by the site and the identity guide. Public portfolio only.
+   The header or standalone CV explicitly opts in, including portal content. */
+@font-face {
+  font-family: "Fraunces ASJ";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/brand/asj/fraunces-latin-italic.woff2") format("woff2");
+}
+
+html[data-site="asjohan"]:has([data-brand="asj"]) {
+  --ink: #141923;
+  --paper: #fdf3df;
+  --cobalt: #153ec6;
+  --poppy: #ed5423;
+  --pencil: #444b58;
+  --rule: rgb(20 25 35 / 28%);
+  --draft-paper: #f7ebd5;
+  --tape: #dfc990aa;
+  --tap: 44px;
+  --headline: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+  --font-space: var(--headline);
+  --editorial: "Fraunces ASJ", Georgia, serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --s-1: .25rem;
+  --s-2: .5rem;
+  --s-3: .75rem;
+  --s-4: 1rem;
+  --s-6: 1.5rem;
+  --s-8: 2rem;
+  --s-12: 3rem;
+  --s-16: 4rem;
+  --gutter: clamp(1.25rem, 5.4vw, 5.5rem);
+  --page-width: 82rem;
+  --measure: 42rem;
+  --masthead: clamp(4.75rem, 6.5vw, 6.125rem);
+  --chapter: clamp(4rem, 7.5vw, 7.75rem);
+  --ease-print: cubic-bezier(.21,.78,.27,1);
+  --quick: 180ms;
+  --turn: 640ms;
+  --title-size: clamp(2.85rem, 5.3vw, 5.125rem);
+  --lead-size: clamp(1.06rem, 1.44vw, 1.34rem);
+
+  /* Match the semantic colors consumed by the shared controls. */
+  color-scheme: light;
+  --background: 40 88% 93%;
+  --foreground: 220 27% 11%;
+  --primary: 226 81% 43%;
+  --primary-foreground: 0 0% 100%;
+  --accent: var(--primary);
+  --accent-foreground: var(--primary-foreground);
+  --muted-foreground: 218 13% 30%;
+  --card: var(--background);
+  --popover: var(--background);
+  --secondary: 39 61% 87%;
+  --muted: var(--secondary);
+  --border: 36 23% 70%;
+  --input: 221 12% 42%;
+  --destructive: 8 78% 36%;
+  --radius: 0;
+  scroll-padding-top: var(--masthead);
+  background-color: var(--paper);
+}
+
+@media (max-width: 760px) {
+  html[data-site="asjohan"]:has([data-brand="asj"]) {
+    --masthead: 4.125rem;
+    --gutter: clamp(1rem, 5.4vw, 2.4rem);
+    --title-size: clamp(2.28rem, 10.3vw, 3.85rem);
+    --lead-size: clamp(1.02rem, 4.22vw, 1.18rem);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-site="asjohan"]:has([data-brand="asj"]) {
+    --quick: 0s;
+    --turn: 0s;
+    scroll-behavior: auto;
+  }
+  body:has([data-brand="asj"]) *, body:has([data-brand="asj"]) *::before, body:has([data-brand="asj"]) *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -21,7 +21,7 @@ export default function Footer() {
       <div className="page-shell footer-inner">
         <div className="flex flex-col gap-1">
           {isAgency ? (
-            <AgencyBrandMark className="agency-logo agency-logo--footer" />
+            <AgencyBrandMark className="w-40" still />
           ) : (
             <span className="font-display text-lg font-medium">Johan Alvarez.</span>
           )}
@@ -40,7 +40,7 @@ export default function Footer() {
                 {language === "en" ? "Services" : "Servicios"}{" "}
                 <ArrowUpRight size={16} aria-hidden="true" />
               </Link>
-              <Link href="/#industries">
+              <Link href="/industries">
                 {language === "en" ? "Industries" : "Industrias"}{" "}
                 <ArrowUpRight size={16} aria-hidden="true" />
               </Link>

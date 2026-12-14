@@ -1,0 +1,1384 @@
+[
+  {
+    "id": 50,
+    "title": "Revy Autos",
+    "client": "Revy Autos (formerly Revolve), through Pvragon",
+    "impact": "61% lower cost per registered user while Meta spend grew 13×",
+    "description": "Turned one untested homepage into a testing program: persona landing pages, creative testing scaled to 30 new ads a week, and lifecycle automation. Meta cost per registered user fell 61%, from $17.94 to $7.07, while monthly spend scaled 13×, and Meta ads brought in 5,784 registered users across August and September 2025.",
+    "image_url": "/media/blog-images/1790987526320-main-1790987524830.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Meta Ads",
+      "Landing Page Testing",
+      "Wicked Reports",
+      "ActiveCampaign",
+      "Lifecycle Automation",
+      "CRO",
+      "Google Ads",
+      "PostHog"
+    ],
+    "gallery": [
+      "/media/creatives/gallery-1790999878199-1-6T6T8neD0ufRUP14ZoYrwurxPeA9sI.webp",
+      "/media/portfolio-images/optimized/revy-meta-sep2024-mar2025-before-nreSEBpcbDYXzCBMuR0i22JgcDjuHo.webp",
+      "/media/portfolio-images/optimized/revy-meta-may-2025-92ovQOSsbC4OChjNYApZKummGotzmL.webp",
+      "/media/portfolio-images/optimized/revy-meta-aug-2025-users-5dXlpV677FlievO6zCiSyjbdorTSOQ.webp",
+      "/media/portfolio-images/optimized/revy-meta-sep-2025-users-cZJ91c6R5xqdJPh0S8TQi5oyZVk6Nj.webp",
+      "/media/creatives/gallery-1791005002339-1-muplB5D4sRh1gom7aF50PTF3ZrT3m1.webp",
+      "/media/creatives/gallery-1791000214629-1-mJuWt4URRK3gK9u1AbnYbIRhQJ7Jff.webp",
+      "/media/creatives/AQNOKYgiuVNtV_alGxNkKM2sTCQfPuSmyUuBnMeLbvJVmdjeTCB8AwHV0tnHeUq1JdnrAZhj7IzgJu5eOkPNfdWX-0s2frP0mTALb3TacQLn8Zc1uKevXh6.mp4",
+      "/media/creatives/AQPfQoTQgaSLl1beNbN6toQoU4ByAkCYs6fsx3CThFOSpnusFGuFKdMLpiMfVV0RPn_FSzBbN6-hp8_o0N7NLqHKE9_BTeeQ-NaX0SSjz6qj3PG7orEDmggn0dIFdXu.mp4",
+      "/media/creatives/AQO1NABd8CUkIe-L_9hYRgXmaOlHeCuM_dUIuZVtpwa5rhfv4MLTYhomMorNTGyRw8HEkbwkSKFog0N3uOitn_2DdrGt_j2A-9TgSAk1b09inRwLyiDN8WDFA0eWvIq.mp4",
+      "/media/creatives/552891943_2888018541394615_8887958598729915427_n-GjPqHck1RQuQ9HtBhIw5fXOrPSBhrP.jpg",
+      "/media/creatives/559885969_4342916916031982_4362951690214700536_n-vheYcEMWTmg3Fv13GsxSjMWt8p9oi5.jpg",
+      "/media/creatives/534364332_4296733883983619_5350457728729741545_n-4OCrGVOY8xTPfamyqC3YmnZxztHHwK.jpg",
+      "/media/creatives/548720152_4323818731275134_5052432204031187372_n-mKTXXGmwMeSxEXnVrA8rUNCLzRmI5F.jpg",
+      "/media/creatives/559301777_4342916806031993_4971188867193084136_n-IbOhvPOSv9slSb1Y88JdXtisjDS19q.jpg"
+    ],
+    "website_url": "https://revyautos.com/",
+    "featured": true,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Meta Ads",
+        "Landing page optimization",
+        "Email automation",
+        "Attribution"
+      ],
+      "year": "May to Oct 2025",
+      "role": "Growth and martech at Pvragon: attribution, lifecycle automation, landing page and ad testing",
+      "problem": "Revy is an AI tool for selling your car privately. Ahead of a funding round, all paid traffic went to one slow homepage (15/100 on PageSpeed) that leadership wouldn't test.",
+      "approach": "• Attribution: set up Wicked Reports from scratch across every ad platform and ActiveCampaign.\n• Lifecycle: built the ActiveCampaign email, onboarding and upsell flows.\n• Homepage: took PageSpeed from 15 to 60.\n• Testing: got the team behind persona landing pages, backed by creative testing that scaled from 10 to a peak of 30 new ads a week (\"ugly\" ads, memes, UGC, carousels, static and AI video), 369 ads in total. Losers cut, winners scaled. The meme videos drew most of the nearly 1M page engagements, building warm audiences we then retargeted for registrations. The persona pages turned 7.6% of ad clicks into registered users, against 2.7% on the homepage.\n• Google Ads: built the campaigns, updates and reporting. It brought in about 2,500 registered users a month in August and September.\n• Other channels and analytics: also ran Reddit, TikTok and YouTube Shorts ads, and used PostHog for analytics and A/B tests alongside the PM, who ran most of them.\n\nCost usually rises as budget scales. Here it fell: at 13× the May budget, August came in at $7.07 per registered user, and even at 26× in September it held at $17.34, still below the $17.94 average from before I joined. Registrations grew from about 30 to 200 a day. The project ended in October 2025: the registrations were there, but the main investor decided to stop the project and no more venture capital could be raised.",
+      "metrics": [
+        {
+          "label": "Meta cost per registered user, cut 61% while spend scaled 13×",
+          "value": "$17.94 → $7.07"
+        },
+        {
+          "label": "Registered users from Meta ads, Aug and Sep 2025",
+          "value": "5,784"
+        },
+        {
+          "label": "Monthly Meta ad spend, May → Sep 2025",
+          "value": "$1.7K → $45K"
+        }
+      ],
+      "learnings": "The landing page was the biggest lever. Getting permission to test it was the hard part.",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 0,
+    "created_at": "2026-10-03T00:38:27.110Z",
+    "updated_at": "2026-11-17T16:06:32.766Z"
+  },
+  {
+    "id": 29,
+    "title": "Rainforest Foundation US",
+    "client": "Rainforest Foundation US",
+    "impact": "3.7× more Google search clicks, moving from page 2 to page 1",
+    "description": "Rebuilt rainforestfoundation.org from Divi to Elementor in 2024: 35 pages redesigned for desktop, tablet and mobile, 220 blog posts migrated to the standard WordPress editor, and every URL kept or redirected so years of search rankings carried over. A 2025 SEO optimization then grew Google search clicks 3.7× between July and October.",
+    "image_url": "/media/portfolio-images/optimized/Home-Hero-OqhxrsoA3Wd1J2wbduWjo6pDG3W3Nz.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Site Migration",
+      "Technical SEO",
+      "Responsive Design"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/Home-Hero-OqhxrsoA3Wd1J2wbduWjo6pDG3W3Nz.webp",
+      "/media/portfolio-images/optimized/Home-page-1-27PTq9zRWsGL76EDn7M9unWh8kSrSd.webp",
+      "/media/portfolio-images/optimized/rainforest-gsc-jul-2025-eB4tKKFUG15ozJejSdZmaDdOPsKm39.webp",
+      "/media/portfolio-images/optimized/rainforest-gsc-oct-2025-2N1D9lGviMORtUZPCycIYzkaQLlQ5C.webp",
+      "/media/portfolio-images/optimized/rainforest-pagespeed-Pasowk8DAcvQaGJKCWKxq97ymYNk0n.webp"
+    ],
+    "website_url": "https://rainforestfoundation.org/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development",
+        "Site migration",
+        "SEO"
+      ],
+      "year": "2024 rebuild · 2025 SEO optimization",
+      "role": "Lead developer: the full technical build and migration (~200 hours)",
+      "problem": "An established nonprofit website built on Divi, with years of search value in its blog. It needed a completely new structure and design without losing that value, and every change, from the sitemap to the copy, needed approval from several internal departments.",
+      "approach": "In the 2024 rebuild, Darwin, the UX designer, managed the project and reorganized the site's structure, UX and UI with the communications team (the comms lead and a second team member). I owned everything technical:\n\n• Built all 35 pages in Elementor, optimized for desktop, tablet and mobile.\n• Migrated 220 blog posts from Divi to the standard WordPress editor.\n• Kept or redirected every URL, so no link or ranking was lost in the move.\n• Kept the site fast for its complexity: 92 performance on desktop in Google PageSpeed (69 on mobile), with 96 Best Practices and 92 SEO.\n• SEO optimization (2025): improved site speed, restructured and tagged the relevant content, linked related posts to each other, optimized for answer engines (AEO), and automatically generated meta descriptions for the long tail of older blog posts.\n\nThe SEO work ran alongside the communications team's campaigns, so the growth below is shared work.",
+      "metrics": [
+        {
+          "label": "Weekly Google clicks (week of Jul 6 → week of Oct 26, 2025)",
+          "value": "652 → 2,408"
+        },
+        {
+          "label": "Average Google position",
+          "value": "16.5 → 6.5"
+        },
+        {
+          "label": "Search clickthrough rate",
+          "value": "0.7% → 1.3%"
+        },
+        {
+          "label": "Pages rebuilt and blog posts migrated, every URL kept",
+          "value": "35 + 220"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 1,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-19T22:42:44.948Z"
+  },
+  {
+    "id": 25,
+    "title": "Autobruder 4WD / AB Overland",
+    "client": "Autobruder",
+    "impact": "Conversion rate 0.33% → 0.7% and orders more than doubled in 3 months",
+    "description": "I audited the ad accounts and rebuilt the tracking and the Shopify store for a US overland and 4WD accessories brand from scratch, added 10,000+ products, built a custom app for planning camping setups, and improved the Meta and Google Ads on top. Within 3 months, the conversion rate went from 0.33% to 0.7% and orders more than doubled, while traffic grew 12% on the same budget.",
+    "image_url": "/media/portfolio-images/optimized/Autobruder-portada-C12oRgpzU4orVHEbcFmEPuconyr4cn.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Shopify",
+      "Custom App",
+      "Meta Ads",
+      "Google Ads",
+      "CRO",
+      "Catalog Scaling",
+      "GA4",
+      "Merchant Center"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/Autobruder-portada-C12oRgpzU4orVHEbcFmEPuconyr4cn.webp",
+      "/media/blog-images/1790804456362-WhatsApp-Image-2026-09-29-at-1.11.16-PM-4.jpeg",
+      "https://energymedia.com.co/wp-content/uploads/2025/05/user-engagement-time.png",
+      "/media/blog-images/1790804456818-WhatsApp-Image-2026-09-29-at-1.11.39-PM.jpeg",
+      "/media/blog-images/1790974677616-gallery-1790974676243-1.png",
+      "/media/portfolio-images/optimized/Group-39909-d5uFW1zo84nlLS62vScO883clyRbz0-eS4L1M1vVTUg6FxuhTmh8BO7iq1L1X.webp",
+      "/media/creatives/screencapture-mail-google-mail-u-0-2026-10-02-17_51_14-JlIUMPp3fFKUVyf1oXZkWsFSS9bB06.png"
+    ],
+    "website_url": "https://www.autobruder.com/",
+    "featured": true,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Shopify development",
+        "Custom app",
+        "Meta & Google Ads",
+        "Conversion optimization",
+        "Tracking setup"
+      ],
+      "year": "2024 to 2025",
+      "role": "Account audit and tracking setup, Shopify development, catalog scaling, custom app development, paid media (Meta & Google Ads), CRO",
+      "problem": "A high ticket catalog of racks, mounts and overland gear ($100 to $1,000+), sold to shoppers who research a lot before buying. The store needed a stronger technical base, a much bigger catalog and a way to help shoppers buy complete setups instead of single parts.",
+      "approach": "I started in November 2024 with an audit, rebuilt the store and its tracking, then improved the paid traffic going to it:\n\n• Audit and tracking (Nov 2024): audited the ad accounts and found them set up incorrectly. Shopping ads weren't showing in the US because the site wasn't claimed in Merchant Center, Performance Max was targeting every country in the world, and one search campaign mixed brand and product keywords, which made it look more profitable than it was. I set up the ad accounts, conversion events, campaign goals and GA4 again from scratch.\n• Theme (Nov 2024): rebuilt the storefront from scratch, including collection and product pages, navigation and checkout.\n• Catalog (Nov 2024): sourced, formatted and imported 10,000+ new products from several suppliers, with filters to help shoppers find the right part.\n• Camping setup app (Dec 2024 to Jan 2025): built a custom Shopify app that helps shoppers plan a complete vehicle camping setup.\n• Ads: ran Meta Ads for brand and seasonal promotions and Google Ads for high intent searches on the main high ticket products, and improved the existing Meta and Google catalog campaigns, sending traffic straight to the right landing or product page. The ad creatives came from a UX designer I directed.\n• Landing pages (Feb to Apr 2025): built pages for specific ad angles, including the Early Spring Promo and a trade show.\n• Product pages: added an \"Ask Our Specialist\" consultation to every product.\n\nPhone orders couldn't be tracked reliably, so the results cover online orders only. They compare Mar 1 to Apr 30, 2025 with Dec 30, 2024 to Feb 28, 2025.",
+      "metrics": [
+        {
+          "label": "Conversion rate",
+          "value": "0.33% → 0.7%"
+        },
+        {
+          "label": "Orders",
+          "value": "66 → 153"
+        },
+        {
+          "label": "Total sales",
+          "value": "$34K → $42.1K"
+        },
+        {
+          "label": "Store sessions",
+          "value": "18.3K → 20.5K"
+        },
+        {
+          "label": "Avg engagement time per user (Feb low → Apr peak)",
+          "value": "40s → 2m 20s"
+        }
+      ],
+      "learnings": "Orders grew much faster than revenue (+132% vs +24%), so the average order dropped from about $515 to $275: the bigger catalog and the promos brought in buyers of cheaper items. The next step would have been bundles, upsells after purchase and complete setup recommendations to raise the order size again.",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 2,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.000Z"
+  },
+  {
+    "id": 43,
+    "title": "International Nurses",
+    "client": "International Nurses",
+    "impact": "Nearly 2x new clients a month with weekly webinars for nurses looking to work abroad",
+    "description": "Rebuilt International Nurses' brand, website and funnel: weekly group webinars before the one on one interview, A/B tested email invitations, HubSpot CRM, SEO, Facebook, Instagram and Google ads and social content. New clients went from 3 or 4 to 6 or 7 a month.",
+    "image_url": "/media/portfolio-images/optimized/international-nurses-4emYrFAqRipI9pSojWKLg6IR4gMqJW.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Branding",
+      "WordPress",
+      "SEO",
+      "Email Marketing",
+      "Webinars",
+      "Facebook Ads",
+      "Social Media",
+      "Google Ads"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/international-nurses-4emYrFAqRipI9pSojWKLg6IR4gMqJW.webp",
+      "/media/portfolio-images/optimized/international-2-88h22prUFXoyc9qUSV1Ve5OSro2Qds.webp",
+      "/media/creatives/gallery-1790981821906-1-jiNr09jDktElAn7BAvgxzNn3JuBhMe.png#label=Results%3A+Google+Search+Console",
+      "/media/portfolio-images/optimized/international-nurses-webinar-nclex-email-oyoL7OjWKMIr2Dj9aGDSuskB2VDrxg.webp#label=Email",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.13.22-PM-1-HfW5OSQhI9n4lBsVmL5MQRi3iJ5JNJ.jpeg#label=Results%3A+SendGrid",
+      "/media/portfolio-images/optimized/international-nurses-ga4-oct-2023-jan-2024-nm3rxSJPkDwAPfvWtERxvx57rqdYwN.webp#label=Results%3A+Google+Analytics",
+      "/media/portfolio-images/optimized/international-nurses-webinar-registrations-jul-oct-2023-2xGtlfyBjI3IwOPgXmsibIz99xf4ut.webp#label=Results%3A+Webinar+registrations",
+      "/media/portfolio-images/optimized/international-nurses-webinar-germany-email-YNIaFYxMVsdlIed7Fn2HmgkkuFDNUu.webp#label=Email",
+      "/media/creatives/_Webinar-Como-conseguir-una-contracion-con-un-hospital-de-ee.uu-DSvKZviEJYsO5NIqxQWxWPTtrGkKmM.webp",
+      "/media/creatives/UpscaleVideo_1_20240227-eaErnTgoEj6EK7a0Di22SAVQFcjc4H.mp4",
+      "/media/creatives/Ojala-fuera-un-chiste.-El-NCLEX-acaba-conmigo-o-yo-con-el.-internationalnursess-nclex-nclexst-TSrn6Vl058inGAJfDsZNdLIHHQuP81.mp4",
+      "/media/creatives/Animada-final-sin-logo-McVwFAVBlWQqVyGX0scjnlezWAk2Al.webp",
+      "/media/creatives/descarga-2-tJE014ReFxKfn9YOAvGjp6IUr2oVeZ.webp",
+      "/media/creatives/Examen-ingles-Laura-Rodriguez-82jiYPkXiteMzfdBGJ5H1zlexe41Og.webp",
+      "/media/creatives/Webinar-5-5BWFJdVT7PgrGLodwQaqQaNqpAdpAa.webp"
+    ],
+    "website_url": "https://international-nurses.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Branding",
+        "Web development",
+        "SEO",
+        "Email & webinars",
+        "Meta & Google Ads"
+      ],
+      "year": "Jul 2023 to Aug 2024",
+      "role": "Freelance marketing lead: brand, website, SEO, email, webinars, Facebook, Instagram and Google ads and social content",
+      "problem": "International Nurses helps Latin American nurses get certified and find work abroad, mainly in the United States and Germany. The consultancy costs around $3,000, and the business also earns a $15,000 to $20,000 commission when it places a nurse in a hospital, so lead quality mattered as much as volume. It's a hard decision: it means moving to another continent and culture, so nurses took a long time to commit. Every lead went through a one on one interview, and the brand and website needed a complete rebuild.",
+      "approach": "• Brand: redesigned the whole brand, logo included.\n• Website: rebuilt it from scratch on WordPress with Elementor, WooCommerce and Crocoblock, optimized for relevant nursing searches. Month after month, about 13% of people who saw the site in Google search clicked through (510 clicks in June 2024).\n• Funnel: I sat in on the first one on one interviews, and they were uncomfortable: nurses got a lot of information at once and didn't want to ask questions. So we added weekly group webinars before the interview, open to nurses from all over Latin America. Each session had 5 to 30 nurses, 30 to 80 a week in total. Seeing that other nurses wanted the same thing built a sense of community, and hearing from nurses who had already made the move built trust: sessions covered things like passing the NCLEX on the first try or working at a hospital in Berlin. After a webinar, nurses were much more willing to book a one on one and get into their own case, so the webinar became the filter that worked for everyone.\n• Lead quality: the consultancy accepted almost any nurse, but placements paid the most, so we focused on the best fits, such as nurses who already spoke English or had a specialization.\n• Email: built email lists from nursing associations and schools, so we needed fewer ads and could use paid spend mostly for retargeting. A/B tested webinar invitations in SendGrid. The NCLEX invite, sent to 1,441 nurses, had a 44.7% open rate.\n• CRM: set up HubSpot to track every lead.\n• Ads and social: ran Facebook, Instagram and Google ads on a small budget and created content for social media. In the first three months (Jul to Oct 2023), social ads cost $713 in total, at $0.03 per click, and 143 nurses registered for the webinars: 103 from ads and 40 from influencers. In the next three (Oct 2023 to Jan 2024), Facebook and Instagram ads reached 250,000 people for $418, and Google Ads brought 2,420 clicks at $0.19 each, for $491.\n• Traffic: website users grew 85% from one quarter to the next, to 6,200 in Oct 2023 to Jan 2024.\n\nWith everything in place, the business was getting 50 to 100 new chats and WhatsApp messages a day. One on one interviews stayed at about 20 a week, but new clients went from 3 or 4 to 6 or 7 a month. Placing a nurse takes 15 to 18 months, so most placements from these leads came after my time.",
+      "metrics": [
+        {
+          "label": "New clients a month",
+          "value": "3 to 4 → 6 to 7"
+        },
+        {
+          "label": "Nurses attending the weekly webinars",
+          "value": "30 to 80"
+        },
+        {
+          "label": "Open rate on the NCLEX webinar invite (1,441 sent)",
+          "value": "44.7%"
+        },
+        {
+          "label": "Webinar registrations in the first 3 months: 103 from ads, 40 from influencers",
+          "value": "143"
+        },
+        {
+          "label": "Website users in Oct 2023 to Jan 2024, up 85% on the previous quarter",
+          "value": "6.2K"
+        },
+        {
+          "label": "Google search clickthrough rate, month after month (510 clicks in June 2024)",
+          "value": "~13%"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 3,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-19T22:43:25.017Z"
+  },
+  {
+    "id": 49,
+    "title": "PSL Software: Loggro Pymes & Loggro ERP",
+    "client": "PSL Software",
+    "impact": "Nearly tripled email opens (12% → 35%) and grew webinar attendance 5× for B2B accounting software",
+    "description": "B2B demand generation for two SaaS products at PSL Software. For Loggro Pymes (accounting software for small businesses) I ran SEO and Google Ads, including building software-contable.co, an SEO comparison site for accounting software. For Loggro ERP I ran the email newsletters and webinars.",
+    "image_url": "/media/portfolio-images/optimized/1790976256663-main-1790976254935-vwu3mSphMkWZRACBA2Lh0N1lLeWeUU.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Google Ads",
+      "Email Marketing",
+      "Webinars",
+      "SEO"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/psl-erp-newsletter-2018-FD7CCdw7Hy9E7b4Vob4R0ulWqTkaHt-7NOWOVRdVN5w3w6mVSyJNc6lgtMGzG.webp",
+      "/media/creatives/gallery-1790980223112-1-XNfm9ZJehXMMNSL9yMVzktDG5846MY.png#view=fit"
+    ],
+    "website_url": "https://www.loggro.com",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "SEO",
+        "Google Ads",
+        "Email",
+        "Webinars"
+      ],
+      "year": "Jan to Nov 2018",
+      "role": "Digital Marketing Analyst: SEO and Google Ads for Loggro Pymes; email and webinars for Loggro ERP",
+      "problem": "PSL Software needed leads for two products. Loggro Pymes, accounting software for small businesses, is usually chosen by the company's accountant, so accountants were the audience to reach. For Loggro ERP, the opportunity was upselling existing clients.",
+      "approach": "Loggro Pymes: SEO & Google Ads\n• Ran the Google Ads campaigns.\n• Built software-contable.co from zero: an SEO comparison and review site for accounting software, including competitors like Alegra, to reach accountants, the people who usually decide which software a business uses, while they search, and bring them into our funnel.\n\nLoggro ERP: Email & webinars\n• Ran the email newsletter calendar, about two sends a month for 10 months. Through segmentation and subject line A/B testing, open rates crept up from 12% to 35%, measured in 2018, before Apple's Mail Privacy Protection started inflating opens.\n• Ran the webinars, which grew from about 10 to 50 attendees and were used to upsell existing clients, with reminder sequences, educational content and guidance from the sales team.\n\nAcross both: worked closely with the sales team and ran the campaign reporting.\n\nThe comparison site outlived my time there. In January 2021, about two years after I left and with almost no updates, it still brought in 1,496 clicks and 34.1K impressions from Google in a single month.",
+      "metrics": [
+        {
+          "label": "Webinar turnout (share of registrants who attended)",
+          "value": "20% → 55%"
+        },
+        {
+          "label": "People attending each webinar",
+          "value": "~10 → 50"
+        },
+        {
+          "label": "Email open rate (20 sends over 10 months)",
+          "value": "12% → 35%"
+        },
+        {
+          "label": "Monthly Google clicks to software-contable.co (Jan 2021, about 2 years after I left)",
+          "value": "1,496"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 4,
+    "created_at": "2026-10-02T22:00:49.431Z",
+    "updated_at": "2026-11-19T23:13:55.291Z"
+  },
+  {
+    "id": 28,
+    "title": "Savant International",
+    "client": "Savant International",
+    "impact": "10+ new automation clients ($180K+ in ARR) from a funnel built from scratch, working with the sales team",
+    "description": "Marketing and automation for Savant, an outsourcing company of 70 people: new brand, Webflow website, Salesforce CRM, cold email to about 90,000 trucking contacts, and RPA automation for clients. Working with the sales team, we closed 10+ new automation clients on prepaid yearly contracts, 6 of them from cold email, and I grew and led an automation team of 4.",
+    "image_url": "/media/portfolio-images/optimized/savant-international-YmVLo8egnkVNs5ODmqrcB3zCEoLyn5.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Branding",
+      "Webflow",
+      "Salesforce",
+      "Segment",
+      "SendGrid",
+      "UiPath",
+      "Python",
+      "RPA",
+      "BPO",
+      "GPT-3",
+      "Apex",
+      "AI document processing"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/savant-vertients-yQ2fiFcIUzjotm8ecOvod8GME8Stln.webp",
+      "/media/creatives/savant-talent-webflow-walkthrough-MlZG8OghqkdCH58TbUz6nV5DI2i6of.mp4#label=Website+walkthrough",
+      "/media/creatives/gallery-1791009193202-1-FFAJvQetODI969qSxoVREpV1IrMYsq.webp",
+      "/media/creatives/gallery-1791009239726-1-dYsdHGjzdAhUmvV9VvkWck6kVcZAWD.webp"
+    ],
+    "website_url": null,
+    "featured": true,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Branding",
+        "Web development",
+        "CRM & tracking",
+        "Cold email",
+        "RPA automation"
+      ],
+      "year": "Mar to Nov 2022",
+      "role": "Marketing & Automation Lead: brand, website, CRM, outbound and the automation team",
+      "problem": "Savant is an outsourcing (BPO) company of 70 people, mostly operators, that also sells automation services to trucking companies. It needed a new brand, a clearer service offering, and a way to turn a list of about 90,000 trucking contacts into sales meetings for a sales team of two: the CEO and one salesperson.",
+      "approach": "• Brand and company: redesigned the brand and helped reorganize the company structure and service offerings. Savant still uses the brand today.\n• Website, CRM and tracking: built the new website on Webflow and set up Salesforce as the CRM, the tracking and email deliverability.\n• Cold email: emailed the trucking list with Segment managing the pipeline, Twilio SendGrid sending and GPT-3 writing personalized opening lines. A/B testing brought about 60 qualified leads, and the sales team closed 10% of them: 6 new clients on yearly automation contracts paid in advance, starting at $1,500 a month and higher for more complex work. With the rest of the funnel and the sales team, we closed 10+ new automation clients in total.\n• Implementation: the owner also upsold about 6 existing clients, and I managed those projects: mapping each client's process and automating the manual steps, like sending invoice emails to the accounting software, verifying trucker and truck documents, and replacing copy and paste work in outdated systems.\n• RPA and AI: learned RPA on the job with UiPath and Python, and used some of the first AI tools on the market to read invoices, emails and documents inside those automations.\n• Salesforce: handled the CRM setup and updates, and developed custom Apex widgets for clients.\n• Team: grew the automation team to 4 people and led it for most of the year, training junior developers and other staff and managing freelance designers.\n\nWhen I left in late 2022, the setup was nearly finished and the company was moving more of its selling to LinkedIn outreach.",
+      "metrics": [
+        {
+          "label": "Qualified leads from cold email to about 90,000 trucking contacts",
+          "value": "~60"
+        },
+        {
+          "label": "New automation clients, closed together with the sales team (6 from cold email)",
+          "value": "10+"
+        },
+        {
+          "label": "New ARR (10+ clients × at least $1,500 a month × 12)",
+          "value": "$180K+"
+        },
+        {
+          "label": "Automation team I grew and led for most of the year",
+          "value": "4"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 5,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-19T23:19:44.297Z"
+  },
+  {
+    "id": 37,
+    "title": "Fundación Lupines",
+    "client": "Fundación Lupines",
+    "impact": "69.4K visits from $59.8K in free Google Ads",
+    "description": "For Fundación Lupines, through my agency Energy Media, I helped secure Google Ad Grants (Google's free search ads for nonprofits), built lupines.org, and managed the ads account. From late 2019 to mid 2022, the grant brought 69,400 visits to the site, using $59,800 of donated ad budget.",
+    "image_url": "/media/portfolio-images/optimized/Lupines.org_-r7w4jyAF9obaBcvak8q90ErYYPeOm2.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Google Ad Grants",
+      "Google Ads",
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "Crocoblock",
+      "Nonprofit"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/lupines-2-pLUmwMA5Jk25tvaVHYYgoqSPhxzA85.webp",
+      "/media/portfolio-images/optimized/lupines-3-rSNi3o9Mz583n1cnGgw20mYdbF7zed.webp",
+      "/media/portfolio-images/optimized/lupines-4.1-j3AH9WIYfggelTzCNTVBs8fYVXj2zq.webp",
+      "/media/portfolio-images/optimized/lupines-5-dPpaCRV0yiizmDrEbsEI1jzeBrwxR4.webp",
+      "/media/portfolio-images/optimized/lupines-6-vtWpUY8jkaogqNJp3SEb7OnDNQAhcv.webp",
+      "/media/portfolio-images/optimized/lupines-kgJUPQIyWCEIx7HudXYmHvuGwyn1GR.webp",
+      "/media/portfolio-images/optimized/lupines-google-ad-grants-2019-2022-c3pVAMg2VZicIPH9Pn8WALMwAUyHi5.webp"
+    ],
+    "website_url": "https://lupines.org/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Google Ad Grants",
+        "Google Ads",
+        "Web development"
+      ],
+      "year": "Oct 2019 to Aug 2022",
+      "role": "Agency lead at Energy Media: Ad Grants application, website build, and ads account management",
+      "problem": "Fundación Lupines, a Colombian nonprofit that supports children with disabilities, needed a website that could take traffic and a way to bring people to it without an ad budget. Google Ad Grants offers free search ads to nonprofits, but it has to be applied for, and it comes with strict quality rules: Google pauses campaigns that don't meet them.",
+      "approach": "Through my agency Energy Media, I handled the whole chain from late 2019 to mid 2022:\n\n• Grant: helped the foundation apply for and get Google Ad Grants.\n• Website: built lupines.org on WordPress with Elementor, WooCommerce and Crocoblock: the site the ads sent people to.\n• Ads: built and managed the search campaigns, and kept the account within Google's Ad Grants rules as they changed.\n\nClicks went from zero to about 14,000 a quarter within six months, at an average of $0.86 per click.\n\nIn the account's last year, Google paused or limited several campaigns under the Ad Grants rules and clicks fell sharply. I handed over account management in the third quarter of 2022.",
+      "metrics": [
+        {
+          "label": "Visits from Google search ads",
+          "value": "69.4K"
+        },
+        {
+          "label": "Donated ad budget put to work",
+          "value": "$59.8K"
+        },
+        {
+          "label": "Average cost per click",
+          "value": "$0.86"
+        },
+        {
+          "label": "Ad impressions",
+          "value": "713K"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 6,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.761Z"
+  },
+  {
+    "id": 31,
+    "title": "Triada Academy",
+    "client": "Triada (online trading academy)",
+    "impact": "1.1K active students in the first 11 weeks after launch",
+    "description": "Built the platform for an online trading academy from scratch, through my agency Energy Media: brand, UX design, video editing, the course and live class platform, a referral program, a student forum, and a custom trading signals app. It launched in November 2021 and handled about 38,000 sessions in its first 11 weeks.",
+    "image_url": "/media/portfolio-images/optimized/triada-1-klCCR8xaXrDHVJQF5CXPPfvslrpFVB.webp",
+    "category": "Apps & platforms",
+    "tags": [
+      "Platform Development",
+      "Custom App",
+      "Brand & UX",
+      "Community",
+      "Project Management",
+      "Retargeting"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/triada-2-SymF6i7bsPxI3t81OS1D2nPFB4Dbb7.webp",
+      "/media/portfolio-images/optimized/triada-3-AVYY2n4328iUEialIV6Am3MbZcNCPq.webp",
+      "/media/portfolio-images/traida-5.png",
+      "/media/portfolio-images/triada-4.png",
+      "/media/portfolio-images/optimized/triada-ga4-traffic-2021-2022-MBO6qBaPLDWAPmzec3DcMl6hYQDQiY.webp"
+    ],
+    "website_url": null,
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Branding & UX",
+        "Platform development",
+        "Video editing",
+        "Retargeting ads"
+      ],
+      "year": "Sep 2021 to Mar 2022",
+      "role": "Project lead at Energy Media (my agency): brand, UX design, video editing, platform and app development, retargeting ads",
+      "problem": "The academy already had a community, teachers and influencer partners creating demand. It needed one place to deliver all of it, built from nothing: courses, weekly live classes, a referral program, and tools that kept students coming back.",
+      "approach": "I led the project end to end from September 2021, starting from scratch:\n\n• Brand and UX: created the Triada brand and designed the platform's user experience.\n• Platform: built the course library, live classes, student accounts and the referral program.\n• Community: built a student forum.\n• Custom app: built a trading signals app that students used day to day.\n• Video: edited the course and promotional videos.\n• Ads: ran retargeting campaigns for the academy.\n\nAt its peak, the platform served about 1,200 active students. Demand came from the owners. They ran the influencer partnerships, the teachers and the community's content. Triada was Energy Media's last client; the engagement ended in March 2022.",
+      "metrics": [
+        {
+          "label": "Sessions in the first 11 weeks",
+          "value": "38K"
+        },
+        {
+          "label": "Sessions a day at the launch peak",
+          "value": "~1,300"
+        },
+        {
+          "label": "Engaged sessions (20.5K)",
+          "value": "54%"
+        }
+      ],
+      "learnings": "We never set up conversion tracking, so the analytics show traffic but not signups or sales. Now I set up key events before launch, so the results can be proven.",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 7,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-19T23:13:55.062Z"
+  },
+  {
+    "id": 41,
+    "title": "Redepesca (Tecnoprotejidos)",
+    "client": "Tecnoprotejidos",
+    "impact": "Nearly 700 WhatsApp leads from Google Ads at under $2 each",
+    "description": "For Tecnoprotejidos, a Colombian maker of nets, threads and ropes since 1998, I designed the brand and the redepesca.com.co website, set up tracking and a free HubSpot CRM, and ran Google and Meta Ads through my agency Energy Media. In 2021, Google Ads brought 676 WhatsApp chats at under $2 each.",
+    "image_url": "/media/portfolio-images/optimized/tecnoprotejidos-hero-1-ZuwF95Vi8cCoS9l2B2NAgq47h3FPa9.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Industrial",
+      "B2B",
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "Google Ads",
+      "Meta Ads",
+      "HubSpot",
+      "Branding"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/tecno-1-qkQBUmmu4B77S0OJNTgw6b8Nj1Nl9j.webp",
+      "/media/portfolio-images/optimized/tecno-2-7vsZC3beRcrL3s8NASaCsh4eZLTHv1.webp",
+      "/media/portfolio-images/optimized/tecno-3-p7ivjNYxDkQX32hjrP2zFOCqea6mKe.webp",
+      "/media/portfolio-images/optimized/tecno-4-61WC0Qfn6iOTGxJCcip4GBUbQDq8N2.webp",
+      "/media/portfolio-images/optimized/tecno-E8jtYjCO4o9gq7RQ7HlhmNmqpOlN8A.webp",
+      "/media/portfolio-images/optimized/redepesca-google-ads-2021-summary-HUyiVL0doFZt9aq2BCSdUjZsmrQoGM.webp#label=Results%3A+Google+Ads",
+      "/media/portfolio-images/optimized/redepesca-google-ads-2021-campaign-EUbzYc3hkjcvY4bUCHFFLhxUlV6wdl.webp#label=Results%3A+Google+Ads",
+      "/media/portfolio-images/optimized/redepesca-google-ads-2021-keywords-yWZ3yjBYXkx7TYEYKlKFr1Dru6jfoj.webp#label=Results%3A+Google+Ads+keywords",
+      "/media/portfolio-images/optimized/redepesca-meta-ads-2021-tpZSstLhllObZTbU7CfngdPevKpo2J.webp#label=Results%3A+Meta+Ads"
+    ],
+    "website_url": "https://redepesca.com.co/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Branding",
+        "Web development",
+        "Tracking setup",
+        "Google & Meta Ads"
+      ],
+      "year": "2021",
+      "role": "Agency lead at Energy Media: brand, website, tracking, CRM, Google and Meta Ads",
+      "problem": "Tecnoprotejidos has made and sold nets, threads and ropes in Colombia since 1998, for sports, fishing, fish farming, farms and home safety, like nets for balconies, terraces, kids and cats. It needed a brand, a website and a steady flow of leads.",
+      "approach": "Through my agency Energy Media, in 2021:\n\n• Brand: designed the brand.\n• Website: designed and built redepesca.com.co on WordPress with Elementor and WooCommerce, organized by industry: sports, recreation, home and industrial safety, fishing, fish farming and farms.\n• Tracking and CRM: set up conversion tracking so a lead counted when someone started a WhatsApp chat, and a free HubSpot account to keep track of them.\n• Google Ads: search campaigns for specific product searches like \"mallas para terrazas\", \"mallas de seguridad niños\" and \"malla para gatos\". They brought 676 WhatsApp chats from 162,000 impressions for COP 4.63M (about $1,240), under $2 per chat. The main campaign turned 14% of its clicks into chats.\n• Meta Ads: reached 654,000 people with 2.5 million impressions and a 4.98% clickthrough rate, at COP 95 (about $0.03) per click, for COP 19.9M (about $5,300) in total.\n\nDollar amounts use 2021's average rate of about COP 3,740 per dollar.",
+      "metrics": [
+        {
+          "label": "WhatsApp chats from Google Ads (2021)",
+          "value": "676"
+        },
+        {
+          "label": "Cost per chat (about COP 6,850)",
+          "value": "<$2"
+        },
+        {
+          "label": "Clicks that became chats on the main search campaign",
+          "value": "14%"
+        },
+        {
+          "label": "People reached with Meta Ads",
+          "value": "654K"
+        }
+      ],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 8,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-19T23:13:55.178Z"
+  },
+  {
+    "id": 46,
+    "title": "Milo Track",
+    "client": "Pvragon",
+    "impact": "Replaced pencil and paper mileage logs for nonprofits that report to insurers and government",
+    "description": "Mileage tracking app for nonprofits that provide transportation, built at Pvragon. It replaces pencil and paper logs with fast, accurate reports for insurance companies and government agencies. I built the app from scratch with our first nonprofit client, then set up the outreach to similar nonprofits across the country.",
+    "image_url": "/media/portfolio-images/optimized/1788994834852-Milotrack-Mq1OBQrop75EU9IIUhEz1kFwWXtvDa.webp",
+    "category": "Apps & platforms",
+    "tags": [
+      "Next.js",
+      "Supabase",
+      "v0",
+      "Apollo",
+      "ActiveCampaign",
+      "A/B testing",
+      "Vercel",
+      "HIPAA"
+    ],
+    "gallery": [
+      "/media/blog-images/1788994865879-milo-rides.png"
+    ],
+    "website_url": "https://getmilotrack.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "App development",
+        "B2B outreach",
+        "Email A/B testing"
+      ],
+      "year": "Oct 2025 to Jan 2026",
+      "role": "Built the app from scratch and its sales and email systems, at Pvragon",
+      "problem": "Nonprofits that provide transportation as part of their services have to log every mile and report it to insurance companies and government agencies in a very specific format. Most were doing it with pencil and paper.",
+      "approach": "• Product: built the app from scratch, working with the CEO of our first client (a nonprofit), Pvragon's CEO, and a PM who mostly reviewed the work. We gathered requirements together, tested it on the ground and adjusted it from their feedback. I worked with accounting so reports came out exactly as insurers and agencies need them, made sure the data stayed accurate and consistent in the database, and deployed on Vercel with HIPAA compliance, since the app handles regulated health information.\n• Sales and email systems: once the app was built, I researched similar nonprofits around the country, pulled the relevant contacts at each one from Apollo, and set up the outreach in ActiveCampaign as both the sending tool and the CRM, with A/B tested email sequences, automated emails for each stage and Calendly for demo calls. I left before the tests ran, so I don't have results from them.\n• Team: I worked alongside another growth marketer who handled the copy and direct outreach. Our work overlapped in places, but we mostly worked independently.",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 10,
+    "created_at": "2026-09-09T23:01:08.294Z",
+    "updated_at": "2026-11-17T16:06:32.432Z"
+  },
+  {
+    "id": 45,
+    "title": "Refio.so",
+    "client": "Pvragon",
+    "impact": "AI reference checks for recruiters, built in 2 months with outreach already running",
+    "description": "Reference checking platform for recruiting agencies, built at Pvragon by a team of two. We built the whole platform with AI coding on Next.js, Supabase and Vercel, with Twilio for messaging, and took it from idea to a working product with active users in under two months. I also set up the outreach to recruiting agencies.",
+    "image_url": "/media/portfolio-images/optimized/1788994715822-refio.so-home-BxOVSTsnyJqAomcdXMf44EnZ9FxIdi.webp",
+    "category": "Apps & platforms",
+    "tags": [
+      "Next.js",
+      "Supabase",
+      "Figma",
+      "Framer",
+      "Twilio",
+      "Claude",
+      "Apollo",
+      "ActiveCampaign",
+      "LinkedIn"
+    ],
+    "gallery": [
+      "/media/blog-images/1788994741539-refio-onboarding.png"
+    ],
+    "website_url": "https://refio.so/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "App development",
+        "AI coding",
+        "B2B outreach",
+        "LinkedIn automation"
+      ],
+      "year": "Oct 2025 to Jan 2026",
+      "role": "Team of two at Pvragon: built the product with AI coding, set up B2B outreach",
+      "problem": "Recruiters need to confirm that applicants really have the skills and experience they claim, and checking references one by one takes time. Refio's idea was to make reference checks faster with AI.",
+      "approach": "• Product: a team of two built the whole platform by vibe coding with Claude, on Next.js, Supabase and Vercel, with Twilio for messaging. It went from idea to a working product with active users in under two months.\n• B2B outreach: set up the pipeline for reaching recruiting agencies: prospect lists in Apollo, ActiveCampaign for email outreach and CRM, Calendly for demo calls, and automated emails for each stage. Recruiters are easy to find on LinkedIn, so I also built automated LinkedIn message flows.",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 11,
+    "created_at": "2026-09-09T22:59:04.620Z",
+    "updated_at": "2026-11-17T16:06:32.348Z"
+  },
+  {
+    "id": 44,
+    "title": "Agentic Software",
+    "client": "Agentic Software",
+    "impact": "Complete brand and website revamp",
+    "description": "Brand and website revamp for Agentic Software, a company that builds AI agents, automation and custom software. Built with Lovable.",
+    "image_url": "/media/portfolio-images/optimized/1788994150369-agentic-software-CDbdinm3GFSCkDdD1Duuv65ibwXb6n.webp",
+    "category": "Websites",
+    "tags": [
+      "Lovable",
+      "AI content gen",
+      "HiggsfieldAI",
+      "Copywriting"
+    ],
+    "gallery": [
+      "/media/creatives/gallery-1791005812966-1-zGOvzswY31Sm40gBNBo7u0jn43kzbR.webp",
+      "/media/creatives/gallery-1791005839331-1-aICt1ZSl8smfmGmA45o9N3gCBPL3QP.webp",
+      "/media/creatives/gallery-1791005897496-1-HdP899jA2x5nJht94pUuMeIvdqLYRu.webp",
+      "/media/creatives/0414-ro7UTXhYPeZff445pxBajuGElvg1AV.mp4"
+    ],
+    "website_url": "https://agenticsoftwareinc.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Branding",
+        "Web development",
+        "AI content"
+      ],
+      "year": "March 2026",
+      "role": "Brand, website and content, working with the CEO, Agus",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 12,
+    "created_at": "2026-09-09T22:49:28.412Z",
+    "updated_at": "2026-11-17T16:06:32.265Z"
+  },
+  {
+    "id": 54,
+    "title": "Conformational Aesthetics",
+    "client": "Conformational Aesthetics, through Pvragon",
+    "impact": "Shopify store, UGC ads, attribution and med spa outreach for a skincare brand",
+    "description": "Shopify store and growth stack for Conformational Aesthetics, a skincare brand with a topical double chin treatment, through Pvragon. I set up the store and its integrations, produced and launched the UGC campaigns, implemented Triple Whale attribution, built the Klaviyo email flows and set up the B2B pipeline for finding med spa partners.",
+    "image_url": "/media/blog-images/1791010636912-main-1791010635988.webp",
+    "category": "Growth marketing",
+    "tags": [
+      "Shopify",
+      "UGC",
+      "Triple Whale",
+      "Klaviyo",
+      "Paid Social",
+      "Apollo",
+      "ActiveCampaign",
+      "Calendly"
+    ],
+    "gallery": [
+      "/media/creatives/gallery-1791010605091-1-q0RrdkyeUKZlsQWzLLZP5pelb7k6xX.webp",
+      "/media/creatives/Conforma-email-1eswsb4pbHmTRCkinFR7w5wjvcengk.webp#label=Email",
+      "/media/creatives/Okayyy...-let-s-talk-about-this-chin-glow-up-because-WOW.-I-used-to-feel-super-self-conscious-abo-ntZbqX352YIANRsfkCDEAJbFlhpmdQ.mp4",
+      "/media/creatives/Skip-the-needle-not-the-results.-Conforma-ReduceTM-brings-clinic-level-fat-reduction-into-y-fjdEynpWAVnzFru0phXXM7hqmWgUFF.mp4",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-1-AtJuS4xifSKXI9frfqBplYPIuacBK6.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-4-u8AGvrdG5tLNx3TKPGar6HvIEnEHjM.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-9-IUtZewUpuKJisDgALFQ3mrKhVftZ0y.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-13-QwlgwqMjWoh6Z0r4TurLmmzb82lmPF.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-15-8fJvmclRfqFh4SfwhyJ7h4WBJAlnMl.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-17-wFsMPScQDTmpUq15ZufO5jhiEjP6Vi.webp",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-19-Sbs3BarArSMSICKiPtcqcZsWLAgHyM.jpeg",
+      "/media/creatives/WhatsApp-Image-2026-09-29-at-1.35.26-PM-21-F78jER5pGduvrRaDaATXrOfX2DCDu1.jpeg"
+    ],
+    "website_url": "https://conformationalaesthetics.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Shopify setup",
+        "UGC campaigns",
+        "Attribution",
+        "Email automation",
+        "B2B outreach"
+      ],
+      "year": "Apr to Dec 2025",
+      "role": "Growth and martech at Pvragon: store setup, campaign execution, Triple Whale, Klaviyo, B2B outreach",
+      "problem": "Conformational Aesthetics is the first US partner of a South Korean pharmaceutical company that found a way to deliver deoxycholic acid (DCA), the fat dissolving ingredient in injectable double chin treatments, through the skin. Its main product, Conforma Reduce, is a topical double chin treatment; it also sells Conforma HA, a hyaluronic acid serum with the same absorption technology. The brand was building direct to consumer and B2B (med spa) channels at the same time. Its main competitor, Kybella, is an injection; Conforma was much cheaper, but its FDA approval was still in process (it could be sold without it), which made it a harder sell.",
+      "approach": "• Store: set up the Shopify store and connected the stack on my first day, then improved it over the following months with designer Kristi.\n• Campaigns: executed the paid social plan set by the marketing lead (Meta Advantage+ with a high weekly volume of new UGC ads). I collected the creatives, requested variations and launched the campaigns.\n• Diagnosis: Meta was costing about $167 per purchase (Apr to Dec 2025, Triple Whale). I put together an analysis of why the campaigns were underperforming and why more creative volume alone wouldn't fix it, with a proposal to change the approach. The proposal wasn't adopted: the team kept the Advantage+ approach.\n• Attribution: implemented Triple Whale to track what drove each sale.\n• Email: built the Klaviyo email flows.\n• B2B outreach: built the first sales pipeline for finding med spa partners. I researched and built prospect lists in Apollo, set up ActiveCampaign for outreach and as the CRM, connected Calendly so med spas could book calls, and automated the emails for every stage of the pipeline.",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 13,
+    "created_at": "2026-10-03T05:57:21.627Z",
+    "updated_at": "2026-11-17T16:06:33.096Z"
+  },
+  {
+    "id": 53,
+    "title": "Qrvas Estudio",
+    "client": "Qrvas Estudio",
+    "impact": "Website for a design and build studio",
+    "description": "Website for Qrvas Estudio, a Medellín design and construction studio working since 2009 on homes, offices and commercial spaces. I sold the project, wrote copy, briefed the UX designer, got the Figma designs approved, and built the site in Next.js with AI coding tools.",
+    "image_url": "/media/portfolio-images/optimized/qrvas-cover-VDqapnZZ9srTfeQ0bwYGHmRoNmhd3B.webp",
+    "category": "Websites",
+    "tags": [
+      "Next.js",
+      "Claude Code",
+      "Figma",
+      "Copywriting"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/qrvas-cover-VDqapnZZ9srTfeQ0bwYGHmRoNmhd3B.webp",
+      "/media/portfolio-images/optimized/qrvas-full-page-MAna9z7aW6xzH5qNRzu1oi2ckLfVnF.webp"
+    ],
+    "website_url": "https://qrvas.vercel.app/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Copywriting",
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 14,
+    "created_at": "2026-10-03T05:46:40.431Z",
+    "updated_at": "2026-11-17T16:06:33.014Z"
+  },
+  {
+    "id": 52,
+    "title": "María & María Studio",
+    "client": "María & María Studio",
+    "impact": "Website for an interior design and furniture studio",
+    "description": "Website for María & María Studio, an interior design, furniture and construction studio in Colombia run by two sisters. I sold the project, wrote copy, briefed the UX designer, got the Figma designs approved, and built the site in Next.js with AI coding tools.",
+    "image_url": "/media/portfolio-images/optimized/maria-maria-cover-TtWtnc6XiXrKICgkxra4OgkjidMPNe.webp",
+    "category": "Websites",
+    "tags": [
+      "Next.js",
+      "Claude Code",
+      "Figma",
+      "Copywriting"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/maria-maria-cover-TtWtnc6XiXrKICgkxra4OgkjidMPNe.webp",
+      "/media/portfolio-images/optimized/maria-maria-full-page-hK2ycthzCxRIXEfPt7g7txFalvcR9C.webp"
+    ],
+    "website_url": "https://maria-maria-xi.vercel.app/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Copywriting",
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 15,
+    "created_at": "2026-10-03T05:46:40.112Z",
+    "updated_at": "2026-11-17T16:06:32.932Z"
+  },
+  {
+    "id": 48,
+    "title": "DyeCandy",
+    "client": "Dye Candy",
+    "impact": "Shopify store for a hair color applicator brand",
+    "description": "Shopify store for Dye Candy, a brand that makes a hair color applicator.",
+    "image_url": "/media/portfolio-images/optimized/1790702629814-main-1790702629534-GmGYlg9IcP5aEJvAzFbaGhnbM0wgQ2.webp",
+    "category": "Online stores",
+    "tags": [
+      "Shopify",
+      "Liquid",
+      "Ecommerce"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/1790702691174-gallery-1790702691171-1-rbXn6Q9P9aoZvm4jTbPSCI7JCBTl8V.webp",
+      "/media/portfolio-images/optimized/1790702729659-gallery-1790702729864-1-4qtRThqIgdACdBCAo49oaeoGM6E8xJ.webp"
+    ],
+    "website_url": "https://dyecandy.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Shopify development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 16,
+    "created_at": "2026-09-29T17:26:20.094Z",
+    "updated_at": "2026-11-17T16:06:32.597Z"
+  },
+  {
+    "id": 51,
+    "title": "Despinchaya",
+    "client": "Despincha Ya",
+    "impact": "Website for a mobile tire repair service",
+    "description": "Website for Despincha Ya, a mobile tire repair service in Bogotá, built on WordPress with Elementor and Crocoblock.",
+    "image_url": "/media/blog-images/1791004121665-main-1791004121491.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Crocoblock"
+    ],
+    "gallery": [
+      "/media/creatives/gallery-1791004161159-1-zmWTWVXERcqE8m5DLkL2Eb4WwV0jKt.webp",
+      "/media/creatives/gallery-1791004177121-1-R8AuRHz0mhaTvQTKUQZFDQ87U3nbYN.webp"
+    ],
+    "website_url": "https://www.despinchaya.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "2021",
+      "role": "PM, Web Developer",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 17,
+    "created_at": "2026-10-03T05:10:26.213Z",
+    "updated_at": "2026-11-17T16:06:32.849Z"
+  },
+  {
+    "id": 40,
+    "title": "Socionaut",
+    "client": "Socionaut",
+    "impact": "Website for an international social performance consultancy",
+    "description": "Website for Socionaut, an international consulting firm specializing in social performance and sustainability. Designed together with La Casa de Carlota and built on WordPress with Elementor.",
+    "image_url": "/media/portfolio-images/optimized/socionaout-2-bTi7EgpixohzRiSX667nnlYJeJlRcV.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Consulting"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/socionaut-2-b911lleIzzJoyTWOTxZU7RRs0Qr9UU.webp",
+      "/media/portfolio-images/optimized/socionaut-3-cB7vkKbjb7lYFWs1bxUDONhYttgBHr.webp",
+      "/media/portfolio-images/optimized/socionaut-4-SEloOYXM5G0ycXcj5NwzhIbvbmd6Jl.webp",
+      "/media/portfolio-images/optimized/SOCIONAUT-Jb8afigmUjb3vml6pRQLNSdrd7HKky.webp"
+    ],
+    "website_url": "https://socionaut.co/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 18,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.930Z"
+  },
+  {
+    "id": 42,
+    "title": "Grupo Carmen",
+    "client": "Grupo Carmen",
+    "impact": "7 websites for a fine dining restaurant group",
+    "description": "Seven websites for Grupo Carmen, a fine dining restaurant group in Colombia, built on WordPress.",
+    "image_url": "/media/portfolio-images/optimized/grupo-carmen-e16h4dz5UdlQF5cjbFVFTqam8xmQ2S.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Restaurants"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/screencapture-grupocarmen-2024-03-05-15_29_12-oY92duHAjvM1bix0Mh8lXTf3r9jmI7.webp",
+      "/media/portfolio-images/optimized/screencapture-grupocarmen-2024-03-05-15_27_30-fMrCbN54fIZmdEALUwQFMGYlg3WLlF.webp",
+      "/media/creatives/screencapture-grupocarmen-2024-03-05-15_29_12-rpkTOJZ1pTaLBpPsFMC6Q09GPD4i2z.webp",
+      "/media/creatives/screencapture-grupocarmen-2024-03-05-15_27_30-D5ock4cEPCe80TQJJV7Hp2Rn3X87vC.webp",
+      "/media/creatives/screencapture-carmencartagena-2024-02-28-12_36_30-LuDnOIp4VUbdTQMRLY3ig6QFOZV8wr.webp"
+    ],
+    "website_url": null,
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 19,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:32.098Z"
+  },
+  {
+    "id": 32,
+    "title": "Inmobiliaria Lleras",
+    "client": "Inmobiliaria Lleras",
+    "impact": "Website for an established real estate agency",
+    "description": "Website for Inmobiliaria Lleras, one of the oldest real estate agencies in El Poblado, Medellín.",
+    "image_url": "/media/portfolio-images/optimized/Inmobiliaria-Lleras-e1709685574977-wRBGnv7AZJKmhAGcVmHUtecWj1Dqhx.webp",
+    "category": "Websites",
+    "tags": [
+      "Real Estate"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/lleras-fHUnTW5fOA6kcR6065CBjGHe5COrUD.webp",
+      "/media/portfolio-images/optimized/lleras-1-izTnI46gCBrREGB0g26njJw7uVr95N.webp",
+      "/media/portfolio-images/optimized/Inmobiliaria-Lleras-mItoe58miHWfaJzjaJ2asEUMZi4JCA.webp"
+    ],
+    "website_url": "https://inmobiliarialleras.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 20,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.424Z"
+  },
+  {
+    "id": 33,
+    "title": "Club Deportivo Formas Intimas",
+    "client": "Club Deportivo Formas Intimas",
+    "impact": "Website for a women's football club",
+    "description": "Website for Club Deportivo Formas Íntimas, one of Colombia's main development clubs for women's football. Built on WordPress with Elementor.",
+    "image_url": "/media/portfolio-images/optimized/club-fi-AG6aal9FV6jeib1Fyu8RYmhM8xncPg.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Sports"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/screencapture-clubformasintimas-categoria-profesional-2024-03-05-17_13_41-UXL9FiaPSVX8TUaLpOj6CEX3FWR7es.webp",
+      "/media/portfolio-images/optimized/screencapture-clubformasintimas-sobre-nosotros-2024-03-05-17_13_15-H9SucLk9nPjLsuPyWdTdXZy5Wj4hnc.webp",
+      "/media/portfolio-images/optimized/screencapture-clubformasintimas-2024-03-05-17_12_51-aR9i2a4MKw8mPQ74DAMw1epP5mgnl0.webp",
+      "/media/portfolio-images/optimized/formas-intimas-2-YalxwY4TUOQG2d70mTSeJrcnOIiNYp.webp",
+      "/media/portfolio-images/optimized/formas-intimas-6-0SAKfOGxGmI2lTTUwWtnU9wVbf09b1.webp"
+    ],
+    "website_url": "https://clubformasintimas.com/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 21,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.508Z"
+  },
+  {
+    "id": 38,
+    "title": "Pesqueira",
+    "client": "Pesqueira",
+    "impact": "Website for a seafood restaurant, with online reservations",
+    "description": "Website for Pesqueira, a seafood restaurant with sustainability certifications, including online reservations. Built on WordPress with Elementor.",
+    "image_url": "/media/portfolio-images/optimized/Pesqueira-CFCdIdks5njYMECucYmf5B64tYuD56.webp",
+    "category": "Websites",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "Restaurants"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/pesqueira-1-hO1HsCIOHGcnAODFppfgPAJ0cUFNKP.webp",
+      "/media/portfolio-images/optimized/screencapture-pesqueira-co-about-2024-03-05-16_22_13-ToFzFiV9eAxblPqqfOeqpVyeD4umbp.webp",
+      "/media/portfolio-images/optimized/screencapture-pesqueira-co-hours-location-2024-03-05-16_22_41-j2QVyNotifQZLxVL97WMppkb1pZG8l.webp"
+    ],
+    "website_url": "http://pesqueira.co/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development",
+        "Online reservations"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 22,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.846Z"
+  },
+  {
+    "id": 47,
+    "title": "Nusalife",
+    "client": "Nusalife",
+    "impact": "Online store for a natural wellness brand",
+    "description": "Online store for Nusalife, a Colombian natural wellness brand, built on WordPress with Elementor, WooCommerce and Crocoblock.",
+    "image_url": "/media/portfolio-images/optimized/1790698346924-main-1790698341553-OLUq0GJBhgrbF0Jh3cGew5lxkcGiOg.webp",
+    "category": "Online stores",
+    "tags": [
+      "WordPress",
+      "Elementor",
+      "WooCommerce",
+      "Crocoblock"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/1790698365159-gallery-1790698365364-1-7ygsGKqSRaCNYV5d5d4HhBMrFcZdOV.webp",
+      "/media/portfolio-images/optimized/1790698381117-gallery-1790698380721-1-DJPSCgV4lTobsOyKpfQcpV31pJpEGI.webp",
+      "/media/portfolio-images/optimized/1790698438782-gallery-1790698438331-1-voz9W9JMfCDgVWAT687jJxjqZ3BQPW.webp",
+      "/media/portfolio-images/optimized/1790698451893-gallery-1790698452260-1-oCAWdAR8LLrUZpft97RSbi4fgMhYbA.webp"
+    ],
+    "website_url": "https://nusalife.com.co/",
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "WooCommerce development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 23,
+    "created_at": "2026-09-29T16:14:58.449Z",
+    "updated_at": "2026-11-17T16:06:32.516Z"
+  },
+  {
+    "id": 35,
+    "title": "Lauvet",
+    "client": "Lauvet",
+    "impact": "Website for a veterinary influencer",
+    "description": "Website for Lauvet, a veterinary influencer with more than two million followers.",
+    "image_url": "/media/portfolio-images/optimized/Lauvet-YZQ1YcqNoyXCZ6pkFGoGvTrdlDxEim.webp",
+    "category": "Websites",
+    "tags": [
+      "Influencer",
+      "Veterinary"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/lau-vet-2-rLEY0jjrWrMPlmY0JOrlM9Xpl3HGJ7.webp",
+      "/media/portfolio-images/optimized/lauvet-3-g2n2j8wgIZUhcQqfCeyUU7vd5Mwtjv.webp",
+      "/media/portfolio-images/optimized/lauvet-4-t3om33B4NkcPkTHx2YiwoE2pkFFhDk.webp",
+      "/media/portfolio-images/optimized/lauvet-5-BWPDjbn1I3P6uxOdpc5W0GGUjYN4r0.webp",
+      "/media/portfolio-images/optimized/LAUVET-1-rfiQxEEPeMoo3rG6MrYYGydBNdgvLI.webp"
+    ],
+    "website_url": null,
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Web development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 24,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.592Z"
+  },
+  {
+    "id": 30,
+    "title": "Zen Bonsai",
+    "client": "Zen Bonsai",
+    "impact": "Online store for a bonsai shop",
+    "description": "Online store for Zen Bonsai, a bonsai shop, built on Shopify.",
+    "image_url": "/media/portfolio-images/optimized/Nosotros-_-D-BQDUyqLOdt8FIntjckDLYASdGWYPGO.webp",
+    "category": "Online stores",
+    "tags": [
+      "Shopify",
+      "Ecommerce"
+    ],
+    "gallery": [
+      "/media/portfolio-images/optimized/Servicios-Curso-1-XabLJoCif0oJCr8jVftHVV6kvxmVZJ.webp",
+      "/media/portfolio-images/optimized/Nosotros-_-D-_-2-31zO1nMcUnXFea189PN2PvlrskzQfc.webp",
+      "/media/portfolio-images/optimized/Home-Tienda-_-Categorias-yv8dXf4E92pgoLJ889rfheIRXDQpCh.webp",
+      "/media/portfolio-images/optimized/Tienda-pZHRGPc5cIddRPZm0IKv3KY1jT0xzL.webp"
+    ],
+    "website_url": null,
+    "featured": false,
+    "hidden": false,
+    "show_on_asjohan": true,
+    "show_on_energymedia": true,
+    "case_study": {
+      "work": [
+        "Shopify development"
+      ],
+      "year": "",
+      "role": "",
+      "problem": "",
+      "approach": "",
+      "metrics": [],
+      "learnings": "",
+      "testimonial": {
+        "quote": "",
+        "author": "",
+        "role": ""
+      }
+    },
+    "order_index": 26,
+    "created_at": "2025-05-27T01:18:15.805Z",
+    "updated_at": "2026-11-17T16:06:31.257Z"
+  }
+]

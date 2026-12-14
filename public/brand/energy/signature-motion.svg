@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="944" height="248" viewBox="0 0 944 248" role="img" aria-labelledby="em-name">
+  <title id="em-name">Energy Media</title>
+  <defs>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="-6" y1="80" x2="411" y2="152">
+      <stop offset="0%" stop-color="#00FAFE" />
+      <stop offset="16%" stop-color="#63E4F8" />
+      <stop offset="32%" stop-color="#00FAFE" />
+      <stop offset="59%" stop-color="#0086EA" />
+      <stop offset="89%" stop-color="#3379FA" />
+      <stop offset="100%" stop-color="#0086EA" />
+    </linearGradient>
+    <linearGradient id="tide" x1="0" y1="0" x2="1" y2=".16">
+      <stop offset="0%" stop-color="#3379FA" stop-opacity="0" />
+      <stop offset="19%" stop-color="#3379FA" stop-opacity="0.68" />
+      <stop offset="33%" stop-color="#0086EA" stop-opacity="0.84" />
+      <stop offset="48%" stop-color="#00FAFE" stop-opacity="0.92" />
+      <stop offset="61%" stop-color="#63E4F8" stop-opacity="0.65" />
+      <stop offset="73%" stop-color="#0086EA" stop-opacity="0.91" />
+      <stop offset="88%" stop-color="#3379FA" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#3379FA" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glance" x1="0" y1=".38" x2="1" y2=".65">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="37%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="44%" stop-color="#63E4F8" stop-opacity="0.06" />
+      <stop offset="49%" stop-color="#EEF2F6" stop-opacity="0.52" />
+      <stop offset="49.8%" stop-color="#FFFFFF" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#63E4F8" stop-opacity="0.1" />
+      <stop offset="52%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="54%" stop-color="#FFFFFF" stop-opacity="0.33" />
+      <stop offset="54.3%" stop-color="#FFFFFF" stop-opacity="0.05" />
+      <stop offset="62%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2=".21" y2="1">
+      <stop offset="0%" stop-color="#EEF2F6" stop-opacity="0.32" />
+      <stop offset="11%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="53%" stop-color="#080E1C" stop-opacity="0.09" />
+      <stop offset="81%" stop-color="#000638" stop-opacity="0.11" />
+      <stop offset="88%" stop-color="#0086EA" stop-opacity="0.18" />
+      <stop offset="96%" stop-color="#00FAFE" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0086EA" stop-opacity="0.17" />
+    </linearGradient>
+    <linearGradient id="edge" x1=".12" y1="0" x2=".43" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.99" />
+      <stop offset="11%" stop-color="#63E4F8" stop-opacity="0.78" />
+      <stop offset="34%" stop-color="#0086EA" stop-opacity="0.4" />
+      <stop offset="55%" stop-color="#EEF2F6" stop-opacity="0.96" />
+      <stop offset="69%" stop-color="#63E4F8" stop-opacity="0.6" />
+      <stop offset="81%" stop-color="#3379FA" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#00FAFE" stop-opacity="0.92" />
+    </linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2=".16">
+      <stop offset="0%" stop-color="#3379FA" stop-opacity="0.24" />
+      <stop offset="4%" stop-color="#EEF2F6" stop-opacity="0.24" />
+      <stop offset="9%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="83%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="92%" stop-color="#00FAFE" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#000638" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2=".33">
+      <stop offset="0%" stop-color="#3379FA" />
+      <stop offset="20%" stop-color="#0086EA" />
+      <stop offset="47%" stop-color="#000638" />
+      <stop offset="64%" stop-color="#0086EA" />
+      <stop offset="77%" stop-color="#000638" />
+      <stop offset="97%" stop-color="#3379FA" />
+      <stop offset="100%" stop-color="#0086EA" />
+    </linearGradient>
+    <radialGradient id="spill" cx=".5" cy=".55" r=".53">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="25%" stop-color="#00FAFE" stop-opacity="0.66" />
+      <stop offset="60%" stop-color="#63E4F8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#63E4F8" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="caustic" x1="0" y1="1" x2=".55" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.81" />
+      <stop offset="24%" stop-color="#63E4F8" stop-opacity="0.6" />
+      <stop offset="63%" stop-color="#63E4F8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0086EA" stop-opacity="0" />
+    </linearGradient>
+    <filter id="diffuse" color-interpolation-filters="sRGB" x="-15%" y="-20%" width="130%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+    <clipPath id="cut">
+      <rect x="0" y="0" width="172" height="60" rx="17"/>
+      <rect x="0" y="76" width="172" height="60" rx="17"/>
+      <rect x="0" y="152" width="172" height="60" rx="17"/>
+      <rect x="188" y="0" width="60" height="212" rx="17"/>
+      <rect x="264" y="0" width="60" height="212" rx="17"/>
+      <rect x="340" y="0" width="60" height="212" rx="17"/>
+    </clipPath>
+    <g id="bars">
+      <rect x="0" y="0" width="172" height="60" rx="17"/>
+      <rect x="0" y="76" width="172" height="60" rx="17"/>
+      <rect x="0" y="152" width="172" height="60" rx="17"/>
+      <rect x="188" y="0" width="60" height="212" rx="17"/>
+      <rect x="264" y="0" width="60" height="212" rx="17"/>
+      <rect x="340" y="0" width="60" height="212" rx="17"/>
+    </g>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .ripple {animation: tide 9000ms ease-in-out infinite}
+        .shine {animation: pass 9000ms ease-in-out infinite}
+        @keyframes tide {0%,100% {transform:translateX(0)} 52% {transform:translateX(345px)}}
+        @keyframes pass {0%,12% {transform:translateX(-390px)} 66%,100% {transform:translateX(390px)}}
+      }
+    </style>
+  </defs>
+  <g transform="matrix(1 0 -.094 1 35 16)">
+    <use xlink:href="#bars" y="3" fill="url(#base)" stroke="#0086EA" stroke-width="1.5"/>
+    <g clip-path="url(#cut)">
+      <path d="M0 0H400V212H0Z" fill="url(#spectrum)"/>
+      <rect class="ripple" x="-590" y="-38" width="1080" height="298" opacity=".86" fill="url(#tide)"/>
+      <ellipse cx="97" cy="201" rx="164" ry="76" fill="url(#spill)"/>
+      <ellipse cx="332" cy="-7" rx="123" ry="96" fill="url(#spill)" opacity=".82"/>
+      <path d="M-20 80Q198 18 434 64L434 -10H-20Z" fill="url(#caustic)" opacity=".42"/>
+      <path d="M-6 176C98 185 214 154 413 12L413 -10H-6Z" fill="url(#caustic)" opacity=".44"/>
+      <use xlink:href="#bars" fill="url(#lens)"/>
+      <use xlink:href="#bars" fill="url(#wall)"/>
+      <path d="M108 218Q295 212 416 98V144Q300 231 108 218Z" fill="url(#caustic)" opacity=".42"/>
+      <use xlink:href="#bars" fill="none" stroke="url(#edge)" stroke-width="8" opacity=".7" filter="url(#diffuse)"/>
+      <rect class="shine" x="-158" y="-44" width="720" height="316" fill="url(#glance)" opacity=".60"/>
+    </g>
+    <use xlink:href="#bars" fill="none" stroke="url(#edge)" stroke-width="2.2"/>
+    <g fill="none" stroke="url(#edge)" stroke-width="1.1" opacity=".32">
+      <rect x="4" y="4" width="164" height="52" rx="13"/>
+      <rect x="4" y="80" width="164" height="52" rx="13"/>
+      <rect x="4" y="156" width="164" height="52" rx="13"/>
+      <rect x="192" y="4" width="52" height="204" rx="13"/>
+      <rect x="268" y="4" width="52" height="204" rx="13"/>
+      <rect x="344" y="4" width="52" height="204" rx="13"/>
+    </g>
+    <g fill="none" stroke="#00FAFE" stroke-linecap="round" stroke-width="1.6" opacity=".52">
+      <path d="M9 51q5 6 13 6h60"/>
+      <path d="M9 127q5 6 13 6h60"/>
+      <path d="M9 203q5 6 13 6h60"/>
+      <path d="M197 203q5 6 13 6h21"/>
+      <path d="M273 203q5 6 13 6h21"/>
+      <path d="M349 203q5 6 13 6h21"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.8" opacity=".74">
+      <path d="M4 16q1 -12 14 -12h48 M167 46q-1 8 -11 9"/>
+      <path d="M4 92q1 -12 14 -12h48 M167 122q-1 8 -11 9"/>
+      <path d="M4 168q1 -12 14 -12h48 M167 198q-1 8 -11 9"/>
+      <path d="M192 16q1 -12 14 -12h17 M243 198q-1 8 -11 9"/>
+      <path d="M268 16q1 -12 14 -12h17 M319 198q-1 8 -11 9"/>
+      <path d="M344 16q1 -12 14 -12h17 M395 198q-1 8 -11 9"/>
+    </g>
+  </g>
+  <g transform="translate(453 11)" fill-rule="evenodd" fill="#FFFFFF">
+    <path d="M349.3 7.6 C333.6 11 326.3 18 320.6 35.1 C314.6 53.1 312.5 89.1 316.7 102.5 C321.6 118.1 329.2 122.5 351 122.4 C367.3 122.4 374.8 120.6 378.1 116 C380 113.4 385.9 56.7 384.6 53.4 C384.2 52.3 380.9 52 368.1 52 L352 52 351.3 54.8 C351 56.3 350.6 60.4 350.6 64 L350.5 70.5 356.3 70.8 C359.4 71 362 71.4 362 71.8 C361.8 76.6 359 100.2 358.5 101.1 C358 101.8 355.8 102.1 352.3 101.8 C341.4 100.9 338.3 94 339.3 73.1 C341.2 34.3 347.9 25.4 372.4 28.9 C377 29.5 381.4 29.8 382.3 29.4 C384.1 28.7 385.3 21.1 384.8 14 L384.5 9.5 378.5 7.8 C371.2 5.8 357.9 5.7 349.3 7.6 M22.1 9.4 C20.7 11.1 21 8.2 15.5 69.9 C12.1 106.8 11.3 119.6 12.1 120.6 C13.7 122.6 63.8 122.6 66.4 120.7 C67.8 119.7 68.1 117.7 68.3 110 L68.5 100.5 53 100 L37.5 99.5 37.7 91.5 C37.8 87.1 38.2 81.6 38.5 79.3 L39.1 75 52.9 75 C70.1 75 69.9 75.1 70.9 64.1 C71.9 52.8 72.2 53 54.8 53 L40.8 53 41.4 46.3 C41.8 42.5 42.3 37.4 42.6 34.8 L43.2 30 58 30 C69.5 30 73.2 29.7 74.3 28.6 C76.2 26.7 77.5 11.3 75.9 9.4 C74.2 7.3 23.8 7.3 22.1 9.4 M90.8 9.3 C89.2 10.5 79.4 110.4 80.2 118.2 L80.5 121.5 89 121.8 C99 122.1 101.7 121.6 102.4 119.2 C102.7 118.3 103.8 107.2 105 94.5 C107.4 66.5 107.9 62.5 108.9 63.6 C109.3 64.1 111.5 70.8 113.9 78.5 C121.7 104.7 126.8 119.4 128.6 120.7 C131 122.4 146 122.4 148.3 120.8 C149.6 119.7 150.4 113.2 153 84.5 C154.7 65.3 156.9 40.8 157.9 30.3 C158.8 19.3 159.2 10.4 158.7 9.5 C158.1 8.3 155.8 8 148.5 8 C138.7 8 136 9 136 12.8 C136 15.7 132.1 58.2 131.4 63 C130.6 68.6 131.1 70 120.9 37.5 C116.4 23.2 112.1 10.7 111.2 9.8 C109.3 7.6 93.4 7.2 90.8 9.3 M175.1 8.9 C173.4 10 173.7 7.1 167.9 72.3 C164.7 109.4 164.1 119.4 165 120.5 C166.8 122.7 217.1 122.7 219.3 120.6 C220.8 119 222.7 102.9 221.5 101 C221.1 100.4 215.1 100 205.6 100 C197.2 100 190.1 99.8 189.9 99.6 C189.7 99.3 189.9 93.8 190.5 87.3 L191.5 75.5 206.3 75 C223.4 74.4 222.5 75 223.5 63.8 C224.5 52.8 224.8 53 207.8 53 L193.8 53 194.5 42.3 C194.9 36.3 195.4 31.2 195.7 30.8 C195.9 30.3 202.8 30 210.9 30 C222.9 30 226 29.7 227 28.5 C228.8 26.4 230.2 11 228.8 9.3 C227.5 7.7 177.5 7.4 175.1 8.9 M243.1 9.3 C241.8 10.9 241.3 15.7 236.1 75 C233.3 106.5 232.4 119.8 233.2 120.7 C234.8 122.7 253.4 122.5 255 120.5 C255.8 119.6 256.9 112.6 257.7 103.7 C259.3 86.2 259.3 86 261.8 86 C263.2 86 264.7 89.4 269.4 103 C273.2 114.1 275.9 120.4 277.1 121 C280.2 122.7 297.6 122.2 299 120.5 C300.1 119.2 299.1 115.8 293.6 100.8 C286.2 80.9 286.3 82.5 292.9 78.8 C301.8 73.9 306.5 60.6 306.5 40.5 C306.5 19.4 302.2 12.8 286.5 9.5 C277 7.5 244.8 7.4 243.1 9.3 M395.1 9.9 C394.3 11.3 396.3 19.5 403.7 45.1 L413.3 78.5 411.6 98.8 C409.4 123.4 408.9 122 421.4 122 C434.4 122 433.6 123.2 435.7 99.5 L437.4 79.5 453.2 45.7 C469.7 10.4 470 9.6 467.4 8.6 C463.6 7.1 447.3 8 445.2 9.8 C443.2 11.5 433.7 35.8 430.5 47.5 C428.2 55.7 427.4 56.1 426.6 49.3 C424.9 34.9 419.8 10.5 418.3 9.3 C415.4 7 396.3 7.6 395.1 9.9 M263.1 43.8 C262.5 51.3 261.7 59.2 261.4 61.3 L260.8 65 267.3 65 C275.4 65 279.2 62.4 280.9 55.6 C282.1 50.8 282.4 37.2 281.4 34.5 C280.4 31.9 275.5 30 269.7 30 L264.3 30 263.1 43.8"/>
+    <path d="M160.6 133.8 C160.3 134.3 159.5 140.8 158.9 148.3 C158.2 155.9 157.3 162 156.8 162 C156.4 162 156 161.4 156 160.6 C156 159.8 154.6 158 153 156.6 C144.7 149.6 132.4 154.1 127.4 165.9 C123.4 175.2 121.6 198.4 124.1 207.5 C127.4 219.3 141.8 222.6 149.9 213.5 L153 209.9 153 214 C153 217.9 153.1 218.1 155.8 217.8 L158.5 217.5 162.2 178 C166.7 129.3 166.6 133 163.6 133 C162.2 133 160.9 133.4 160.6 133.8 M179.7 134.6 C179.3 135 179 137.5 179 140.2 C179 144.9 179.1 145 182 145 C184.8 145 185 144.7 185.2 141 C185.2 138.8 185.3 136.4 185.4 135.8 C185.5 134.4 180.9 133.5 179.7 134.6 M23.2 154.6 C21.4 155.5 19.1 157.3 18.1 158.6 C15.6 161.8 14.8 161.6 15.2 157.8 C15.5 154.9 15.2 154.5 12.9 154.2 C10.4 153.9 10.2 154.2 9.6 158.7 C9.1 163 5.4 205.1 4.7 214 C4.5 217.1 4.8 217.5 7.3 217.8 C8.8 218 10 217.8 10 217.3 C10.1 209.7 14.4 172.4 15.6 169.3 C19 160 29.3 155.7 33.9 161.6 C36.8 165.2 36.6 171.6 32.5 212.3 L31.9 218 35 218 C36.7 218 38 217.5 38 216.8 C38 211.3 42.3 171.9 43 169.5 C46.2 160.2 57.2 155.6 61.9 161.6 C64.5 164.9 64.5 167.6 62 194.5 C60.9 206.1 60 216.1 60 216.8 C60 218.1 64.6 218.5 65.4 217.2 C66.5 215.4 70.3 167.3 69.6 163.8 C67.4 152 53.9 149.5 44.8 159.2 C42.4 161.6 41 162.5 41 161.6 C41 155.5 30 151.2 23.2 154.6 M93 155.2 C84.4 159.6 80.2 170.3 79.3 189.5 C78.6 204.1 79.7 209 84.9 214.1 C89.9 219.1 98 220.2 108.3 217.4 C109.3 217.1 110 215.9 110 214.3 C110 211.9 109.8 211.8 106.8 212.5 C91.2 215.8 85.1 211.1 85 195.8 L85 189.1 99.8 188.8 L114.5 188.5 114.5 176 C114.5 166 114.1 162.9 112.7 160.3 C109 153.4 100.7 151.2 93 155.2 M204.1 154 C199 155.1 197 156.5 197 159.2 C197 160.9 197.5 161.1 199.8 160.6 C217.1 156.5 222.9 159.7 221.5 172.8 L220.8 179 217.1 179 C212 179 202.3 181.7 198.3 184.1 C189.1 189.8 187 209.3 194.8 216.3 C199.6 220.6 209.9 219.2 214.9 213.5 L218 209.9 218 214 C218 217.6 218.2 218 220.5 218 C221.9 218 223 217.9 223.1 217.8 C223.1 217.6 224.2 205.9 225.5 191.8 C228.1 163.3 227.8 159.5 222.9 155.8 C219.8 153.5 210.7 152.6 204.1 154 M178 154.2 C178 154.4 176.7 168.4 175.1 185.5 C173.5 202.6 172.4 216.8 172.7 217.3 C172.9 217.7 174.2 218 175.5 218 C177.5 218 178 217.4 178.4 213.8 C178.9 210 182.7 166.8 183.3 158 C183.5 154.9 183.2 154.5 180.8 154.2 C179.2 154 178 154 178 154.2 M93.6 161.1 C90 164 88.1 167.9 86.5 176.1 C84.9 184.6 84.3 184.2 98.1 183.8 L108.5 183.5 108.8 176.5 C109.2 167.5 108.4 163.5 105.8 161 C102.9 158.3 97.1 158.4 93.6 161.1 M137.6 161.1 C133.9 164 132.1 167.9 130.4 176.7 C128.8 185.5 128.5 201.7 130.1 205.7 C134 216.1 145.6 215.6 151.1 204.7 C155.2 196.7 157.3 177.1 154.9 168.6 C152.5 159.9 143.9 156.2 137.6 161.1 M210.3 185 C201.4 186.8 197.9 190 196.1 198.2 C194 207.6 197.1 213 204.7 213 C213.7 213 220 203.1 220 189 C220 183.4 219.6 183.2 210.3 185" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+</svg>

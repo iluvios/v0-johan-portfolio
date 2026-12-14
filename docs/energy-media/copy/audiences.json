@@ -1,0 +1,110 @@
+{
+  "siteTrack": {
+    "en": {
+      "title": "What if you’re building my site?",
+      "body": "First we agree on pages, content and a launch date. We design, build and test the mobile site, forms and tracking before launch. Updates continue afterward.",
+      "note": "These examples assume a working site."
+    },
+    "es": {
+      "title": "¿Y si van a crear mi sitio?",
+      "body": "Acordamos las páginas, el contenido y la fecha de lanzamiento. Diseñamos y construimos el sitio. Antes de publicarlo, probamos la versión móvil, los formularios y la medición. Después seguimos actualizándolo.",
+      "note": "Estos ejemplos suponen que ya tienes sitio."
+    }
+  },
+  "segments": [
+    {
+      "id": "services",
+      "en": {
+        "short": "Services",
+        "sample": "An installer has time for more estimates.",
+        "weeks": [
+          [
+            "Choose a service",
+            "Confirm the area you cover and when you can visit."
+          ],
+          [
+            "Open up the calendar",
+            "Update the quote form, test the notification and run the search ads."
+          ],
+          [
+            "Show the work",
+            "Turn your footage into a short post. Email a reminder to people expecting one."
+          ],
+          [
+            "Check bookings",
+            "Match requests with visits booked. Pick next month’s service."
+          ]
+        ]
+      },
+      "es": {
+        "short": "Servicios",
+        "sample": "Un instalador tiene espacio para más visitas.",
+        "weeks": [
+          [
+            "Elegir un servicio",
+            "Confirmamos qué zonas cubres y cuándo puedes ir."
+          ],
+          [
+            "Abrir la agenda",
+            "Ajustamos el formulario, probamos el aviso y activamos los anuncios en buscadores."
+          ],
+          [
+            "Mostrar el trabajo",
+            "Editamos un video corto para redes y enviamos un recordatorio a quienes lo esperan."
+          ],
+          [
+            "Revisar las citas",
+            "Comparamos solicitudes y visitas agendadas. Elegimos qué promocionar el próximo mes."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "store",
+      "en": {
+        "short": "Stores",
+        "sample": "A parts store wants fewer questions about fit.",
+        "weeks": [
+          [
+            "Choose the parts",
+            "Check stock and collect the questions shoppers keep asking."
+          ],
+          [
+            "Help buyers choose",
+            "Publish a fit guide. Run ads that take shoppers straight to it."
+          ],
+          [
+            "Compare two models",
+            "Edit your demo for social media and email the comparison to subscribers."
+          ],
+          [
+            "Review orders",
+            "Count online and assisted orders once. Pick the next product to feature."
+          ]
+        ]
+      },
+      "es": {
+        "short": "Tiendas",
+        "sample": "Una tienda quiere aclarar qué repuesto le sirve a cada carro.",
+        "weeks": [
+          [
+            "Elegir los repuestos",
+            "Revisamos existencias y dudas frecuentes."
+          ],
+          [
+            "Facilitar la elección",
+            "Publicamos la guía y dirigimos los anuncios a esa página."
+          ],
+          [
+            "Comparar dos modelos",
+            "Editamos tu demostración para redes y enviamos la comparación por correo a tus suscriptores."
+          ],
+          [
+            "Revisar los pedidos",
+            "Contamos las ventas en línea y por asesor sin duplicarlas. Elegimos el próximo producto."
+          ]
+        ]
+      }
+    }
+  ]
+}

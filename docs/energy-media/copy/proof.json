@@ -1,0 +1,88 @@
+{
+  "version": "EM-P2",
+  "featured": 41,
+  "projects": [
+    {
+      "id": 41,
+      "cover": "/media/portfolio-images/optimized/tecnoprotejidos-hero-1-ZuwF95Vi8cCoS9l2B2NAgq47h3FPa9.webp",
+      "reports": [
+        "/media/portfolio-images/optimized/redepesca-google-ads-2021-summary-HUyiVL0doFZt9aq2BCSdUjZsmrQoGM.webp",
+        "/media/portfolio-images/optimized/redepesca-google-ads-2021-keywords-yWZ3yjBYXkx7TYEYKlKFr1Dru6jfoj.webp"
+      ],
+      "brand": "Tecnoprotejidos · Redepesca",
+      "date": "2021",
+      "unit": "WhatsApp conversations started",
+      "count": 676,
+      "en": {
+        "title": "What would a cat owner type into Google?",
+        "bridge": "Tecnoprotejidos makes ropes and nets. Someone worried about their cat might search for a way to secure a balcony.",
+        "body": "We grouped Redepesca’s products by use and linked searches like “malla para gatos” (cat safety net) to a page with a WhatsApp button.",
+        "result": "676 WhatsApp chat starts across all the company’s Google Ads campaigns in 2021.",
+        "limit": "The total includes other products. The report doesn’t show how many chats led to sales.",
+        "alt": "The original Tecnoprotejidos homepage shows net production and a button to request a quote."
+      },
+      "es": {
+        "title": "¿Qué buscarías en Google para proteger a tu gato?",
+        "bridge": "Tecnoprotejidos fabrica cuerdas y mallas. Quien tiene un gato busca cómo proteger el balcón.",
+        "body": "Organizamos el sitio de Redepesca por usos. Para búsquedas como «malla para gatos», los anuncios llevaban a una página con un botón de WhatsApp.",
+        "result": "676 conversaciones iniciadas por WhatsApp entre todas las campañas de Google Ads de la empresa en 2021.",
+        "limit": "El total incluye otros productos. El informe no indica cuántas conversaciones terminaron en venta.",
+        "alt": "La portada original de Tecnoprotejidos muestra cómo se fabrican las mallas y un botón para cotizar."
+      }
+    },
+    {
+      "id": 37,
+      "cover": "/media/portfolio-images/optimized/Lupines.org_-r7w4jyAF9obaBcvak8q90ErYYPeOm2.webp",
+      "reports": [
+        "/media/portfolio-images/optimized/lupines-google-ad-grants-2019-2022-c3pVAMg2VZicIPH9Pn8WALMwAUyHi5.webp"
+      ],
+      "brand": "Fundación Lupines",
+      "date": "2019-10-22 / 2022-08-02",
+      "unit": "Google Ads clicks (rounded)",
+      "count": 69400,
+      "en": {
+        "title": "A grant still needs someone to run it.",
+        "bridge": "The foundation needed a website and a way to bring people to it on a limited budget.",
+        "body": "We helped Fundación Lupines qualify for Google Ad Grants, built its website and managed the donated search campaigns.",
+        "result": "Google Ads reported about 69,400 clicks from October 2019 to August 2022.",
+        "limit": "The report measures clicks. It does not establish how many people donated.",
+        "alt": "Original Fundación Lupines site."
+      },
+      "es": {
+        "title": "Conseguir la donación era el primer paso.",
+        "bridge": "La fundación necesitaba un sitio y una manera de atraer visitantes con poco presupuesto.",
+        "body": "Ayudamos a Fundación Lupines a conseguir Google Ad Grants, creamos su sitio y gestionamos las campañas de búsqueda con el presupuesto donado.",
+        "result": "Google Ads registró cerca de 69.400 clics entre octubre de 2019 y agosto de 2022.",
+        "limit": "El informe mide clics. No indica cuántas personas donaron.",
+        "alt": "Sitio original de Fundación Lupines."
+      }
+    },
+    {
+      "id": 31,
+      "cover": "/media/portfolio-images/optimized/triada-1-klCCR8xaXrDHVJQF5CXPPfvslrpFVB.webp",
+      "reports": [
+        "/media/portfolio-images/optimized/triada-ga4-traffic-2021-2022-MBO6qBaPLDWAPmzec3DcMl6hYQDQiY.webp"
+      ],
+      "brand": "Triada Academy",
+      "date": "2021-11-01 / 2022-03-02",
+      "unit": "GA4 sessions",
+      "count": 38276,
+      "en": {
+        "title": "The teachers had an audience. They needed a classroom.",
+        "bridge": "The owners brought the community and the teachers.",
+        "body": "We designed the brand, edited the videos and built a place for courses, live classes and discussion.",
+        "result": "Analytics recorded 38,276 sessions from November 1, 2021 to March 2, 2022.",
+        "limit": "A person can start several sessions. The report does not count active students or sales.",
+        "alt": "Original Triada Academy design."
+      },
+      "es": {
+        "title": "Ya tenían la comunidad. Faltaba el salón de clase.",
+        "bridge": "Los fundadores reunieron a los docentes y a la comunidad.",
+        "body": "Diseñamos la marca, editamos los videos y creamos la plataforma para los cursos, las clases en vivo y el foro.",
+        "result": "Analytics registró 38.276 sesiones entre el 1 de noviembre de 2021 y el 2 de marzo de 2022.",
+        "limit": "Una persona puede iniciar varias sesiones. El informe no mide alumnos activos ni ventas.",
+        "alt": "Diseño original de Triada Academy."
+      }
+    }
+  ]
+}

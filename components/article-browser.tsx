@@ -44,7 +44,7 @@ export default function ArticleBrowser() {
             onChange={setSearch}
           />
           <p role="status" className="text-sm text-muted-foreground">
-            {isLoading ? copy.loading : `${filtered.length} ${copy.results}`}
+            {isLoading ? copy.loading : `${filtered.length} ${filtered.length === 1 ? copy.result : copy.results}`}
           </p>
         </div>
       </div>

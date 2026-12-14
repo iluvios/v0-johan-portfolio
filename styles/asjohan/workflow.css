@@ -1,0 +1,65 @@
+/* Project pages only. Walk through the actual setup for a single project. */
+.asj-workflow { padding-block: 2.5rem; border-top: 1px solid var(--rule); }
+.asj-workflow h2 { font-size: clamp(2.1rem, 4vw, 3rem); }
+.asj-workflow-intro { margin-bottom: clamp(1.8rem, 3.7vw, 3.5rem); }
+.asj-node-copy small { font: 600 .72em var(--mono); }
+
+.asj-process ol {
+  display: grid;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 2.5rem;
+}
+.asj-process li { position: relative; }
+.asj-process li > svg { position: absolute; top: calc(50% - .66rem); right: -1.95rem; color: var(--cobalt); }
+.asj-process li button {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+  gap: .9rem;
+  padding: 1.12rem var(--s-4);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  text-align: left;
+  transition: box-shadow var(--quick), background-color var(--quick), color var(--quick);
+}
+.asj-process li button[aria-pressed=true] {
+  background: var(--cobalt);
+  color: white;
+  border-color: var(--cobalt);
+  box-shadow: 4px 4px var(--ink);
+}
+.asj-process li button:hover { box-shadow: 4px 4px var(--ink); }
+body:has([data-brand="asj"]) .asj-process li button:focus-visible { outline-color: var(--ink); }
+.asj-node { display: grid; place-items: center; flex: 0 0 auto; }
+.asj-node-copy { font-size: clamp(1rem, 1.4vw, 1.27rem); letter-spacing: -.035em; line-height: 1.12; font-weight: 670; }
+.asj-node-copy small { display: block; margin-bottom: var(--s-1); color: inherit; font-size: .72rem; }
+.asj-process-copy {
+  padding-block: clamp(2rem, 3.5vw, 3.5rem);
+  display: grid;
+  grid-template-columns: 24% minmax(0, 1fr) auto;
+  gap: var(--s-4) 3%;
+  align-items: start;
+}
+.asj-process-copy h3 { font-size: clamp(1.5rem, 2.8vw, 2.45rem); line-height: 1.05; }
+.asj-process-copy p { max-width: 39em; line-height: 1.52; font-size: var(--lead-size); letter-spacing: -.018em; }
+.asj-process-copy .asj-link { font-size: 1rem; }
+.asj-process-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-1) var(--s-6); padding-top: var(--s-4); border-top: 1px solid var(--rule); }
+
+@media (max-width: 1023px) {
+  .asj-process ol { gap: 1.75rem; }
+  .asj-process li button { gap: var(--s-2); padding-inline: .66rem; }
+  .asj-process li > svg { right: -1.49rem; }
+  .asj-process-copy { grid-template-columns: minmax(0, 29%) minmax(0, 1fr); }
+  .asj-process-copy .asj-link { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 760px) {
+  .asj-heading-row { margin-bottom: var(--s-4); gap: .45rem; }
+  .asj-process ol { grid-template-columns: 1fr 1fr; gap: .65rem; }
+  .asj-process li button { padding: .77rem .6rem; }
+  .asj-process li > svg, .asj-node { display: none; }
+  .asj-process-copy { display: block; padding-block: 1.65rem; }
+  .asj-process-copy p { margin-top: .8rem; }
+  .asj-process-copy .asj-link { margin-top: .65rem; }
+}

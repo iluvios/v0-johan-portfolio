@@ -1,0 +1,667 @@
+[
+  {
+    "slug": "event-venues",
+    "en": {
+      "name": "Event venues",
+      "metaTitle": "Marketing for wedding and event venues",
+      "title": "Turn “Is that date free?” into a booking.",
+      "body": "While you’re hosting tonight’s event, someone is comparing venues for the next one. Give them a reason to come see yours.",
+      "example": "Do you have a Saturday in June for 90 guests?",
+      "reply": "Is this for a wedding or a private party? Our coordinator can check dates and send the right package.",
+      "approach": "Give them a clear path to a tour.",
+      "steps": [
+        [
+          "Show the space set for their event.",
+          "We pair wedding ads with wedding galleries, guest capacity and starting prices. Corporate events get their own page."
+        ],
+        [
+          "Answer the first question tonight.",
+          "Your AI assistant asks about dates and guest count 24/7. Your coordinator confirms availability and offers a tour."
+        ],
+        [
+          "Keep the date in play.",
+          "We follow up after the tour and check which campaigns led to the deposits you record."
+        ]
+      ],
+      "goal": "Which ads brought in deposits?",
+      "intro": "I run an event venue.",
+      "month": {
+        "example": "Fill open dates for fall weddings.",
+        "weeks": [
+          [
+            "Pick open dates",
+            "Confirm capacity, packages and Saturdays you’d like to fill."
+          ],
+          [
+            "Launch the tour page",
+            "Pair a venue walkthrough with a date and guest count form."
+          ],
+          [
+            "Invite couples back",
+            "Send the package after each tour and offer a second visit."
+          ],
+          [
+            "Review deposits",
+            "Compare packages requested, tours held and deposits received by campaign."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Espacios para eventos",
+      "metaTitle": "Marketing para salones y espacios para eventos",
+      "title": "De «¿está libre el salón?» a «¿cómo reservo?»",
+      "body": "Mientras atiendes el evento de hoy, otra pareja compara opciones para su boda. Dale una razón para ir a conocer tu espacio.",
+      "example": "¿Tienen algún sábado de junio para 90 personas?",
+      "reply": "¿Es una boda o una fiesta privada? Así el equipo puede revisar fechas y enviarte el paquete adecuado.",
+      "approach": "Invita a la pareja a conocer el lugar.",
+      "steps": [
+        [
+          "Muéstrales cómo se vería su evento.",
+          "Los anuncios para bodas llevan a una galería con montajes, capacidad y precios. Los eventos de empresa tienen su propia página."
+        ],
+        [
+          "Contesta esa misma noche.",
+          "La IA pregunta por la fecha y el número de invitados a cualquier hora. Tu equipo confirma disponibilidad y propone una visita."
+        ],
+        [
+          "Retoma la conversación.",
+          "Después de la visita, enviamos un recordatorio y revisamos de qué campañas vienen los anticipos que recibes."
+        ]
+      ],
+      "goal": "¿Qué anuncios generaron reservas con anticipo?",
+      "intro": "Tengo un espacio para eventos.",
+      "month": {
+        "example": "Reservar los sábados que quedan libres.",
+        "weeks": [
+          [
+            "Revisar fechas",
+            "Confirmamos contigo capacidad, paquetes y sábados disponibles."
+          ],
+          [
+            "Abrir las visitas",
+            "Publicamos el recorrido en video y un formulario para indicar fecha y número de invitados."
+          ],
+          [
+            "Invitar de nuevo",
+            "Enviamos el paquete a cada pareja que visitó el lugar y ofrecemos una segunda visita."
+          ],
+          [
+            "Revisar anticipos",
+            "Comparamos solicitudes, visitas y anticipos por campaña."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "home-services",
+    "en": {
+      "name": "Home services",
+      "metaTitle": "Marketing for HVAC, roofing and home services",
+      "title": "Book the next job while you finish this one.",
+      "body": "You’re finishing an install. A homeowner just clicked your ad. If nobody answers, the next contractor is one tap away.",
+      "example": "Our AC is out. Do you cover my ZIP code?",
+      "reply": "What’s your ZIP code? I can check our service area and ask the scheduling team to call you.",
+      "approach": "Make it easy to get on your schedule.",
+      "steps": [
+        [
+          "Reach homes you can serve.",
+          "We build local ads and pages around your service area and the jobs you want, from AC repairs to full roof replacements."
+        ],
+        [
+          "Answer while you’re busy.",
+          "AI checks the service area 24/7 and collects the job type and preferred time. Your dispatcher confirms the visit."
+        ],
+        [
+          "Follow up on open estimates.",
+          "We send a reminder and connect completed jobs to the ads that brought them in."
+        ]
+      ],
+      "goal": "Which ads led to paid jobs?",
+      "intro": "I run a home services business.",
+      "month": {
+        "example": "Book more AC service visits in two neighborhoods.",
+        "weeks": [
+          [
+            "Choose the routes",
+            "Confirm ZIP codes and open service slots with your dispatcher."
+          ],
+          [
+            "Launch local search ads",
+            "Test an AC service page and send a trial request through to dispatch."
+          ],
+          [
+            "Check open estimates",
+            "Send approved reminders and share a short maintenance video from your team."
+          ],
+          [
+            "Compare paid jobs",
+            "Check job revenue by area before increasing the ad budget."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Servicios para el hogar",
+      "metaTitle": "Marketing para instalación, mantenimiento y reparaciones a domicilio",
+      "title": "Agenda el próximo trabajo mientras terminas este.",
+      "body": "Estás en plena instalación y alguien llega por tu anuncio. Si nadie responde, en segundos puede llamar a otro técnico.",
+      "example": "Se dañó el aire. ¿Atienden en mi zona?",
+      "reply": "¿En qué barrio estás? Reviso la cobertura y le pido al equipo que te llame para coordinar la visita.",
+      "approach": "Haz que sea fácil pedir una visita.",
+      "steps": [
+        [
+          "Anúnciate donde sí atiendes.",
+          "Creamos campañas y páginas por zona y tipo de trabajo, desde reparar un aire acondicionado hasta cambiar un techo."
+        ],
+        [
+          "Recibe solicitudes mientras trabajas.",
+          "La IA verifica la cobertura y pide los datos del servicio las 24 horas. Tu equipo confirma la visita."
+        ],
+        [
+          "Retoma las cotizaciones pendientes.",
+          "Enviamos un recordatorio y vinculamos los trabajos realizados con los anuncios que los generaron."
+        ]
+      ],
+      "goal": "¿Qué anuncios terminaron en trabajos pagados?",
+      "intro": "Ofrezco servicios para el hogar.",
+      "month": {
+        "example": "Agendar mantenimientos de aire en dos barrios.",
+        "weeks": [
+          [
+            "Definir la zona",
+            "Confirmamos barrios y horarios con quien organiza las rutas."
+          ],
+          [
+            "Activar anuncios locales",
+            "Probamos la página del servicio y verificamos que las solicitudes le lleguen al equipo."
+          ],
+          [
+            "Revisar cotizaciones",
+            "Enviamos recordatorios y publicamos un video breve de tu equipo en una visita."
+          ],
+          [
+            "Comparar trabajos",
+            "Revisamos ingresos por barrio antes de aumentar la inversión."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "custom-building",
+    "en": {
+      "name": "Building & remodeling",
+      "metaTitle": "Marketing for custom builders and remodelers",
+      "title": "Attract the projects you want to build.",
+      "body": "An hour on a site visit is an expensive way to find out the budget was never a fit. Start that conversation on your website.",
+      "example": "Could you build an oak kitchen like this one?",
+      "reply": "What town is the project in, and what budget range do you have in mind? I’ll pass that to our estimator.",
+      "approach": "Find the right fit before the site visit.",
+      "steps": [
+        [
+          "Show what the budget buys.",
+          "We turn your own builds into ads and project pages with materials, price ranges and timelines you approve."
+        ],
+        [
+          "Know the scope before you drive.",
+          "Your AI assistant asks for location, scope and budget, even after hours. Your estimator chooses which visits to book."
+        ],
+        [
+          "Stay in touch until they decide.",
+          "We follow up on proposals and trace signed contracts back to the projects buyers saw first."
+        ]
+      ],
+      "goal": "Which photos helped win a contract?",
+      "intro": "I work in construction and remodeling.",
+      "month": {
+        "example": "Find homeowners planning a full kitchen remodel.",
+        "weeks": [
+          [
+            "Choose a project",
+            "Pick a finished kitchen and confirm the materials, scope and budget range."
+          ],
+          [
+            "Publish the walkthrough",
+            "Run local ads to a gallery with a project inquiry form."
+          ],
+          [
+            "Review requests",
+            "Check which requests fit your budget range. Follow up on proposals."
+          ],
+          [
+            "Review bids",
+            "Compare site visits, bids and signed work. Keep longer projects open."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Construcción y remodelación",
+      "metaTitle": "Marketing para constructoras y empresas de remodelación",
+      "title": "Atrae los proyectos que te interesa construir.",
+      "body": "Ir hasta la obra para descubrir que el presupuesto no alcanza sale caro. Inicia esa conversación desde tu página.",
+      "example": "¿Me pueden hacer una cocina como esta en roble?",
+      "reply": "¿En qué ciudad sería la obra y qué presupuesto tienes en mente? Le paso los datos a nuestro equipo para cotizar.",
+      "approach": "Antes de la visita, averigua si el proyecto encaja.",
+      "steps": [
+        [
+          "Muestra qué incluye el presupuesto.",
+          "Con fotos de tus obras hacemos anuncios y páginas con materiales, rangos de precio y plazos que tú apruebas."
+        ],
+        [
+          "Conoce la obra antes de salir.",
+          "La IA pregunta por la zona, el alcance y el presupuesto, incluso fuera de horario. Tú decides qué visitas agendar."
+        ],
+        [
+          "Acompaña la decisión.",
+          "Hacemos seguimiento a las propuestas y revisamos qué obras vieron primero los clientes que firmaron contrato."
+        ]
+      ],
+      "goal": "¿Qué obras de tu portafolio te trajeron nuevos contratos?",
+      "intro": "Trabajo en construcción y remodelación.",
+      "month": {
+        "example": "Atraer proyectos de remodelación de cocinas.",
+        "weeks": [
+          [
+            "Elegir una obra",
+            "Definimos materiales, alcance y rango de precios de una cocina terminada."
+          ],
+          [
+            "Publicar el recorrido",
+            "Los anuncios locales llevan a una galería donde se puede pedir una cotización."
+          ],
+          [
+            "Revisar solicitudes",
+            "Verificamos cuáles tienen presupuesto y retomamos las propuestas pendientes."
+          ],
+          [
+            "Ver avances",
+            "Revisamos visitas, propuestas y contratos. Seguimos pendientes de las obras que toman más tiempo."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "specialty-auto",
+    "en": {
+      "name": "Specialty auto shops",
+      "metaTitle": "Marketing for specialty auto, detailing and wrap shops",
+      "title": "Get more bookings from your shop photos.",
+      "body": "A driver sees your work on Instagram, asks for a price and goes quiet. Show them what’s covered and how to book.",
+      "example": "How much to protect the front of my 911?",
+      "reply": "What model year is it? Are you thinking bumper only or the whole front end? I’ll send the details to the shop.",
+      "approach": "From a saved photo to a booked install.",
+      "steps": [
+        [
+          "Show the work up close.",
+          "We use your footage to show the finish, explain coverage and send drivers to the right service page."
+        ],
+        [
+          "Get the vehicle details right.",
+          "AI asks for year, make, model and service 24/7. Your team checks the details and prices the job."
+        ],
+        [
+          "Bring the estimate back up.",
+          "An automatic follow-up offers a call. We match approved estimates and paid invoices to their campaigns."
+        ]
+      ],
+      "goal": "Which videos led to paid work?",
+      "intro": "I run a specialty auto shop.",
+      "month": {
+        "example": "Book paint protection installs.",
+        "weeks": [
+          [
+            "Choose the package",
+            "Confirm which panels are included, starting prices and open shop dates."
+          ],
+          [
+            "Show the finish",
+            "Edit your close-up footage into ads and link to a coverage guide."
+          ],
+          [
+            "Follow up on quotes",
+            "Check vehicle details and offer a call to drivers comparing packages."
+          ],
+          [
+            "Count paid installs",
+            "Compare the videos by booked installs and paid invoices."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Talleres especializados",
+      "metaTitle": "Marketing para talleres, detailing y personalización de autos",
+      "title": "Que tus fotos traigan más autos al taller.",
+      "body": "Un cliente ve tu trabajo en Instagram, pregunta por el precio y desaparece. Muéstrale qué incluye cada paquete y cómo agendar.",
+      "example": "¿Cuánto cuesta proteger el frente de mi 911?",
+      "reply": "¿De qué año es? ¿Quieres proteger solo el parachoques o todo el frente? Le paso los datos al taller.",
+      "approach": "De la foto guardada a la cita en el taller.",
+      "steps": [
+        [
+          "Muestra el acabado en detalle.",
+          "Con tus videos mostramos cómo queda cada trabajo, explicamos qué incluye y llevamos al cliente a la página del servicio."
+        ],
+        [
+          "Pide los datos del auto.",
+          "La IA pregunta por año, marca, modelo y servicio a cualquier hora. Tu equipo revisa los detalles y cotiza."
+        ],
+        [
+          "Retoma la cotización.",
+          "Un mensaje automático ofrece una llamada. Vinculamos las cotizaciones aprobadas y las facturas pagadas con sus campañas."
+        ]
+      ],
+      "goal": "¿Qué videos se convirtieron en trabajos pagados?",
+      "intro": "Tengo un taller especializado.",
+      "month": {
+        "example": "Agendar instalaciones de película protectora.",
+        "weeks": [
+          [
+            "Definir el paquete",
+            "Confirmamos las piezas incluidas, el precio inicial y los cupos del taller."
+          ],
+          [
+            "Mostrar el acabado",
+            "Editamos tus videos de detalle y enlazamos los anuncios con una guía de cobertura."
+          ],
+          [
+            "Retomar cotizaciones",
+            "Revisamos los datos de cada auto y ofrecemos una llamada a quienes comparan paquetes."
+          ],
+          [
+            "Revisar pagos",
+            "Comparamos las citas y las facturas pagadas que generó cada video."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "real-estate",
+    "en": {
+      "name": "Real estate",
+      "metaTitle": "Marketing for real estate agents and property managers",
+      "title": "Get more showings from each listing.",
+      "body": "When you’re showing one property, the next buyer is asking about another. Help them schedule a visit before they move on.",
+      "example": "Can I see the two-bedroom on Saturday?",
+      "reply": "Would morning or afternoon work better? I’ll send the listing and your preference to the agent to confirm.",
+      "approach": "Make it easy to request a tour.",
+      "steps": [
+        [
+          "Take them to the exact listing.",
+          "We link each ad to its property page with current photos, price and a clear way to request a tour."
+        ],
+        [
+          "Answer while you’re out.",
+          "AI takes a preferred time 24/7 and sends your agent the listing and request together. The agent confirms availability."
+        ],
+        [
+          "Follow up after the showing.",
+          "We send reminders and connect ads to tours, signed leases and closings you record."
+        ]
+      ],
+      "goal": "Which listings led to a lease or a sale?",
+      "intro": "I work in real estate.",
+      "month": {
+        "example": "Fill the tour calendar for a new listing.",
+        "weeks": [
+          [
+            "Prepare the listing",
+            "Check the photos, price, tour dates and agent contact."
+          ],
+          [
+            "Start the campaign",
+            "Send ad visitors to the listing and verify that each agent sees the right request."
+          ],
+          [
+            "Confirm showings",
+            "Send reminders and offer another time to people who need to reschedule."
+          ],
+          [
+            "Review the property",
+            "Match tour requests to completed visits, offers and any recorded closings."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Inmobiliarias",
+      "metaTitle": "Marketing para inmobiliarias y administradores de propiedades",
+      "title": "Consigue más visitas a tus inmuebles.",
+      "body": "Mientras muestras un apartamento, alguien pregunta por otro. Ayúdale a agendar una visita antes de que siga buscando.",
+      "example": "¿Puedo ver el apartamento de dos habitaciones el sábado?",
+      "reply": "¿Te sirve más por la mañana o por la tarde? Le paso el dato al asesor para que te confirme.",
+      "approach": "Que agendar una visita sea fácil.",
+      "steps": [
+        [
+          "Llévalo al inmueble que vio.",
+          "Cada anuncio abre la ficha de esa propiedad con fotos actuales, precio y un botón para solicitar una visita."
+        ],
+        [
+          "Responde mientras estás en otra visita.",
+          "Incluso de noche, la IA pregunta cuándo quieren ir y le envía a tu asesor la solicitud junto con la ficha. Tu asesor confirma la cita."
+        ],
+        [
+          "Haz seguimiento después del recorrido.",
+          "Automatizamos los recordatorios y vinculamos los anuncios con las visitas, los contratos de arriendo y las ventas que registres."
+        ]
+      ],
+      "goal": "¿Qué anuncios terminaron en arriendos o ventas?",
+      "intro": "Trabajo en el sector inmobiliario.",
+      "month": {
+        "example": "Agendar visitas para un inmueble nuevo.",
+        "weeks": [
+          [
+            "Preparar la ficha",
+            "Revisamos fotos, precio, horarios de visita y datos del asesor."
+          ],
+          [
+            "Lanzar los anuncios",
+            "Llevamos a los interesados a la ficha y comprobamos que cada solicitud llegue al asesor indicado."
+          ],
+          [
+            "Confirmar visitas",
+            "Enviamos recordatorios y ofrecemos otra fecha a quienes necesitan un cambio."
+          ],
+          [
+            "Revisar avances",
+            "Comparamos solicitudes con visitas realizadas, ofertas y negocios cerrados."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "law-firms",
+    "en": {
+      "name": "Law firms",
+      "metaTitle": "Marketing for law firms and legal practices",
+      "title": "Help people find your firm and book a call.",
+      "body": "What does a first consultation cost? Who calls back? Answer those questions while someone is deciding which firm to contact.",
+      "example": "Can I arrange a first consultation after work?",
+      "reply": "I can pass on a callback request. What time works for you? Please save any case details for the attorney.",
+      "approach": "Make the first conversation easier.",
+      "steps": [
+        [
+          "Explain the first visit.",
+          "Our search ads lead to a page for each practice area with your approved fees, languages and hours."
+        ],
+        [
+          "Offer a callback after hours.",
+          "Your AI assistant handles scheduling requests 24/7. Your staff takes case details privately and handles legal questions."
+        ],
+        [
+          "Check who became a client.",
+          "We send appointment reminders and compare ad spend with the consultation and new client totals your firm shares."
+        ]
+      ],
+      "goal": "What did it cost to bring in a new client?",
+      "intro": "I work at a law firm.",
+      "month": {
+        "example": "Bring more consultation requests to one practice area.",
+        "weeks": [
+          [
+            "Agree on intake",
+            "Confirm office hours, consultation fees and who handles callback requests."
+          ],
+          [
+            "Launch the page",
+            "Publish approved search ads with a clear option to request a call."
+          ],
+          [
+            "Check the handoff",
+            "Test the scheduling request and reminder with your intake team."
+          ],
+          [
+            "Review consultation totals",
+            "Compare spend with aggregate appointments held and new clients. Leave case details with the firm."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Firmas de abogados",
+      "metaTitle": "Marketing para abogados y firmas jurídicas",
+      "title": "Haz que sea fácil pedir la primera consulta.",
+      "body": "¿Cuánto cuesta la consulta? ¿Quién me llama y a qué hora? Aclara esas dudas mientras el cliente decide a qué firma llamar.",
+      "example": "¿Hay citas después de la jornada laboral?",
+      "reply": "¿A qué hora te viene bien una llamada? Para hablar de tu caso, espera a conversar en privado con el abogado.",
+      "approach": "Aclara qué pasa después de pedir una cita.",
+      "steps": [
+        [
+          "Aclara las dudas prácticas.",
+          "Creamos anuncios y páginas por especialidad con los idiomas, horarios y tarifas de consulta que apruebes."
+        ],
+        [
+          "Recibe solicitudes fuera de horario.",
+          "La IA gestiona solicitudes de llamada las 24 horas. Tu equipo recibe los detalles del caso en privado y atiende las consultas jurídicas."
+        ],
+        [
+          "Revisa qué pasó tras la llamada.",
+          "Enviamos recordatorios aprobados y comparamos la inversión por campaña con el total de consultas y clientes nuevos que reporta la firma."
+        ]
+      ],
+      "goal": "¿Cuánto invirtió la firma por cada cliente nuevo?",
+      "intro": "Trabajo en una firma de abogados.",
+      "month": {
+        "example": "Recibir más consultas en un área de la firma.",
+        "weeks": [
+          [
+            "Acordar la atención",
+            "Confirmamos horarios, tarifas y quién se encarga de devolver llamadas."
+          ],
+          [
+            "Publicar la página",
+            "Activamos los anuncios aprobados con una opción clara para pedir una llamada."
+          ],
+          [
+            "Probar la agenda",
+            "Verificamos con tu equipo la recepción de solicitudes y el envío de recordatorios."
+          ],
+          [
+            "Revisar consultas",
+            "Comparamos la inversión con los totales de citas atendidas y clientes nuevos, sin datos de casos."
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "slug": "med-spas",
+    "en": {
+      "name": "Med spas & aesthetics",
+      "metaTitle": "Marketing for med spas and aesthetic clinics",
+      "title": "Book more first visits. Reduce no-shows.",
+      "body": "Someone sees your video on Sunday and wants to book. Let them request a time now and give them an easy way to reschedule.",
+      "example": "How do I book a first visit with the clinic?",
+      "reply": "Would you prefer a morning or afternoon call from reception? Please keep any health details for your clinician.",
+      "approach": "From a weekend message to a visit.",
+      "steps": [
+        [
+          "Show what a first visit is like.",
+          "We turn your team’s footage into short videos and a page that explains consultation fees, location and booking."
+        ],
+        [
+          "Give reception a head start.",
+          "AI answers approved scheduling questions 24/7. Reception confirms the visit. Clinical questions go directly to your staff."
+        ],
+        [
+          "Make it easy to reschedule.",
+          "We set up reminders with an option to reschedule and compare ad spend with the visit totals your team reports."
+        ]
+      ],
+      "goal": "How much did each attended visit cost in ads?",
+      "intro": "I work at an aesthetics clinic.",
+      "month": {
+        "example": "Help more people attend a first consultation.",
+        "weeks": [
+          [
+            "Review availability",
+            "Confirm reception hours, consultation fees and how to reschedule."
+          ],
+          [
+            "Show the first visit",
+            "Share your approved reception tour and link it to a scheduling request."
+          ],
+          [
+            "Test reminders",
+            "Check confirmations and the reschedule option with reception."
+          ],
+          [
+            "Review attendance",
+            "Compare spend with total first visits and no-shows. Clinical information stays with your team."
+          ]
+        ]
+      }
+    },
+    "es": {
+      "name": "Clínicas de estética",
+      "metaTitle": "Marketing para clínicas de estética y centros de medicina estética",
+      "title": "Consigue más citas de valoración y menos ausencias.",
+      "body": "Alguien ve tu video el domingo y quiere agendar. Deja que pida su cita en ese momento y que pueda cambiar la fecha si lo necesita.",
+      "example": "¿Cómo pido una primera cita de valoración?",
+      "reply": "¿Te sirve una llamada en la mañana o en la tarde? Puedes hablar de tu salud en privado durante la cita.",
+      "approach": "Del mensaje del domingo a la primera cita.",
+      "steps": [
+        [
+          "Muéstrales cómo es la valoración.",
+          "Con videos de tu equipo creamos piezas breves y una página que explica el precio, la ubicación y cómo pedir una cita."
+        ],
+        [
+          "Dale una mano a recepción.",
+          "La IA responde dudas de agenda las 24 horas. Recepción confirma la cita y el personal clínico atiende las preguntas de salud."
+        ],
+        [
+          "Facilita los cambios de fecha.",
+          "Activamos recordatorios con opción de reagendar y comparamos la inversión publicitaria con el total de citas atendidas que reporta tu equipo."
+        ]
+      ],
+      "goal": "¿Cuánto invertiste en anuncios por cada cita atendida?",
+      "intro": "Trabajo en una clínica de estética.",
+      "month": {
+        "example": "Mejorar la asistencia a la primera valoración.",
+        "weeks": [
+          [
+            "Revisar horarios",
+            "Confirmamos horarios, precio de la valoración y opciones para cambiar la fecha."
+          ],
+          [
+            "Mostrar la primera visita",
+            "Publicamos un recorrido aprobado por tu clínica con enlace para pedir una cita."
+          ],
+          [
+            "Probar recordatorios",
+            "Verificamos con recepción cómo confirmar la cita o cambiar la fecha."
+          ],
+          [
+            "Revisar asistencia",
+            "Comparamos la inversión con el total de primeras visitas e inasistencias. La clínica conserva la información de salud."
+          ]
+        ]
+      }
+    }
+  }
+]

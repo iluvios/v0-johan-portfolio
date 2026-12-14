@@ -1,6 +1,7 @@
 import { type NextRequest, NextResponse } from "next/server"
 import { neon } from "@neondatabase/serverless"
-import { DEFAULT_PROJECTS, cleanCaseStudy, normalizeCaseStudy, normalizeProject } from "@/lib/projects"
+import { fallbackProjects } from "@/lib/project-fallback"
+import { cleanCaseStudy, normalizeCaseStudy, normalizeProject } from "@/lib/projects"
 import { isAdmin, requireAdmin } from "@/lib/admin-auth"
 import { SITE_HEADER, isSiteId, resolveSiteFromHost, type SiteId } from "@/lib/tenant"
 
@@ -34,7 +35,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
   const allowAdminBypass = new URL(request.url).searchParams.get("scope") === "all" && isAdmin(request)
 
   if (!dbUrl) {
-    const project = DEFAULT_PROJECTS.find((p) => p.id === id)
+    const project = fallbackProjects(site).find((p) => p.id === id)
     if (!project || (!allowAdminBypass && !isVisibleForSite(project, site))) {
       return NextResponse.json({ error: "Project not found" }, { status: 404 })
     }
@@ -52,7 +53,12 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     `
 
     if (!result || result.length === 0) {
-      const fallback = DEFAULT_PROJECTS.find((p) => p.id === id)
+      // Match the list endpoint. A deleted project must stay deleted.
+      if (site === "asjohan") {
+        const [anyRow] = await sql`SELECT 1 FROM projects LIMIT 1`
+        if (anyRow) return NextResponse.json({ error: "Project not found" }, { status: 404 })
+      }
+      const fallback = fallbackProjects(site).find((p) => p.id === id)
       if (fallback && (allowAdminBypass || isVisibleForSite(fallback, site))) {
         return NextResponse.json(normalizeProject(fallback))
       }
@@ -66,7 +72,7 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
     return NextResponse.json(normalizeProject(result[0]))
   } catch (error) {
     console.warn("Database query error, checking fallback projects:", error)
-    const project = DEFAULT_PROJECTS.find((p) => p.id === id)
+    const project = fallbackProjects(site).find((p) => p.id === id)
     if (project && (allowAdminBypass || isVisibleForSite(project, site))) {
       return NextResponse.json(normalizeProject(project))
     }
@@ -85,15 +91,16 @@ export async function PUT(request: NextRequest, { params }: { params: Promise<{ 
     const dbUrl = getDatabaseUrl()
 
     if (!dbUrl) {
-      const index = DEFAULT_PROJECTS.findIndex((p) => p.id === id)
+      const projects = fallbackProjects(resolveRequestSite(request))
+      const index = projects.findIndex((p) => p.id === id)
       if (index >= 0) {
-        DEFAULT_PROJECTS[index] = normalizeProject({
-          ...DEFAULT_PROJECTS[index],
+        projects[index] = normalizeProject({
+          ...projects[index],
           ...project,
           id,
           updated_at: new Date().toISOString(),
         })
-        return NextResponse.json(DEFAULT_PROJECTS[index])
+        return NextResponse.json(projects[index])
       }
       return NextResponse.json({ error: "Project not found" }, { status: 404 })
     }
@@ -187,9 +194,10 @@ export async function DELETE(request: NextRequest, { params }: { params: Promise
     const dbUrl = getDatabaseUrl()
 
     if (!dbUrl) {
-      const index = DEFAULT_PROJECTS.findIndex((p) => p.id === id)
+      const projects = fallbackProjects(resolveRequestSite(request))
+      const index = projects.findIndex((p) => p.id === id)
       if (index >= 0) {
-        DEFAULT_PROJECTS.splice(index, 1)
+        projects.splice(index, 1)
       }
       return NextResponse.json({ success: true })
     }
