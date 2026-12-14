@@ -86,8 +86,8 @@ function Navigation(motion: MotionSetting) {
   const [expanded, setExpanded] = useState(false);
   const burger = useRef<HTMLButtonElement>(null);
   const ref = useRef<HTMLElement>(null);
-  const here = pathname === "/";
-  const how = here ? "#story" : "/#story";
+  const here = pathname === "/" || pathname === "/v1";
+  const how = here ? "#story" : "/v1#story";
   const price =
     here || pathname === "/services" || pathname.startsWith("/industries/")
       ? "#pricing"

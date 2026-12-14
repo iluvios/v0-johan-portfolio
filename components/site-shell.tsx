@@ -22,7 +22,7 @@ export default function SiteShell({ children,agency }: { children: ReactNode;age
 
   if (isAgency && agency && !pathname.startsWith("/admin")) {
     return <AgencyProvider data={agency} language={language} setLanguage={setLanguage} pathname={pathname}>
-      {pathname === "/v2" ? children : <AgencyFrame>{children}</AgencyFrame>}
+      {pathname === "/" || pathname === "/v2" ? children : <AgencyFrame>{children}</AgencyFrame>}
     </AgencyProvider>;
   }
 

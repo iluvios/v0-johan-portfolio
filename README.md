@@ -12,7 +12,7 @@ corepack pnpm run dev
 ```
 
 - [A.S. Johan](http://localhost:3000/?site=asjohan) includes the ranked project catalog, project details, notes, CV and contact.
-- [Energy Media](http://localhost:3000/?site=energymedia) opens the full homepage with its monthly plan. The footer links to the [interactive 3D tour](http://localhost:3000/v2?site=energymedia).
+- [Energy Media](http://localhost:3000/?site=energymedia) opens the interactive 3D tour. Its menu links to the [full overview](http://localhost:3000/v1?site=energymedia). Existing links to the tour at `/v2` still work.
 - The site switch works on localhost and Vercel preview URLs and persists in a cookie. Public domains select the brand by hostname.
 
 ## Updating the sites

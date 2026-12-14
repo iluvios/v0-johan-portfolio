@@ -15,7 +15,7 @@ export const dynamic = "force-dynamic";
 export default async function OpengraphImage() {
   const site = await getServerSite();
   const language = await getServerLanguage();
-  if (site === "energymedia")return agencyShare(language);
+  if (site === "energymedia") return agencyShare(language, undefined, true);
   const { role, hero } = portfolioCopy[language];
   const [photo, logo, inter, fraunces] = await Promise.all([
     readFile(join(process.cwd(), "public/images/johan/share.jpg")),

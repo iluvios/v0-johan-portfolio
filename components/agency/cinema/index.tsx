@@ -326,7 +326,7 @@ export function Cinema() {
                   [nav.area, "/industries"],
                   [nav.about, "/about"],
                   [nav.contact, "/contact"],
-                  [text.original, "/"],
+                  [text.original, "/v1"],
                 ].map(([label, href]) => (
                   <a href={href} key={href}>
                     {label}
