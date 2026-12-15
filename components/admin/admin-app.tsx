@@ -23,6 +23,7 @@ import {
   Loader2,
   ListChecks,
   Database,
+  Receipt,
 } from "lucide-react"
 import { CVManager } from "@/components/admin/cv-manager"
 import { RoadmapManager } from "@/components/admin/roadmap-manager"
@@ -31,14 +32,15 @@ import { ProspectsManager } from "@/components/admin/prospects-manager"
 import { ProjectsManager } from "@/components/admin/projects-manager"
 import { ArticlesManager } from "@/components/admin/articles-manager"
 import { WorkspaceManager } from "@/components/admin/workspace-manager"
+import { QuotesManager } from "@/components/admin/quotes-manager"
 import { type CVProfile, CVConflictError, DEFAULT_CV_DATA, getVersionedCVData, updateCVData } from "@/lib/profile-data"
 import type { AdminNotify } from "@/components/admin/admin-utils"
 import Link from "next/link"
 import { useParams, useRouter } from "next/navigation"
 
-type AdminTab = "workspace" | "pipeline" | "prospects" | "projects" | "articles" | "cv" | "roadmap"
+type AdminTab = "workspace" | "pipeline" | "quotes" | "prospects" | "projects" | "articles" | "cv" | "roadmap"
 
-const TABS: AdminTab[] = ["workspace", "pipeline", "prospects", "projects", "articles", "cv", "roadmap"]
+const TABS: AdminTab[] = ["workspace", "pipeline", "quotes", "prospects", "projects", "articles", "cv", "roadmap"]
 
 /** /admin is the workspace; every other tab, and the project or article open in an editor, lives in the path. */
 function adminPath(tab: AdminTab, itemId?: string | null) {
@@ -268,6 +270,11 @@ export function AdminApp() {
                 <Plus size={16} />
                 New Project
               </Button>
+            ) : activeTab === "quotes" && !openItemId ? (
+              <Button onClick={() => openItem("new")} className="ai-glow flex items-center gap-2">
+                <Plus size={16} />
+                Nueva cotización
+              </Button>
             ) : activeTab === "articles" ? (
               <Button onClick={() => openItem("new")} className="ai-glow flex items-center gap-2">
                 <Plus size={16} />
@@ -333,6 +340,19 @@ export function AdminApp() {
           >
             <Users size={18} />
             Pipeline
+          </Link>
+
+          <Link
+            href={adminPath("quotes")}
+            scroll={false}
+            className={`flex items-center gap-2 px-5 py-3 text-sm font-medium border-b-2 whitespace-nowrap transition-all ${
+              activeTab === "quotes"
+                ? "border-blue-500 text-blue-400 bg-blue-500/10 rounded-t-md"
+                : "border-transparent text-slate-400 hover:text-slate-200"
+            }`}
+          >
+            <Receipt size={18} />
+            Cotizaciones
           </Link>
 
           <Link
@@ -424,6 +444,11 @@ export function AdminApp() {
 
         {/* TAB 1: PIPELINE (job + client CRM) */}
         {activeTab === "pipeline" && <CrmManager notify={notify} />}
+
+        {/* TAB 1A: QUOTES (Energy Media cotizaciones with share link and PDF) */}
+        {activeTab === "quotes" && (
+          <QuotesManager notify={notify} openId={openItemId} onOpenChange={openItem} />
+        )}
 
         {/* TAB 1B: PROSPECT DATABASE (local-first 360° audited prospect engine) */}
         {activeTab === "prospects" && (

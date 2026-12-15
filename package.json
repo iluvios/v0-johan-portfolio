@@ -38,6 +38,7 @@
     "@radix-ui/react-switch": "^1.1.2",
     "@radix-ui/react-toggle": "^1.1.18",
     "@radix-ui/react-toggle-group": "^1.1.19",
+    "@react-pdf/renderer": "^4.9.2",
     "@vercel/blob": "^1.1.1",
     "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.1",
@@ -56,13 +57,13 @@
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@types/three": "0.187.0",
     "playwright": "^1.64.1",
     "postcss": "^8.5",
     "sharp": "^0.35.5",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.23.15",
-    "typescript": "5.7.3",
-    "@types/three": "0.187.0"
+    "typescript": "5.7.3"
   },
   "packageManager": "pnpm@10.2.0",
   "pnpm": {

@@ -16,7 +16,7 @@ export default function SiteShell({ children,agency }: { children: ReactNode;age
   const {language,setLanguage}=useLanguage();
 
   // /cv and /proposals/* are standalone, chrome-free pages for sharing and printing.
-  if (pathname === "/cv" || pathname?.startsWith("/proposals")) {
+  if (pathname === "/cv" || pathname?.startsWith("/proposals") || pathname?.startsWith("/cotizacion")) {
     return <>{children}</>;
   }
 

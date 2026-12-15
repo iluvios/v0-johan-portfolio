@@ -31,6 +31,10 @@ const nextConfig = {
       },
     ],
   },
+  // The quote PDF reads its fonts and logo from disk at runtime.
+  outputFileTracingIncludes: {
+    "/cotizacion/[token]/pdf": ["./lib/quotes/assets/**"],
+  },
   outputFileTracingExcludes: {
     "/api/prospects/sheet/[domain]": ["./.local-audits/**"],
     "/*": ["./.local-audits/**"],

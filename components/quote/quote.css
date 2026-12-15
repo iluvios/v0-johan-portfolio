@@ -1,0 +1,878 @@
+/* Quote document (cotización). Values from docs/energy-media/tokens.json; the day surface uses
+   navy ink on white, as the identity guide asks for light documents. Container queries let the
+   same paper fit the public page, the admin preview and a phone. */
+.qt-frame {
+  --qt-navy: #080e1c;
+  --qt-panel: #0e1525;
+  --qt-ink: #0a1433;
+  --qt-text: #4b5567;
+  --qt-muted: #6b7589;
+  --qt-rule: #e3e8ef;
+  --qt-accent: #154cbe;
+  --qt-azure: #0086ea;
+  --qt-cyan: #63e4f8;
+  --qt-aqua: #00fafe;
+  --qt-blue: #3379fa;
+  --qt-edge: linear-gradient(115deg, var(--qt-aqua), var(--qt-azure) 75%, var(--qt-blue));
+  --qt-display: "Bricolage Grotesque", Arial, sans-serif;
+  --qt-sans: "DM Sans", Arial, sans-serif;
+  container-type: inline-size;
+  display: grid;
+  gap: 28px;
+  width: 100%;
+}
+
+.qt-paper {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  color: var(--qt-text);
+  border-radius: 22px;
+  box-shadow:
+    0 0 0 1px rgb(255 255 255 / 7%),
+    0 40px 120px -30px rgb(0 0 0 / 60%);
+  font-family: var(--qt-sans);
+  font-optical-sizing: auto;
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: -0.008em;
+  -webkit-font-smoothing: antialiased;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.qt-paper :where(h1, h2, h3, p, ul, dl, dd) {
+  margin: 0;
+  padding: 0;
+}
+
+/* Navy band */
+.qt-head {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 58px 64px;
+  background:
+    radial-gradient(ellipse 48% 83% at 80% 60%, rgb(0 134 234 / 22%), transparent 86%),
+    var(--qt-navy);
+  color: #fff;
+}
+.qt-head::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(105deg, transparent 22%, rgb(51 121 250 / 10%) 34%, rgb(99 228 248 / 20%) 38%, transparent 38.5%, transparent 41%, rgb(51 121 250 / 12%) 41.3%, transparent 57%),
+    repeating-linear-gradient(95.4deg, transparent 0 7px, rgb(99 228 248 / 4%) 8px, rgb(51 121 250 / 2%) 10px, transparent 13px);
+}
+.qt-logo {
+  position: relative;
+  z-index: 1;
+  width: 232px;
+  height: auto;
+  flex: none;
+}
+.qt-head-meta {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 6px;
+  text-align: right;
+  font-size: 15px;
+  line-height: 1.4;
+}
+.qt-dateline {
+  color: var(--qt-cyan);
+  font-weight: 735;
+}
+.qt-subject b {
+  font-weight: 735;
+}
+.qt-number {
+  color: #99a4b8;
+  font-size: 13px;
+}
+.qt-edge {
+  height: 4px;
+  background: var(--qt-edge);
+}
+
+/* Reading area */
+.qt-body {
+  position: relative;
+  z-index: 1;
+  padding: 52px 64px 64px;
+}
+.qt-label {
+  display: block;
+  color: var(--qt-accent);
+  font-family: var(--qt-sans);
+  font-size: 12px;
+  font-weight: 735;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+.qt-to {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-bottom: 30px !important;
+  padding-bottom: 18px !important;
+  border-bottom: 1px solid var(--qt-rule);
+  color: var(--qt-ink);
+  font-size: 15px;
+}
+.qt-title {
+  color: var(--qt-ink);
+  font-family: var(--qt-display);
+  font-size: 36px;
+  font-weight: 800;
+  font-variation-settings: "opsz" 48, "wdth" 100;
+  letter-spacing: -0.013em;
+  line-height: 1.08;
+  text-wrap: balance;
+  margin-bottom: 20px !important;
+}
+.qt-prose {
+  display: grid;
+  gap: 14px;
+  font-size: 16.5px;
+  line-height: 1.6;
+}
+.qt-paper ul {
+  display: grid;
+  gap: 6px;
+  list-style: none;
+}
+.qt-paper li {
+  position: relative;
+  padding-left: 20px;
+}
+.qt-paper li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--qt-edge);
+  transform: skewX(-5.4deg);
+}
+
+/* What is included */
+.qt-scope {
+  margin-top: 40px;
+}
+.qt-scope > .qt-label {
+  margin-bottom: 6px;
+}
+.qt-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--qt-rule);
+}
+.qt-item[data-priced] {
+  grid-template-columns: 1fr auto;
+}
+.qt-item h3 {
+  color: var(--qt-ink);
+  font-size: 17px;
+  font-weight: 735;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+.qt-item h3:only-child {
+  margin-bottom: 0;
+}
+.qt-item-price {
+  display: grid;
+  align-content: start;
+  justify-items: end;
+  gap: 2px;
+  text-align: right;
+  white-space: nowrap;
+}
+.qt-item-price strong {
+  color: var(--qt-ink);
+  font-size: 17px;
+  font-weight: 735;
+  font-variant-numeric: tabular-nums;
+}
+.qt-item-price small {
+  color: var(--qt-muted);
+  font-size: 13px;
+}
+
+/* Item tables (first page of grouped quotes) */
+.qt-tables {
+  display: grid;
+  gap: 22px;
+  margin-top: 30px;
+}
+.qt-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.qt-table caption {
+  padding-bottom: 8px;
+  color: var(--qt-ink);
+  font-family: var(--qt-display);
+  font-size: 19px;
+  font-weight: 800;
+  font-variation-settings: "opsz" 48, "wdth" 100;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+.qt-table th {
+  padding: 0 10px 7px;
+  border-bottom: 1.5px solid var(--qt-ink);
+  color: var(--qt-accent);
+  font-size: 11.5px;
+  font-weight: 735;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.qt-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--qt-rule);
+  vertical-align: top;
+}
+.qt-table :is(th, td):first-child {
+  padding-left: 0;
+}
+.qt-table :is(th, td):last-child {
+  padding-right: 0;
+}
+.qt-table td strong {
+  display: block;
+  color: var(--qt-ink);
+  font-weight: 735;
+}
+.qt-table td small {
+  display: block;
+  margin-top: 2px;
+  color: var(--qt-muted);
+  font-size: 12.5px;
+}
+.qt-table th:nth-child(2) {
+  width: 17%;
+}
+.qt-table th:nth-child(3) {
+  width: 17%;
+}
+.qt-table th:nth-child(4) {
+  width: 17%;
+}
+.qt-table .qt-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.qt-table td.qt-num b {
+  color: var(--qt-ink);
+  font-weight: 735;
+}
+.qt-table tfoot td {
+  border-bottom: 0;
+  color: var(--qt-ink);
+  font-weight: 735;
+}
+
+/* Edge-lit price panel */
+.qt-price {
+  margin-top: 32px;
+  padding: 8px 30px 18px;
+  border: 1.5px solid transparent;
+  border-radius: 18px;
+  background:
+    linear-gradient(117deg, rgb(99 228 248 / 10%), rgb(51 121 250 / 5%) 44%, rgb(8 14 28 / 0%) 80%) padding-box,
+    linear-gradient(var(--qt-panel), var(--qt-panel)) padding-box,
+    var(--qt-edge) border-box;
+  color: #eef2f6;
+}
+.qt-price .qt-label {
+  color: var(--qt-cyan);
+}
+.qt-price-row {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.7fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 18px 28px;
+  padding: 20px 0 14px;
+}
+.qt-price-row + .qt-price-row {
+  border-top: 1px solid rgb(180 190 207 / 18%);
+}
+.qt-period strong {
+  display: block;
+  margin-top: 4px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 735;
+}
+.qt-breakdown {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  color: #b4becf;
+}
+.qt-breakdown div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+.qt-breakdown dd {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.qt-grand {
+  grid-column: 3;
+  text-align: right;
+}
+.qt-grand strong {
+  display: block;
+  margin-top: 2px;
+  color: #fff;
+  font-family: var(--qt-display);
+  font-size: 38px;
+  font-weight: 800;
+  font-variation-settings: "opsz" 48, "wdth" 100;
+  letter-spacing: -0.013em;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.qt-grand small {
+  color: #b4becf;
+  font-size: 14px;
+}
+.qt-currency-note {
+  padding-top: 8px !important;
+  border-top: 1px solid rgb(180 190 207 / 18%);
+  color: #99a4b8;
+  font-size: 12.5px;
+}
+
+/* Extras, terms, validity */
+.qt-extra {
+  margin-top: 34px;
+  color: var(--qt-text);
+  font-size: 16.5px;
+}
+.qt-extra h2 {
+  color: var(--qt-ink);
+  font-family: var(--qt-display);
+  font-size: 23px;
+  font-weight: 800;
+  font-variation-settings: "opsz" 48, "wdth" 100;
+  letter-spacing: -0.013em;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.qt-extra b {
+  color: var(--qt-ink);
+  font-weight: 735;
+}
+.qt-terms {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 26px 40px;
+  margin-top: 38px;
+  padding-top: 26px;
+  border-top: 1px solid var(--qt-rule);
+  font-size: 15px;
+}
+.qt-terms .qt-label {
+  margin-bottom: 8px;
+}
+.qt-terms ul {
+  gap: 5px;
+}
+.qt-validity {
+  margin-top: 12px !important;
+  color: var(--qt-muted);
+  font-size: 13.5px;
+  font-style: italic;
+}
+
+.qt-validity-alone {
+  margin-top: 34px !important;
+}
+
+/* Signature with the three-light bar */
+.qt-signature {
+  display: flex;
+  gap: 16px;
+  margin-top: 40px;
+}
+.qt-signature-bar {
+  flex: none;
+  width: 4px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--qt-navy) 0 33%, var(--qt-azure) 33% 66%, var(--qt-aqua) 66%);
+}
+.qt-signature div {
+  display: grid;
+  gap: 1px;
+  padding: 2px 0;
+  font-size: 14.5px;
+  line-height: 1.45;
+}
+.qt-signature strong {
+  color: var(--qt-azure);
+  font-size: 16px;
+  font-weight: 735;
+}
+.qt-signature b {
+  color: var(--qt-ink);
+  font-weight: 735;
+}
+.qt-signature-mail {
+  color: var(--qt-ink);
+  font-weight: 600;
+}
+
+.qt-watermark {
+  position: absolute;
+  right: -46px;
+  bottom: -40px;
+  z-index: 0;
+  width: 380px;
+  height: auto;
+  fill: #edf0f5;
+  pointer-events: none;
+}
+
+/* Detail sheets: one per section, with screenshots of the finished work */
+.qt-mini {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 64px;
+  background:
+    radial-gradient(ellipse 48% 120% at 85% 50%, rgb(0 134 234 / 22%), transparent 86%),
+    var(--qt-navy);
+  color: #99a4b8;
+  font-size: 13px;
+}
+.qt-mini img {
+  width: 132px;
+  height: auto;
+}
+.qt-sheet .qt-body {
+  padding-top: 34px;
+}
+.qt-section-title {
+  margin: 4px 0 14px !important;
+  color: var(--qt-ink);
+  font-family: var(--qt-display);
+  font-size: 30px;
+  font-weight: 800;
+  font-variation-settings: "opsz" 48, "wdth" 100;
+  letter-spacing: -0.013em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.qt-sheet .qt-prose {
+  font-size: 15px;
+  gap: 10px;
+}
+.qt-shots {
+  display: grid;
+  gap: 14px;
+  margin-top: 22px;
+}
+.qt-shots-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.qt-shot {
+  margin: 0;
+  break-inside: avoid;
+}
+.qt-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--qt-rule);
+  border-radius: 10px;
+  box-shadow: 0 14px 34px -22px rgb(8 14 28 / 45%);
+}
+.qt-shot figcaption {
+  margin-top: 6px;
+  color: var(--qt-muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+/* Narrow containers: admin side preview and phones */
+@container (max-width: 680px) {
+  .qt-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 34px 26px 30px;
+  }
+  .qt-logo {
+    width: 172px;
+  }
+  .qt-head-meta {
+    text-align: left;
+    font-size: 14px;
+  }
+  .qt-body {
+    padding: 32px 24px 44px;
+  }
+  .qt-title {
+    font-size: 28px;
+  }
+  .qt-prose,
+  .qt-extra {
+    font-size: 15.5px;
+  }
+  .qt-item[data-priced] {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .qt-item-price {
+    justify-items: start;
+    text-align: left;
+  }
+  .qt-price {
+    padding: 4px 20px 16px;
+  }
+  .qt-price-row {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 12px;
+  }
+  .qt-grand {
+    grid-column: auto;
+    text-align: left;
+  }
+  .qt-grand strong {
+    font-size: 32px;
+  }
+  .qt-watermark {
+    width: 240px;
+    right: -40px;
+    bottom: -30px;
+  }
+  .qt-mini {
+    padding: 18px 24px;
+  }
+  .qt-mini span {
+    display: none;
+  }
+  .qt-section-title {
+    font-size: 24px;
+  }
+  .qt-shots-grid {
+    grid-template-columns: 1fr;
+  }
+  /* Each row becomes a small card: concept on top, quantity and amount below. */
+  .qt-table,
+  .qt-table caption,
+  .qt-table tbody,
+  .qt-table tfoot {
+    display: block;
+  }
+  .qt-table thead,
+  .qt-table tbody td:nth-child(3) {
+    display: none;
+  }
+  .qt-table tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--qt-rule);
+  }
+  .qt-table td,
+  .qt-table :is(th, td):is(:first-child, :last-child) {
+    padding: 0;
+    border: 0;
+  }
+  .qt-table tbody td:first-child {
+    grid-column: 1 / -1;
+  }
+  .qt-table tbody td:nth-child(2) {
+    color: var(--qt-muted);
+    text-align: left;
+  }
+  .qt-table tfoot tr {
+    border-bottom: 0;
+  }
+}
+
+/* Print: US Letter, no browser margins (the navy band runs to the edge), each sheet on its own page. */
+@page qt {
+  size: letter;
+  margin: 0;
+}
+@media print {
+  html,
+  body,
+  .qt-page {
+    background: #fff !important;
+  }
+  .qt-frame {
+    display: block;
+  }
+  .qt-paper {
+    page: qt;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .qt-sheet {
+    break-before: page;
+  }
+  .qt-table tr,
+  .qt-price,
+  .qt-signature {
+    break-inside: avoid;
+  }
+
+  /* Grouped quotes: the whole summary (tables, total, signature) fits the first page. */
+  .qt-paper[data-layout="table"] .qt-head {
+    padding: 24px 52px;
+  }
+  .qt-paper[data-layout="table"] .qt-logo {
+    width: 184px;
+  }
+  .qt-paper[data-layout="table"] .qt-head-meta {
+    font-size: 13px;
+  }
+  .qt-paper[data-layout="table"] .qt-body {
+    padding: 20px 52px 8px;
+  }
+  .qt-paper[data-layout="table"] .qt-to {
+    margin-bottom: 16px !important;
+    padding-bottom: 10px !important;
+    font-size: 13px;
+  }
+  .qt-paper[data-layout="table"] .qt-title {
+    margin-bottom: 10px !important;
+    font-size: 26px;
+  }
+  .qt-paper[data-layout="table"] .qt-prose {
+    gap: 6px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .qt-paper[data-layout="table"] .qt-tables {
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .qt-paper[data-layout="table"] .qt-table {
+    font-size: 12.5px;
+    line-height: 1.3;
+  }
+  .qt-paper[data-layout="table"] .qt-table caption {
+    padding-bottom: 4px;
+    font-size: 15px;
+  }
+  .qt-paper[data-layout="table"] .qt-table th {
+    padding-bottom: 4px;
+    font-size: 10px;
+  }
+  .qt-paper[data-layout="table"] .qt-table td {
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+  .qt-paper[data-layout="table"] .qt-table td small {
+    font-size: 11px;
+  }
+  .qt-paper[data-layout="table"] .qt-price {
+    margin-top: 16px;
+    padding: 4px 26px 10px;
+  }
+  .qt-paper[data-layout="table"] .qt-price-row {
+    padding: 12px 0 8px;
+  }
+  .qt-paper[data-layout="table"] .qt-grand strong {
+    font-size: 32px;
+  }
+  .qt-paper[data-layout="table"] .qt-currency-note {
+    font-size: 11px;
+  }
+  .qt-paper[data-layout="table"] :is(.qt-terms, .qt-signature),
+  .qt-paper[data-layout="table"] .qt-validity.qt-validity-alone {
+    margin-top: 12px;
+  }
+  .qt-paper[data-layout="table"] .qt-watermark {
+    display: none;
+  }
+
+  /* Detail sheets: screenshots are cropped from the top so each sheet stays on one page. */
+  .qt-mini {
+    padding: 18px 52px;
+  }
+  .qt-sheet .qt-body {
+    padding: 24px 52px 24px;
+  }
+  .qt-sheet .qt-section-title {
+    font-size: 26px;
+  }
+  .qt-sheet .qt-prose {
+    gap: 6px;
+    font-size: 13.5px;
+    line-height: 1.5;
+  }
+  .qt-sheet .qt-prose ul {
+    gap: 3px;
+  }
+  .qt-sheet .qt-shots {
+    margin-top: 16px;
+    gap: 10px;
+  }
+  .qt-sheet .qt-shot[data-lead] img {
+    max-height: 340px;
+    object-fit: cover;
+    object-position: top;
+  }
+  .qt-sheet .qt-shots-grid .qt-shot img {
+    max-height: 200px;
+    object-fit: cover;
+    object-position: top;
+  }
+}
+
+/* Public page around the paper */
+.qt-page {
+  min-height: 100vh;
+  padding: 22px clamp(14px, 4vw, 48px) 56px;
+  background:
+    radial-gradient(ellipse 48% 83% at 80% 30%, rgb(0 134 234 / 18%), transparent 86%),
+    #080e1c;
+  color: #eef2f6;
+  font-family: "DM Sans", Arial, sans-serif;
+  letter-spacing: -0.008em;
+}
+.qt-page > * {
+  max-width: 920px;
+  margin-inline: auto;
+}
+.qt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 20px;
+  margin-bottom: 22px;
+}
+.qt-toolbar-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  color: #eef2f6;
+  font-size: 15px;
+  font-weight: 735;
+}
+.qt-toolbar-title img {
+  width: 40px;
+  height: auto;
+}
+.qt-toolbar-who {
+  color: #99a4b8;
+  font-weight: 450;
+}
+.qt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.qt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid #2b3446;
+  border-radius: 999px;
+  background: rgb(14 21 37 / 70%);
+  color: #eef2f6;
+  font: 735 15px/1 "DM Sans", Arial, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 170ms cubic-bezier(0.2, 0.75, 0.2, 1),
+    border-color 170ms cubic-bezier(0.2, 0.75, 0.2, 1);
+}
+.qt-btn:hover {
+  border-color: #63e4f8;
+}
+.qt-btn:focus-visible {
+  outline: 2px solid #63e4f8;
+  outline-offset: 3px;
+}
+.qt-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.qt-btn-primary {
+  border-color: transparent;
+  background: linear-gradient(105deg, #63e4f8, #00fafe);
+  color: #080e1c;
+}
+.qt-btn-primary:hover {
+  border-color: transparent;
+  background: #00fafe;
+}
+.qt-notice {
+  margin-bottom: 18px;
+  padding: 14px 18px;
+  border: 1px solid #2b3446;
+  border-left: 3px solid #63e4f8;
+  border-radius: 12px;
+  background: #0e1525;
+  color: #eef2f6;
+  font-size: 15px;
+}
+.qt-notice-ok {
+  border-left-color: #00fafe;
+}
+.qt-page-foot {
+  margin-top: 26px;
+  color: #99a4b8;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media print {
+  .qt-page {
+    min-height: 0;
+    padding: 0;
+    background: #fff;
+  }
+  .qt-page > * {
+    max-width: none;
+  }
+  .qt-toolbar,
+  .qt-notice,
+  .qt-page-foot {
+    display: none !important;
+  }
+}
