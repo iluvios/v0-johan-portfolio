@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import type { Language } from "@/lib/i18n";
-import { agencyPageCopy, agencyMetadata, projectFor } from "./content";
+import { agencyPortfolioOverrides, type Language } from "@/lib/i18n";
+import { agencyPageCopy, agencyMetadata } from "./content";
 import { getServerLanguage } from "@/lib/tenant-server";
 
 export function agencyMeta(lang: Language, path: string, title: string, description: string): Metadata {
@@ -27,7 +27,7 @@ export async function agencySectionMeta(section: "services" | "work" | "about" |
   const descriptions = {
     industries: t.nav.industryIntro,
     services: t.offer.name + " · " + t.offer.fee + ". " + t.offer.scope,
-    work: t.projects.map((p) => p.brand).join(" · ") + ". " + t.proof.line,
+    work: agencyPortfolioOverrides[lang].projectsIntro,
     about: t.team.intro,
     contact: t.contact.intro,
   };
@@ -37,12 +37,4 @@ export async function agencySectionMeta(section: "services" | "work" | "about" |
     t.meta[section],
     descriptions[section] || description,
   );
-}
-
-export async function caseMeta(id: string): Promise<Metadata> {
-  const lang = await getServerLanguage();
-  const project = projectFor(id);
-  return project
-    ? agencyMeta(lang, "/projects/" + id, project.brand, project[lang].result)
-    : { robots: { index: false } };
 }

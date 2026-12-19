@@ -34,13 +34,15 @@ const AUTO_SCROLL_PX_PER_SECOND = 60;
 export default function ProjectGallery({
   images,
   title,
+  paused = false,
 }: {
   images: string[];
   title: string;
+  paused?: boolean;
 }) {
   const { copy } = usePortfolioCopy();
   const { isAgency } = useSite();
-  const reduce = useReducedMotion();
+  const reduce = useReducedMotion() || paused;
   const [index, setIndex] = useState(0);
   const [open, setOpen] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -277,11 +279,12 @@ export default function ProjectGallery({
         <>
           <div className="gallery-controls">
             {controls}
-            {!reduce && (
+            {/* Keep initial markup stable while the browser applies its motion preference. */}
+            {!paused && (
               <Button
                 type="button"
                 variant="ghost"
-                className="min-h-11"
+                className="min-h-11 motion-reduce:hidden"
                 aria-pressed={playing}
                 onClick={() => setPlaying((value) => !value)}
               >

@@ -54,10 +54,8 @@ export async function GET(request: NextRequest, { params }: { params: Promise<{ 
 
     if (!result || result.length === 0) {
       // Match the list endpoint. A deleted project must stay deleted.
-      if (site === "asjohan") {
-        const [anyRow] = await sql`SELECT 1 FROM projects LIMIT 1`
-        if (anyRow) return NextResponse.json({ error: "Project not found" }, { status: 404 })
-      }
+      const [anyRow] = await sql`SELECT 1 FROM projects LIMIT 1`
+      if (anyRow) return NextResponse.json({ error: "Project not found" }, { status: 404 })
       const fallback = fallbackProjects(site).find((p) => p.id === id)
       if (fallback && (allowAdminBypass || isVisibleForSite(fallback, site))) {
         return NextResponse.json(normalizeProject(fallback))

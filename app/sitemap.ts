@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { projects as agencyProjects } from "@/lib/agency/content";
+import { readPublicProjects } from "@/lib/public-projects";
 import { getServerSiteConfig } from "@/lib/tenant-server";
 import { readPortfolio } from "@/lib/asjohan/public-projects";
 import { availableNotes } from "@/lib/asjohan/notes";
@@ -10,7 +10,7 @@ export const dynamic = "force-dynamic";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const config = await getServerSiteConfig();
-  const portfolio = config.id === "asjohan" ? await readPortfolio() : [];
+  const portfolio = config.id === "asjohan" ? await readPortfolio() : await readPublicProjects(config.id);
   const basePaths =
     config.id === "energymedia"
       ? [
@@ -32,8 +32,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         ];
 
   const pages = basePaths.map((path) => ({ url: `${config.origin}${path}` }));
-  const ids = config.id === "asjohan" ? portfolio.map(({ id }) => id) : agencyProjects.map(({ id }) => id);
-  const projects = ids.map((id) => ({
+  const projects = portfolio.map(({ id }) => ({
     url: `${config.origin}/projects/${id}`,
   }));
   return [...pages, ...projects];

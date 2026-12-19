@@ -18,7 +18,13 @@ function Block({ title, children }: { title: string; children: ReactNode }) {
 }
 
 /** Results and story for a project. Each section renders only when it has content. */
-export default function CaseStudy({ data }: { data: CaseStudyData }) {
+export default function CaseStudy({
+  data,
+  showTestimonial = true,
+}: {
+  data: CaseStudyData;
+  showTestimonial?: boolean;
+}) {
   const { copy } = usePortfolioCopy();
   const t = copy.caseStudy;
 
@@ -49,7 +55,7 @@ export default function CaseStudy({ data }: { data: CaseStudyData }) {
         </Block>
       ))}
 
-      {data.testimonial.quote.trim() && (
+      {showTestimonial && data.testimonial.quote.trim() && (
         <Reveal>
           <blockquote className="case-quote">
             <Quote size={20} aria-hidden="true" className="text-accent" />

@@ -906,7 +906,7 @@ html:has([data-em]) {
 }
 .em-gallery {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(48px, 6vw, 108px) 4.2vw;
   margin-top: 4em;
 }
@@ -930,11 +930,19 @@ html:has([data-em]) {
   justify-content: space-between;
   align-items: flex-start;
   gap: 1.2em;
-  margin-top: 1.45em;
+  margin-top: 1.15em;
+}
+.em-credit {
+  display: block;
+  margin-bottom: 0.45em;
+  color: var(--em-cyan);
+  font-size: 0.82em;
+  font-weight: 680;
 }
 [data-em] .em-card-copy h2 {
   font-size: clamp(28px, 2.46vw, 42px);
   letter-spacing: var(--em-display-spacing);
+  overflow-wrap: anywhere;
 }
 .em-card-copy p {
   font-size: 0.95em;
@@ -966,6 +974,35 @@ html:has([data-em]) {
 .em-evidence img {
   width: 100%;
   border-radius: 7px;
+}
+[data-em] .em-portfolio h1 {
+  overflow-wrap: anywhere;
+}
+[data-em] .em-portfolio .em-role {
+  color: var(--em-subtle);
+  font-size: 0.9em;
+}
+.em-portfolio .em-split > * {
+  min-width: 0;
+}
+[data-em] .em-portfolio :is(.gallery-main, .gallery-thumbnail) > img {
+  height: 100%;
+}
+.em-portfolio .case-study {
+  padding: 0;
+}
+.em-portfolio .case-metric {
+  background: var(--em-white);
+  border-color: var(--em-rule);
+}
+[data-em] .em-portfolio .case-metric-value {
+  color: var(--em-light-ink);
+  font-family: var(--em-display);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.em-portfolio .case-metric p + p {
+  margin: 0;
 }
 
 /* Price and contact */

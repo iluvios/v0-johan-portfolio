@@ -2,12 +2,15 @@
 import { AgencyImage } from "@/components/agency/image";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import type { Project } from "@/lib/agency/content";
+import { agencyPortfolioOverrides } from "@/lib/i18n";
 import { useLens } from "./motion";
 import { useAgency } from "./context";
 import { Eyebrow, Primary } from "./frame";
 import { Invite } from "./pricing";
 
-function Cover({ project, priority = false }: { project: Project; priority?: boolean }) {
+type CoverProps = Pick<Project, "cover" | "alt">;
+
+function Cover({ project, priority = false }: { project: CoverProps; priority?: boolean }) {
   return (
     <div className="em-print">
       <AgencyImage src={project.cover} alt={project.alt} loading={priority ? "eager" : "lazy"} />
@@ -77,24 +80,39 @@ export function ClientFeedback({ id }: { id?: number }) {
   );
 }
 
-export function AgencyProjects() {
+type CatalogCard = Pick<Project, "id" | "brand" | "cover"> & { en: string | null; es: string | null };
+
+export function AgencyProjects({ catalog }: { catalog?: CatalogCard[] }) {
   const {
+    language,
     t: { projects, proof },
   } = useAgency();
+  // The offline brand guide supplies only the original agency reports.
+  // On the site the catalog controls visibility, including for those reports.
+  const active = new Set(catalog?.map((p) => p.id));
+  const reports = projects.filter((p) => !catalog || active.has(p.id));
+  const reportIds = new Set(reports.map((p) => p.id));
+  const cards = [
+    ...reports,
+    ...(catalog ?? []).filter((p) => !reportIds.has(p.id)).map((p) => ({
+      ...p, alt: "", result: p[language],
+    })),
+  ];
   return (
     <>
       <section className="em-lead em-index em-space">
         <div className="em-wrap">
           <Eyebrow>{proof.kicker}</Eyebrow>
-          <h1>{proof.page}</h1>
+          <h1>{catalog ? agencyPortfolioOverrides[language].projectsTitle : proof.page}</h1>
           <div className="em-gallery">
-            {projects.map((p, i) => (
+            {cards.map((p, i) => (
               <a key={p.id} href={"/projects/" + p.id}>
-                <Cover project={p} priority={i === 0} />
+                <Cover project={p} priority={i < 2} />
                 <div className="em-card-copy">
                   <div>
+                    <span className="em-credit">{reportIds.has(p.id) ? "Energy Media" : "Johan Alvarez"}</span>
                     <h2>{p.brand}</h2>
-                    <p>{p.result}</p>
+                    {p.result && <p>{p.result}</p>}
                   </div>
                   <ArrowUpRight size={30} aria-label={proof.open} />
                 </div>

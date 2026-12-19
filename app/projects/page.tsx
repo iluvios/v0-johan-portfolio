@@ -4,6 +4,8 @@ import type { Metadata } from "next";
 import { portfolioMetadata } from "@/lib/asjohan/metadata";
 import ProjectBrowser from "@/components/project-browser";
 import { readPortfolio } from "@/lib/asjohan/public-projects";
+import { personalProject } from "@/lib/asjohan/personal-projects";
+import { readPublicProjects } from "@/lib/public-projects";
 import { getServerLanguage, getServerSite } from "@/lib/tenant-server";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -20,7 +22,18 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function ProjectsPage() {
-  if ((await getServerSite()) === "energymedia") return <AgencyProjects />;
+  if ((await getServerSite()) === "energymedia") {
+    const records = await readPublicProjects("energymedia");
+    // Send only the card content for both languages, without the full case studies.
+    const catalog = records.map((record) => ({
+      id: record.id,
+      brand: record.title,
+      cover: record.image_url || "/placeholder.svg",
+      en: personalProject(record, "en").impact,
+      es: personalProject(record, "es").impact,
+    }));
+    return <AgencyProjects catalog={catalog} />;
+  }
   const initial = await readPortfolio();
   return <ProjectBrowser initial={initial} />;
 }
